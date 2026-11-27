@@ -19,11 +19,11 @@
 body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16.5px;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
 .topbar{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.topbar.in{max-width:880px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.topbar .in{max-width:880px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .site-logo{width:34px;height:34px;border-radius:50%;flex:none;display:block}
 .brand-tx{display:flex;align-items:center;gap:9px}
-.brand-tx.brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}
+.brand-tx .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}
 .brand-tx b{font-size:19px;color:#111;font-weight:800}
 .brand-tx b em{font-style:normal;color:#2563eb}
 .brand-tx small{font-size:13px;color:var(--muted);font-weight:400}
@@ -37,18 +37,18 @@ a{color:var(--accent)}
 h1{font-size:29px;line-height:1.45;margin:0 0 12px;letter-spacing:.5px}
 .desc{color:var(--muted);font-size:15px;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 24px}
 .step-t{font-size:18px;font-weight:800;margin:26px 0 12px;display:flex;align-items:center;gap:10px}
-.step-t.n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center}
+.step-t .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center}
 .site-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 @media(max-width:560px){.site-grid{grid-template-columns:repeat(2,1fr)}}
 .site-card{position:relative;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;font:inherit;transition:border-color.15s,background.15s,transform.15s}
 .site-card:hover{border-color:var(--accent);transform:translateY(-1px)}
-.site-card.nm{display:block;font-size:16.5px;font-weight:800;color:var(--ink)}
-.site-card.dm{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.site-card .nm{display:block;font-size:16px;font-weight:800;color:var(--ink);white-space:nowrap}
+.site-card .dm{display:block;font-size:13px;color:var(--muted);margin-top:4px;white-space:nowrap}
 .site-card[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 0 0 1.5px var(--accent) inset}
 .site-card[aria-pressed="true"]::after{content:"✓";position:absolute;top:10px;right:12px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
 .field{margin:0 0 16px}
 .field label{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
-.field label.opt{font-weight:400;color:var(--muted);font-size:13px}
+.field label .opt{font-weight:400;color:var(--muted);font-size:13px}
 .field textarea,.field input{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
 .field textarea:focus,.field input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 .hint{display:none;color:var(--danger);font-size:14.5px;margin:0 0 12px}
@@ -80,12 +80,12 @@ footer a{color:var(--muted)}
 
 <div class="step-t"><span class="n">1</span>是哪个站的问题？</div>
 <div class="site-grid" id="siteGrid">
-<button type="button" class="site-card" data-key="openaa" aria-pressed="false"><span class="nm">OpenAA 主站</span><span class="dm">openaa.com</span></button>
-<button type="button" class="site-card" data-key="go" aria-pressed="false"><span class="nm">OpenAA Go</span><span class="dm">go.openaa.com</span></button>
-<button type="button" class="site-card" data-key="dmv" aria-pressed="false"><span class="nm">OpenAA DMV</span><span class="dm">dmv.openaa.com</span></button>
-<button type="button" class="site-card" data-key="tools" aria-pressed="false"><span class="nm">OpenAA Tools</span><span class="dm">tools.openaa.com</span></button>
-<button type="button" class="site-card" data-key="en" aria-pressed="false"><span class="nm">OpenAA 英语站</span><span class="dm">en.openaa.com</span></button>
-<button type="button" class="site-card" data-key="numbermobi" aria-pressed="false"><span class="nm">NumberMobi 靓号</span><span class="dm">numbermobi.com</span></button>
+<button type="button" class="site-card" data-key="openaa" aria-pressed="false"><span class="nm">OpenAA · 主站</span><span class="dm">openaa.com</span></button>
+<button type="button" class="site-card" data-key="dmv" aria-pressed="false"><span class="nm">OpenAA · DMV题库</span><span class="dm">dmv.openaa.com</span></button>
+<button type="button" class="site-card" data-key="tools" aria-pressed="false"><span class="nm">OpenAA · Tools工具</span><span class="dm">tools.openaa.com</span></button>
+<button type="button" class="site-card" data-key="en" aria-pressed="false"><span class="nm">OpenAA · EN英语</span><span class="dm">en.openaa.com</span></button>
+<button type="button" class="site-card" data-key="go" aria-pressed="false"><span class="nm">OpenAA · Go导航</span><span class="dm">go.openaa.com</span></button>
+<button type="button" class="site-card" data-key="numbermobi" aria-pressed="false"><span class="nm">NumberMobi · 手机靓号</span><span class="dm">numbermobi.com</span></button>
 </div>
 
 <div class="step-t"><span class="n">2</span>写下你的反馈</div>
@@ -112,12 +112,12 @@ footer a{color:var(--muted)}
 <script>
 (function(){
 var SITES={
-openaa:{name:"OpenAA 主站",domain:"openaa.com"},
-go:{name:"OpenAA Go",domain:"go.openaa.com"},
-dmv:{name:"OpenAA DMV",domain:"dmv.openaa.com"},
-tools:{name:"OpenAA Tools",domain:"tools.openaa.com"},
-en:{name:"OpenAA 英语站",domain:"en.openaa.com"},
-numbermobi:{name:"NumberMobi 靓号",domain:"numbermobi.com"}
+openaa:{name:"OpenAA · 主站",domain:"openaa.com"},
+go:{name:"OpenAA · Go导航",domain:"go.openaa.com"},
+dmv:{name:"OpenAA · DMV题库",domain:"dmv.openaa.com"},
+tools:{name:"OpenAA · Tools工具",domain:"tools.openaa.com"},
+en:{name:"OpenAA · EN英语",domain:"en.openaa.com"},
+numbermobi:{name:"NumberMobi · 手机靓号",domain:"numbermobi.com"}
 };
 var EMAIL="323748@gmail.com";
 var selected=null;
