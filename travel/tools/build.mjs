@@ -69,8 +69,6 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .breadcrumb{font-size:13px;color:#6b7280;margin:12px 0}.breadcrumb a{color:#6b7280;text-decoration:none}
 .sources{font-size:13px;color:#6b7280;border-top:1px solid #e5e7eb;margin-top:32px;padding-top:12px}
 .sources a{color:#6b7280}
-.footer{margin-top:48px;border-top:1px solid #e5e7eb;padding:24px 0;color:#6b7280;font-size:13px;text-align:center}
-.footer a{color:#6b7280;margin:0 8px;text-decoration:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(max-width:640px){.hero h1,.article h1{font-size:22px}}
 `;
@@ -91,6 +89,8 @@ function layout({ title, desc, canon, nav, body, jsonld }) {
 <meta property="og:url" content="${canon}">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.ico">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/footer.css">
 <style>${CSS}</style>
 ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -106,13 +106,11 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
 <a href="/travel/new-york/" class="${nav === 'ny' ? 'on' : ''}">纽约攻略</a>
 </nav></div>
 <main class="wrap">${body}</main>
-<footer class="footer"><div class="wrap">
-<a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA 华人生活平台</a>
-<a href="https://tools.openaa.com/" target="_blank" rel="noopener">工具库</a>
-<a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV</a>
-<a href="https://go.openaa.com/" target="_blank" rel="noopener">Go 导航</a>
-<p>OpenAA · 美国华人生活平台</p>
-</div></footer>
+<footer class="uft">
+<nav class="uft-row" aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button></nav>
+<nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA · 主站</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><span class="uft-self" aria-current="page">Go导航</span><a href="https://numbermobi.com/" target="_blank" rel="noopener">NumberMobi · 手机靓号</a></nav>
+<p class="uft-copy">© 2026 OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达</p>
+</footer>
 
 <div id="share-toast" class="share-toast" role="status" aria-live="polite"></div>
 <script>
@@ -142,6 +140,7 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
   });
 })();
 </script>
+<script src="/install.js" defer></script>
 </body>
 </html>`;
 }

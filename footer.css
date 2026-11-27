@@ -1,0 +1,14 @@
+/* OpenAA family unified footer — go.openaa.com */
+.uft{margin-top:48px;border-top:1px solid #e5e7eb;padding:24px 16px 28px;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;color:#6b7280}
+.uft-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 20px;margin:0 0 12px;font-size:14px}
+.uft-row a{color:#374151;text-decoration:none}
+.uft-row a:hover{color:#2563eb;text-decoration:underline}
+.uft-self{font-weight:700;color:#111827}
+.uft-install{font:inherit;font-size:14px;line-height:1.75;color:#374151;background:none;border:0;padding:0;cursor:pointer}
+.uft-install:hover{color:#2563eb;text-decoration:underline}
+.uft-copy{margin:0;font-size:12px;color:#6b7280}
+.install-hint{position:fixed;inset:0;z-index:200;background:rgba(17,24,39,.45);display:flex;align-items:center;justify-content:center;padding:20px}
+.install-hint[hidden]{display:none}
+.install-hint-card{background:#fff;border-radius:14px;max-width:340px;width:100%;padding:22px 20px;box-shadow:0 12px 40px rgba(0,0,0,.25);text-align:left}
+.install-hint-text{margin:0 0 16px;font-size:15px;line-height:1.7;color:#1f2937}
+.install-hint-close{display:block;width:100%;padding:11px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-size:15px;font-weight:700;cursor:pointer}

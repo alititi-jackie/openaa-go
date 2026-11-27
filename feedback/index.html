@@ -66,6 +66,8 @@ footer a{color:var(--muted)}
 .share-toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#111827;color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all.25s;z-index:200}
 .share-toast.is-visible{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/footer.css">
 </head>
 <body>
 <header class="topbar"><div class="in">
@@ -106,7 +108,11 @@ footer a{color:var(--muted)}
 <div class="mail-row"><span class="mail-addr">323748@gmail.com</span><button type="button" class="copy-btn" id="copyMail">复制邮箱</button></div>
 </div>
 </article>
-<footer>© 2026 OpenAA · 美国华人生活平台 ｜ <a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA.com</a></footer>
+<footer class="uft">
+<nav class="uft-row" aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button></nav>
+<nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA · 主站</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><span class="uft-self" aria-current="page">Go导航</span><a href="https://numbermobi.com/" target="_blank" rel="noopener">NumberMobi · 手机靓号</a></nav>
+<p class="uft-copy">© 2026 OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达</p>
+</footer>
 </div>
 <div id="toast" class="share-toast" role="status" aria-live="polite"></div>
 <script>
@@ -154,5 +160,6 @@ var f=document.createElement("textarea");f.value=EMAIL;f.setAttribute("readonly"
 });
 })();
 </script>
+<script src="/install.js" defer></script>
 </body>
 </html>

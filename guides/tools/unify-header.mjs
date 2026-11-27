@@ -7,14 +7,12 @@ import path from "node:path";
 
 const root = path.resolve("guides");
 const baseUrl = "https://go.openaa.com";
-const footer = '<footer class="guide-footer">© 2026 OpenAA · 在美华人生活指南 ｜ <a href="https://openaa.com/">OpenAA.com</a></footer>';
+const footer = '<footer class="uft guide-footer"><nav class="uft-row" aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button></nav><nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA · 主站</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><span class="uft-self" aria-current="page">Go导航</span><a href="https://numbermobi.com/" target="_blank" rel="noopener">NumberMobi · 手机靓号</a></nav><p class="uft-copy">© 2026 OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达</p></footer>';
 const categoryLabels = { asylum: "移民与庇护指南", dmv: "DMV 指南", housing: "房屋指南", jobs: "招聘指南", marketplace: "二手市场指南", navigation: "生活导航指南", news: "新闻资讯指南", openaa: "OpenAA 品牌专题", search: "搜索与上网指南", services: "本地服务指南" };
 const breadcrumbCss = [
 '.guide-crumb{max-width:880px;margin:18px auto 14px;padding:0 20px;color:var(--muted,#6b7280);font-size:13px;line-height:1.7;overflow-wrap:anywhere}',
 '.guide-crumb a{color:inherit;text-decoration:none}.guide-crumb a:hover{color:#2563eb}',
-'.guide-footer{max-width:880px;margin:28px auto 0;padding:22px 20px;text-align:center;color:var(--muted,#6b7280);font-size:13px;line-height:1.7;border-top:1px solid var(--line,#e5e7eb)}',
-'.guide-footer a{color:inherit;text-decoration:none}.guide-footer a:hover{color:#2563eb}',
-'@media(max-width:640px){.guide-crumb{margin:14px auto 12px;padding:0 14px;font-size:12px}.guide-footer{margin-top:22px;padding:18px 14px}}'
+'@media(max-width:640px){.guide-crumb{margin:14px auto 12px;padding:0 14px;font-size:12px}}'
 ].join("\n");
 const header = [
 '<div class="topbar"><div class="in">',
@@ -185,7 +183,15 @@ function normalize(file) {
     return isShareHandler ? "" : block;
   });
   html = html.replace(header, header + '\n<div id="share-toast" class="share-toast" role="status" aria-live="polite"></div>');
+  if (!/rel=["']manifest["']/i.test(html)) {
+    html = html.replace(/<\/head>/i, '<link rel="manifest" href="/site.webmanifest">\n<link rel="stylesheet" href="/footer.css">\n</head>');
+  } else if (!/footer\.css/i.test(html)) {
+    html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/footer.css">\n</head>');
+  }
   html = html.replace(/<\/body>/i, sharedScript + "\n</body>");
+  if (!/install\.js/i.test(html)) {
+    html = html.replace(/<\/body>/i, '<script src="/install.js" defer></script>\n</body>');
+  }
   html = normalizeHomepageMetadata(html, isIndex);
 
   const errors = validatePage(html, file);
