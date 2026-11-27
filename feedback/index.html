@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>联系与反馈｜OpenAA 各站统一反馈入口</title>
+<meta name="description" content="OpenAA 主站、OpenAA Go、OpenAA DMV、OpenAA Tools、OpenAA 英语站、NumberMobi 靓号的统一联系与反馈入口：选好是哪个站的问题，写下内容，点发送即可，站点备注自动带上。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://go.openaa.com/feedback/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpenAA">
+<meta property="og:title" content="联系与反馈｜OpenAA">
+<meta property="og:description" content="OpenAA 各站统一反馈入口：选站点、写内容，点发送即可。">
+<meta property="og:url" content="https://go.openaa.com/feedback/">
+<link rel="icon" href="/favicon.ico">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1c1e21;--muted:#6b7280;--line:#e8e2d6;--bg:#f6f3ec;--card:#ffffff;--accent:#2563eb;--accent-deep:#0d47a1;--accent-soft:#e8effe;--danger:#b91c1c}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.topbar{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar.in{max-width:880px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.site-logo{width:34px;height:34px;border-radius:50%;flex:none;display:block}
+.brand-tx{display:flex;align-items:center;gap:9px}
+.brand-tx.brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}
+.brand-tx b{font-size:19px;color:#111;font-weight:800}
+.brand-tx b em{font-style:normal;color:#2563eb}
+.brand-tx small{font-size:13px;color:var(--muted);font-weight:400}
+.open-link{font-size:14px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 16px;background:#fff}
+.open-link:hover{color:#2563eb;border-color:#2563eb}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px 60px}
+.crumb{margin:22px 0 14px;font-size:13px;color:var(--muted)}
+.crumb a{color:var(--muted);text-decoration:none}.crumb a:hover{color:var(--accent)}
+.article{background:var(--card);border-radius:20px;padding:38px 40px;box-shadow:0 2px 20px rgba(60,50,30,.06);border:1px solid rgba(0,0,0,.03)}
+@media(max-width:560px){.article{padding:26px 20px}}
+h1{font-size:29px;line-height:1.45;margin:0 0 12px;letter-spacing:.5px}
+.desc{color:var(--muted);font-size:15px;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 24px}
+.step-t{font-size:18px;font-weight:800;margin:26px 0 12px;display:flex;align-items:center;gap:10px}
+.step-t.n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center}
+.site-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:560px){.site-grid{grid-template-columns:repeat(2,1fr)}}
+.site-card{position:relative;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;font:inherit;transition:border-color.15s,background.15s,transform.15s}
+.site-card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.site-card.nm{display:block;font-size:16.5px;font-weight:800;color:var(--ink)}
+.site-card.dm{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.site-card[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 0 0 1.5px var(--accent) inset}
+.site-card[aria-pressed="true"]::after{content:"✓";position:absolute;top:10px;right:12px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+.field{margin:0 0 16px}
+.field label{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
+.field label.opt{font-weight:400;color:var(--muted);font-size:13px}
+.field textarea,.field input{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.field textarea:focus,.field input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.hint{display:none;color:var(--danger);font-size:14.5px;margin:0 0 12px}
+.hint.show{display:block}
+.send-btn{display:block;width:100%;padding:15px;border:none;border-radius:12px;background:var(--accent);color:#fff;font:inherit;font-size:17px;font-weight:800;cursor:pointer}
+.send-btn:hover{background:var(--accent-deep)}
+.note{font-size:13.5px;color:var(--muted);margin-top:12px}
+.direct{margin-top:30px;border-top:1px dashed var(--line);padding-top:20px;font-size:15px}
+.mail-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.mail-addr{font-weight:800;font-size:17px}
+.copy-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 16px;font:inherit;font-size:13.5px;cursor:pointer;color:var(--ink)}
+.copy-btn:hover{border-color:var(--accent);color:var(--accent)}
+footer{margin-top:36px;padding:22px 0 6px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;text-align:center}
+footer a{color:var(--muted)}
+.share-toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#111827;color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all.25s;z-index:200}
+.share-toast.is-visible{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="in">
+<a class="brand" href="https://go.openaa.com/" aria-label="OpenAA Go 首页"><img class="site-logo" src="/logo.png" width="34" height="34" alt="OpenAA"><span class="brand-tx"><b><em>Open</em>AA</b><i class="brand-dot" aria-hidden="true"></i><small>OpenAA Go</small></span></a>
+<a class="open-link" href="https://openaa.com/" target="_blank" rel="noopener">OpenAA 主站</a>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://go.openaa.com/">Go 首页</a> &nbsp;›&nbsp; 联系与反馈</div>
+<article class="article">
+<h1>联系与反馈</h1>
+<p class="desc">这是 OpenAA 各站的统一反馈入口。不管你在哪个站上发现了问题——内容有误、功能不好用、链接打不开，或者有想提的建议——在这里选好是哪个站、写下内容，点发送就行，剩下的备注我们都替你填好。</p>
+
+<div class="step-t"><span class="n">1</span>是哪个站的问题？</div>
+<div class="site-grid" id="siteGrid">
+<button type="button" class="site-card" data-key="openaa" aria-pressed="false"><span class="nm">OpenAA 主站</span><span class="dm">openaa.com</span></button>
+<button type="button" class="site-card" data-key="go" aria-pressed="false"><span class="nm">OpenAA Go</span><span class="dm">go.openaa.com</span></button>
+<button type="button" class="site-card" data-key="dmv" aria-pressed="false"><span class="nm">OpenAA DMV</span><span class="dm">dmv.openaa.com</span></button>
+<button type="button" class="site-card" data-key="tools" aria-pressed="false"><span class="nm">OpenAA Tools</span><span class="dm">tools.openaa.com</span></button>
+<button type="button" class="site-card" data-key="en" aria-pressed="false"><span class="nm">OpenAA 英语站</span><span class="dm">en.openaa.com</span></button>
+<button type="button" class="site-card" data-key="numbermobi" aria-pressed="false"><span class="nm">NumberMobi 靓号</span><span class="dm">numbermobi.com</span></button>
+</div>
+
+<div class="step-t"><span class="n">2</span>写下你的反馈</div>
+<div class="field">
+<label for="fbContent">反馈内容</label>
+<textarea id="fbContent" rows="7" placeholder="请具体说明：哪个页面、出了什么问题，或者你希望我们怎么改。写得越具体，我们处理得越快。"></textarea>
+</div>
+<div class="field">
+<label for="fbContact">你的联系方式 <span class="opt">（选填，填了方便我们回复你）</span></label>
+<input id="fbContact" type="text" placeholder="微信 / 电话 / 邮箱，任选一种">
+</div>
+<p class="hint" id="fbHint" role="alert"></p>
+<button type="button" class="send-btn" id="fbSend">打开邮箱发送反馈</button>
+<p class="note">点击后会打开你设备上的邮箱：收件人、主题（带站点名）和正文都已填好，你在邮箱里点「发送」即可。本页面不收集、不保存你写的内容，邮件由你亲自发出。</p>
+
+<div class="direct">
+<p>邮箱打不开，也可以直接发邮件给我们（主题里请写明是哪个站的反馈）：</p>
+<div class="mail-row"><span class="mail-addr">323748@gmail.com</span><button type="button" class="copy-btn" id="copyMail">复制邮箱</button></div>
+</div>
+</article>
+<footer>© 2026 OpenAA · 美国华人生活平台 ｜ <a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA.com</a></footer>
+</div>
+<div id="toast" class="share-toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var SITES={
+openaa:{name:"OpenAA 主站",domain:"openaa.com"},
+go:{name:"OpenAA Go",domain:"go.openaa.com"},
+dmv:{name:"OpenAA DMV",domain:"dmv.openaa.com"},
+tools:{name:"OpenAA Tools",domain:"tools.openaa.com"},
+en:{name:"OpenAA 英语站",domain:"en.openaa.com"},
+numbermobi:{name:"NumberMobi 靓号",domain:"numbermobi.com"}
+};
+var EMAIL="323748@gmail.com";
+var selected=null;
+var cards=document.querySelectorAll(".site-card");
+var hint=document.getElementById("fbHint");
+var toast=document.getElementById("toast");
+var timer;
+function showToast(m){toast.textContent=m;toast.classList.add("is-visible");clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove("is-visible")},2200)}
+function select(key){
+selected=SITES[key]?key:null;
+cards.forEach(function(c){c.setAttribute("aria-pressed",c.getAttribute("data-key")===selected?"true":"false")});
+}
+cards.forEach(function(c){c.addEventListener("click",function(){select(c.getAttribute("data-key"));hint.classList.remove("show")})});
+var params=new URLSearchParams(window.location.search);
+if(params.get("site")) select(params.get("site"));
+function fail(msg){hint.textContent=msg;hint.classList.add("show");hint.scrollIntoView({behavior:"smooth",block:"center"})}
+document.getElementById("fbSend").addEventListener("click",function(){
+var content=document.getElementById("fbContent").value.trim();
+var contact=document.getElementById("fbContact").value.trim();
+if(!selected){fail("请先在第一步选一下是哪个站的问题。");return}
+if(!content){fail("反馈内容还没写，写几句再发送吧。");document.getElementById("fbContent").focus();return}
+hint.classList.remove("show");
+var s=SITES[selected];
+var subject="";
+var lines=[content,"","——","反馈站点："+s.name+"（"+s.domain+"）"];
+var from=params.get("from")||document.referrer||"";
+if(from) lines.push("来源页面："+from);
+if(contact) lines.push("联系方式："+contact);
+window.location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(lines.join("\n"));
+});
+document.getElementById("copyMail").addEventListener("click",async function(){
+if(navigator.clipboard&&window.isSecureContext){try{await navigator.clipboard.writeText(EMAIL);showToast("邮箱已复制");return}catch(e){}}
+var f=document.createElement("textarea");f.value=EMAIL;f.setAttribute("readonly","");f.style.position="fixed";f.style.left="-9999px";document.body.appendChild(f);f.focus();f.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}f.remove();showToast(ok?"邮箱已复制":"请长按邮箱地址复制");
+});
+})();
+</script>
+</body>
+</html>

@@ -955,4 +955,8 @@
   <url><loc>https://go.openaa.com/guides/openaa/openaa-app-guide.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://go.openaa.com/guides/openaa/openaa-site-navigation.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://go.openaa.com/guides/openaa/openaa-brand-and-services.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://go.openaa.com/feedback/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
 </urlset>
