@@ -35,6 +35,12 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:8px 0;margin:0 auto 2px}
 .subnav a{white-space:nowrap;padding:6px 12px;border-radius:999px;text-decoration:none;color:#4b5563;font-size:14px}
 .subnav a:hover,.subnav a.on{background:#eff6ff;color:#1d4ed8}
+.sitenav{background:#fff;border-bottom:1px solid #e5e7eb}
+.sitenav-in{max-width:960px;margin:0 auto;padding:0 16px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.sitenav-in::-webkit-scrollbar{display:none}
+.sitenav a{white-space:nowrap;padding:10px 11px;font-size:14px;font-weight:400;line-height:1.4;color:#4b5563;text-decoration:none;border-bottom:2px solid transparent}
+.sitenav a:hover{color:#1d4ed8}
+.sitenav a.on{color:#1d4ed8;font-weight:700;border-bottom-color:#2563eb}
 /* Unified sticky OpenAA header actions */
 .header-actions{display:flex;align-items:center;gap:6px;flex:none}
 .icon-action{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid transparent;border-radius:10px;background:transparent;color:#52525b;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .15s,border-color .15s}
@@ -101,6 +107,7 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
 <a class="icon-action" href="https://go.openaa.com/" aria-label="返回 OpenAA Go 首页" title="OpenAA Go 首页"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></a>
 <button class="icon-action" type="button" id="share-page" aria-label="分享当前页面" title="分享当前页面"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4"></path><path d="m8.7 13.3 6.6 4.4"></path></svg></button>
 </div></div></div></header>
+<nav class="sitenav" aria-label="全站导航"><div class="sitenav-in"><a href="/">Go首页</a><a href="/guides/">生活指南</a><a href="/places/">美国中文地名</a><a href="/travel/" class="on" aria-current="page">美国旅游攻略</a><a href="/nav/onegobuy.html">购物导航</a><a href="/nav/ai.html">AI工具</a><a href="/nav/bank.html">银行金融</a><a href="/nav/dmv.html">DMV官网</a></div></nav>
 <div class="wrap"><nav class="subnav" aria-label="旅游栏目导航">
 <a href="/travel/" class="${nav === 'home' ? 'on' : ''}">首页</a>
 <a href="/travel/new-york/" class="${nav === 'ny' ? 'on' : ''}">纽约攻略</a>

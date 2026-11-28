@@ -1,8 +1,6 @@
 (function () {
-  /* Register the pass-through service worker that makes the site installable.
-     Skipped on the NYC nav page, which runs its own PWA service worker. */
-  var isNyc = location.pathname === "/nav/nyc.html";
-  if ("serviceWorker" in navigator && !isNyc) {
+  /* Register the pass-through service worker that makes the site installable. */
+  if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("/sw-go.js").catch(function () {});
   }
 

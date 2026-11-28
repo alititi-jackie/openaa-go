@@ -18,7 +18,8 @@ const header = [
 '<div class="topbar"><div class="in">',
 '<a class="brand" href="' + baseUrl + '/guides/" aria-label="OpenAA生活指南首页"><img class="site-logo" src="/logo.png" width="34" height="34" alt="OpenAA"><span class="brand-tx"><b><em>Open</em>AA</b><i class="brand-dot" aria-hidden="true"></i><small>生活指南</small></span></a>',
 '<div class="header-actions"><a class="icon-action" href="' + baseUrl + '/" aria-label="返回 OpenAA Go 首页" title="OpenAA Go 首页"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></a><button class="icon-action" type="button" id="share-page" aria-label="分享当前页面" title="分享当前页面"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4"></path><path d="m8.7 13.3 6.6 4.4"></path></svg></button></div>',
-'</div></div>'
+'</div></div>',
+'<nav class="sitenav" aria-label="全站导航"><div class="sitenav-in"><a href="/">Go首页</a><a href="/guides/" class="on" aria-current="page">生活指南</a><a href="/places/">美国中文地名</a><a href="/travel/">美国旅游攻略</a><a href="/nav/onegobuy.html">购物导航</a><a href="/nav/ai.html">AI工具</a><a href="/nav/bank.html">银行金融</a><a href="/nav/dmv.html">DMV官网</a></div></nav>'
 ].join("\n");
 
 const sharedCss = [
@@ -40,6 +41,12 @@ const sharedCss = [
 '.topbar .icon-action:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}',
 '.share-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:120;max-width:calc(100vw - 32px);padding:10px 14px;border-radius:10px;background:#202124;color:#fff;font-size:14px;line-height:1.5;box-shadow:0 8px 28px rgba(0,0,0,.16);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,visibility .18s}',
 '.share-toast.is-visible{opacity:1;visibility:visible}',
+'.sitenav{background:#fff;border-bottom:1px solid var(--line,#e5e7eb)}',
+'.sitenav-in{max-width:880px;margin:0 auto;padding:0 20px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}',
+'.sitenav-in::-webkit-scrollbar{display:none}',
+'.sitenav a{white-space:nowrap;padding:10px 11px;font-size:14px;font-weight:400;line-height:1.4;color:#4b5563;text-decoration:none;border-bottom:2px solid transparent}',
+'.sitenav a:hover{color:#1d4ed8}',
+'.sitenav a.on{color:#1d4ed8;font-weight:700;border-bottom-color:#2563eb}',
 '@media(max-width:640px){.topbar .in{padding:8px 14px}.topbar .brand{gap:8px}.topbar .site-logo{width:32px;height:32px}.topbar .brand-tx{gap:7px}.topbar .brand-tx b{font-size:18px}.topbar .brand-tx small{font-size:12px}.topbar .header-actions{gap:2px}.topbar .icon-action{width:36px;height:36px}}'
 ].join("\n");
 
@@ -127,6 +134,8 @@ function validatePage(html, file) {
   const crumbs = (html.match(/<nav\s+class=["'][^"']*\bguide-crumb\b[^"']*["']/gi) || []).length;
   const footers = (html.match(/<footer\s+class=["'][^"']*\bguide-footer\b[^"']*["']/gi) || []).length;
   if (topbars !== 1) errors.push("expected one shared topbar, found " + topbars);
+  const sitenavs = (html.match(/<nav\s+class=["']sitenav["']/gi) || []).length;
+  if (sitenavs !== 1) errors.push("expected one sitenav, found " + sitenavs);
   if (toasts !== 1) errors.push("expected one share toast, found " + toasts);
   if (shareButtons !== 1) errors.push("expected one share button, found " + shareButtons);
   if (footers !== 1) errors.push("expected one copyright footer, found " + footers);
@@ -154,6 +163,7 @@ function normalize(file) {
   const original = html;
   const relative = path.relative(root, file).split(path.sep).join("/");
   const isIndex = relative === "index.html";
+  html = html.replace(/<nav\s+class=["']sitenav["'][\s\S]*?<\/nav>\s*/gi, "");
   const divHeader = /<div\s+class=["']topbar["']>\s*<div\s+class=["']in["']>[\s\S]*?^\s*<\/div>\s*<\/div>/im;
   const semanticHeader = /<header\s+class=["']topbar["']>[\s\S]*?<\/header>/i;
   if (divHeader.test(html)) html = html.replace(divHeader, header);
