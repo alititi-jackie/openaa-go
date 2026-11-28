@@ -47,6 +47,8 @@ const sharedCss = [
 '.sitenav a{white-space:nowrap;padding:10px 11px;font-size:14px;font-weight:400;line-height:1.4;color:#4b5563;text-decoration:none;border-bottom:2px solid transparent}',
 '.sitenav a:hover{color:#1d4ed8}',
 '.sitenav a.on{color:#1d4ed8;font-weight:700;border-bottom-color:#2563eb}',
+'.sitenav{top:59px}',
+'@media(max-width:640px){.sitenav{top:49px}}',
 '@media(max-width:640px){.topbar .in{padding:8px 14px}.topbar .brand{gap:8px}.topbar .site-logo{width:32px;height:32px}.topbar .brand-tx{gap:7px}.topbar .brand-tx b{font-size:18px}.topbar .brand-tx small{font-size:12px}.topbar .header-actions{gap:2px}.topbar .icon-action{width:36px;height:36px}}'
 ].join("\n");
 

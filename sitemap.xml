@@ -908,50 +908,6 @@
     <loc>https://go.openaa.com/places/faq/q8/</loc>
     <lastmod>2026-10-10</lastmod>
   </url>
-  <url>
-    <loc>https://go.openaa.com/travel/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/transportation/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/best-attractions/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/one-day-itinerary/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/free-things-to-do/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/family-travel/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/rainy-day/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/travel-budget/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/photo-spots/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://go.openaa.com/travel/new-york/day-trips/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
   <url><loc>https://go.openaa.com/guides/openaa/openaa-official-domains.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://go.openaa.com/guides/openaa/what-is-openaa.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://go.openaa.com/guides/openaa/openaa-app-guide.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -960,5 +916,53 @@
   <url>
     <loc>https://go.openaa.com/feedback/</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/transportation/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/best-attractions/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/one-day-itinerary/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/free-things-to-do/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/family-travel/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/rainy-day/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/travel-budget/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/photo-spots/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/day-trips/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://go.openaa.com/travel/new-york/bryant-park-winter-village/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
 </urlset>

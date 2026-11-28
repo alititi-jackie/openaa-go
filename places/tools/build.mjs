@@ -32,6 +32,7 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .brand img{width:34px;height:34px;border-radius:50%;flex:none;display:block}.brand-name{display:flex;align-items:center;gap:8px}.brand-name b{font-size:19px;color:#111;font-weight:800}.brand-name b em{font-style:normal;color:#2563eb}.brand-name .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}.brand-name small{font-size:13px;color:#6b7280;font-weight:400}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:8px 0;margin:0 auto 2px}
 .subnav a{white-space:nowrap;padding:6px 12px;border-radius:999px;text-decoration:none;color:#4b5563;font-size:14px}
+.sitenav{top:51px}@media(max-width:640px){.sitenav{top:49px}}
 .subnav a:hover,.subnav a.on{background:#eff6ff;color:#1d4ed8}
 
 .header-actions{display:flex;align-items:center;gap:6px;flex:none}

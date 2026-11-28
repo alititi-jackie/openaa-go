@@ -41,6 +41,8 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .sitenav a{white-space:nowrap;padding:10px 11px;font-size:14px;font-weight:400;line-height:1.4;color:#4b5563;text-decoration:none;border-bottom:2px solid transparent}
 .sitenav a:hover{color:#1d4ed8}
 .sitenav a.on{color:#1d4ed8;font-weight:700;border-bottom-color:#2563eb}
+.sitenav{top:51px}
+@media(max-width:640px){.sitenav{top:49px}}
 /* Unified sticky OpenAA header actions */
 .header-actions{display:flex;align-items:center;gap:6px;flex:none}
 .icon-action{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid transparent;border-radius:10px;background:transparent;color:#52525b;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .15s,border-color .15s}

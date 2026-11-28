@@ -13,7 +13,7 @@
 .install-hint-text{margin:0 0 16px;font-size:15px;line-height:1.7;color:#1f2937}
 .install-hint-close{display:block;width:100%;padding:11px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-size:15px;font-weight:700;cursor:pointer}
 
-.sitenav{background:#fff;border-bottom:1px solid #e5e7eb}
+.sitenav{position:sticky;z-index:99;background:#fff;border-bottom:1px solid #e5e7eb}
 .sitenav-in{max-width:960px;margin:0 auto;padding:0 16px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .sitenav-in::-webkit-scrollbar{display:none}
 .sitenav a{white-space:nowrap;padding:10px 11px;font-size:14px;font-weight:400;line-height:1.4;color:#4b5563;text-decoration:none;border-bottom:2px solid transparent}
