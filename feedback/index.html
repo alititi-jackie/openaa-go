@@ -39,7 +39,7 @@ h1{font-size:29px;line-height:1.45;margin:0 0 12px;letter-spacing:.5px}
 .step-t{font-size:18px;font-weight:800;margin:26px 0 12px;display:flex;align-items:center;gap:10px}
 .step-t .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center}
 .site-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-@media(max-width:560px){.site-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.site-grid{grid-template-columns:1fr}}
 .site-card{position:relative;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;font:inherit;transition:border-color.15s,background.15s,transform.15s}
 .site-card:hover{border-color:var(--accent);transform:translateY(-1px)}
 .site-card .nm{display:block;font-size:16px;font-weight:800;color:var(--ink);white-space:nowrap}
@@ -89,7 +89,7 @@ footer a{color:var(--muted)}
 <button type="button" class="site-card" data-key="tools" aria-pressed="false"><span class="nm">OpenAA · Tools工具</span><span class="dm">tools.openaa.com</span></button>
 <button type="button" class="site-card" data-key="en" aria-pressed="false"><span class="nm">OpenAA · EN英语</span><span class="dm">en.openaa.com</span></button>
 <button type="button" class="site-card" data-key="go" aria-pressed="false"><span class="nm">OpenAA · Go导航</span><span class="dm">go.openaa.com</span></button>
-<button type="button" class="site-card" data-key="numbermobi" aria-pressed="false"><span class="nm">NumberMobi · 手机靓号</span><span class="dm">numbermobi.com</span></button>
+<button type="button" class="site-card" data-key="numbermobi" aria-pressed="false"><span class="nm">NumberMobi · 手机靓号</span><span class="dm">numbermobi.com</span></button> <button type="button" class="site-card" data-key="other" aria-pressed="false"><span class="nm">其它站点</span><span class="dm">不在列表里的站点或综合反馈</span></button>
 </div>
 
 <div class="step-t"><span class="n">2</span>写下你的反馈</div>
@@ -125,7 +125,7 @@ go:{name:"OpenAA · Go导航",domain:"go.openaa.com"},
 dmv:{name:"OpenAA · DMV题库",domain:"dmv.openaa.com"},
 tools:{name:"OpenAA · Tools工具",domain:"tools.openaa.com"},
 en:{name:"OpenAA · EN英语",domain:"en.openaa.com"},
-numbermobi:{name:"NumberMobi · 手机靓号",domain:"numbermobi.com"}
+numbermobi:{name:"NumberMobi · 手机靓号",domain:"numbermobi.com"},other:{name:"其它站点",domain:""}
 };
 var EMAIL="323748@gmail.com";
 var selected=null;
@@ -140,7 +140,7 @@ cards.forEach(function(c){c.setAttribute("aria-pressed",c.getAttribute("data-key
 }
 cards.forEach(function(c){c.addEventListener("click",function(){select(c.getAttribute("data-key"));hint.classList.remove("show")})});
 var params=new URLSearchParams(window.location.search);
-if(params.get("site")) select(params.get("site"));
+select(SITES[params.get("site")]?params.get("site"):"other");
 function fail(msg){hint.textContent=msg;hint.classList.add("show");hint.scrollIntoView({behavior:"smooth",block:"center"})}
 document.getElementById("fbSend").addEventListener("click",function(){
 var content=document.getElementById("fbContent").value.trim();
@@ -150,7 +150,7 @@ if(!content){fail("反馈内容还没写，写几句再发送吧。");document.g
 hint.classList.remove("show");
 var s=SITES[selected];
 var subject="";
-var lines=[content,"","——","反馈站点："+s.name+"（"+s.domain+"）"];
+var lines=[content,"","——","反馈站点："+s.name+(s.domain?"（"+s.domain+"）":"")];
 var from=params.get("from")||document.referrer||"";
 if(from) lines.push("来源页面："+from);
 if(contact) lines.push("联系方式："+contact);
