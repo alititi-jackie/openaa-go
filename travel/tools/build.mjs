@@ -31,7 +31,7 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .topbar{position:sticky;top:0;z-index:100;isolation:isolate;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #e5e7eb}
 .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;font-weight:800;flex:none}
-.brand img{width:34px;height:34px;border-radius:50%;flex:none;display:block}.brand-name{display:flex;align-items:center;gap:8px}.brand-name b{font-size:19px;color:#111;font-weight:800}.brand-name b em{font-style:normal;color:#2563eb}.brand-name .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}.brand-name small{font-size:13px;color:#6b7280;font-weight:400}
+.brand img{width:34px;height:34px;border-radius:50%;flex:none;display:block}.brand-name{display:flex;align-items:center;gap:7px}.brand-name b{font-size:19px;color:#111;font-weight:800;letter-spacing:-.5px}.brand-name b em{font-style:normal;color:#2563eb}.brand-name .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}.brand-name small{font-size:13px;color:#6b7280;font-weight:400}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:8px 0;margin:0 auto 2px}
 .subnav a{white-space:nowrap;padding:6px 12px;border-radius:999px;text-decoration:none;color:#4b5563;font-size:14px}
 .subnav a:hover,.subnav a.on{background:#eff6ff;color:#1d4ed8}
@@ -41,11 +41,11 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .sitenav a{white-space:nowrap;padding:10px 11px;font-size:14px;font-weight:400;line-height:1.4;color:#4b5563;text-decoration:none;border-bottom:2px solid transparent}
 .sitenav a:hover{color:#1d4ed8}
 .sitenav a.on{color:#1d4ed8;font-weight:700;border-bottom-color:#2563eb}
-.sitenav{top:51px}
-@media(max-width:640px){.sitenav{top:49px}}
+.sitenav{top:57px}
+@media(max-width:640px){.sitenav{top:57px}}
 /* Unified sticky OpenAA header actions */
 .header-actions{display:flex;align-items:center;gap:6px;flex:none}
-.icon-action{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid transparent;border-radius:10px;background:transparent;color:#52525b;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .15s,border-color .15s}
+.icon-action{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid transparent;border-radius:10px;background:transparent;color:#52525b;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .15s,border-color .15s}
 .icon-action svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .icon-action:hover{color:#2563eb;border-color:#e5e7eb}
 .icon-action:focus{outline:none}
@@ -53,7 +53,7 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .share-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:120;max-width:calc(100vw - 32px);padding:10px 14px;border-radius:10px;background:#202124;color:#fff;font-size:14px;line-height:1.5;box-shadow:0 8px 28px rgba(0,0,0,.16);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,visibility .18s}
 .share-toast.is-visible{opacity:1;visibility:visible}
 @media(max-width:640px){
-.topbar-in{padding:8px 0}.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}.header-actions{gap:2px}.icon-action{width:36px;height:36px}
+.topbar-in{padding:8px 0}.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}.header-actions{gap:2px}
 }
 .hero{padding:28px 0 16px}.hero h1{font-size:26px;margin:0 0 8px}.hero .lede{color:#4b5563;font-size:16px;margin:0}
 .article h1{font-size:26px;margin:20px 0 8px}.article .meta{color:#6b7280;font-size:13px;margin-bottom:16px}
