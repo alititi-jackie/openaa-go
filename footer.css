@@ -19,3 +19,12 @@
 .sitenav a{white-space:nowrap;padding:10px 11px;font-size:14px;font-weight:400;line-height:1.4;color:#4b5563;text-decoration:none;border-bottom:2px solid transparent}
 .sitenav a:hover{color:#1d4ed8}
 .sitenav a.on{color:#1d4ed8;font-weight:700;border-bottom-color:#2563eb}
+
+/* 家族站点下拉菜单（与各站统一）+ 页脚本站链接 */
+.uft-row a.uft-self-link{font-weight:700;color:#111827}
+.sites-wrap{position:relative;display:flex}
+.sites-menu{position:absolute;right:0;top:calc(100% + 6px);width:136px;padding:6px;background:#fff;border:1px solid #e4e4e7;border-radius:12px;box-shadow:0 4px 14px rgba(32,33,36,.12);z-index:120;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif}
+.sites-menu[hidden]{display:none}
+.sites-menu a{display:flex;align-items:center;min-height:38px;padding:0 10px;border-radius:8px;color:#27272a;font-size:13px;line-height:1.4;text-decoration:none;white-space:nowrap}
+.sites-menu a:hover,.sites-menu a:focus-visible{background:#f4f4f5;outline:none}
+.sites-menu a.sites-self{font-weight:700}
