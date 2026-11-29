@@ -104,7 +104,7 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
 <main class="wrap">${body}</main>
 <footer class="uft">
 <nav class="uft-row" aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button></nav>
-<nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA · 主站</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><span class="uft-self" aria-current="page">Go导航</span><a href="https://numbermobi.com/" target="_blank" rel="noopener">NumberMobi · 手机靓号</a></nav>
+<nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA · 主站</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><span class="uft-self" aria-current="page">Go导航</span><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav>
 <p class="uft-copy">© 2026 OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达</p>
 </footer>
 
