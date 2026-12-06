@@ -39,24 +39,12 @@
   if(!shareButton||!installButton||!navButton||!navMenu||!sitesButton||!sitesMenu)return;
 
   function closeNav(){navMenu.hidden=true;navButton.setAttribute("aria-expanded","false")}
-  function closeSites(){sitesMenu.hidden=true;sitesButton.setAttribute("aria-expanded","false")}
-  function closeMenus(){closeNav();closeSites()}
-  navButton.addEventListener("click",e=>{e.stopPropagation();const open=navMenu.hidden;closeSites();navMenu.hidden=!open;navButton.setAttribute("aria-expanded",open?"true":"false")});
-  sitesButton.addEventListener("click",e=>{e.stopPropagation();const open=sitesMenu.hidden;closeNav();sitesMenu.hidden=!open;sitesButton.setAttribute("aria-expanded",open?"true":"false")});
+  const closeSites=window.OpenAAUI.bindMenu(sitesButton,sitesMenu,closeNav);
+  navButton.addEventListener("click",e=>{e.stopPropagation();const open=navMenu.hidden;closeSites();navMenu.hidden=!open;navButton.setAttribute("aria-expanded",String(open))});
   navMenu.addEventListener("click",e=>e.stopPropagation());
-  sitesMenu.addEventListener("click",e=>e.stopPropagation());
-  document.addEventListener("click",closeMenus);
-  document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenus()});
-
-  async function copyText(value){
-    if(navigator.clipboard&&window.isSecureContext){try{await navigator.clipboard.writeText(value);return true}catch(_){}}
-    const ta=document.createElement("textarea");ta.value=value;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.top="-9999px";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();return ok;
-  }
-  shareButton.addEventListener("click",async()=>{
-    const data={title:"OpenAA · 美国华人生活入口",text:"搜索网络，也搜索华人生活",url:location.href};
-    if(navigator.share){try{await navigator.share(data);return}catch(e){if(e&&e.name==="AbortError")return}}
-    const ok=await copyText(location.href);alert(ok?"链接已复制":"当前浏览器不支持分享，请手动复制地址栏链接。");
-  });
+  document.addEventListener("click",closeNav);
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")closeNav()});
+  shareButton.addEventListener("click",()=>window.OpenAAUI.share({title:"OpenAA · 美国华人生活入口",text:"搜索网络，也搜索华人生活",url:location.href},ok=>alert(ok?"链接已复制":"当前浏览器不支持分享，请手动复制地址栏链接。")));
 
   let deferredInstallPrompt=null;
   window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstallPrompt=e});
