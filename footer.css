@@ -1,3 +1,5 @@
+@import url("/site-layout.css");
+
 /* OpenAA family unified footer — go.openaa.com */
 .uft{margin-top:48px;border-top:1px solid #e5e7eb;padding:24px 16px 28px;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;color:#6b7280}
 .uft-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 20px;margin:0 0 12px;font-size:14px}
