@@ -32,8 +32,9 @@
 
 /* Secondary category navigation: compact, aligned with the content cards; never sticky. */
 .sitenav.nav-categories{position:static;top:auto;z-index:auto;width:calc(100% - 24px);max-width:1016px;margin:14px auto 12px;overflow:hidden;border:1px solid #e5e7eb;border-radius:12px;background:#f4f6fa}
-.sitenav.nav-categories .sitenav-in{max-width:none;width:100%;padding:5px 7px;gap:4px}
-.sitenav.nav-categories a{flex:none;padding:8px 12px;border:0;border-radius:8px;color:#525f70;font-size:13px;line-height:1.4}
+.sitenav.nav-categories .sitenav-in{max-width:none;width:100%;padding:5px 7px;gap:4px;display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.sitenav.nav-categories .sitenav-in::-webkit-scrollbar{display:none}
+.sitenav.nav-categories a{flex:0 0 auto;white-space:nowrap;padding:8px 12px;border:0;border-radius:8px;color:#525f70;font-size:13px;line-height:1.4}
 .sitenav.nav-categories a:hover{background:#e9eef7;color:#1d4ed8}
 .sitenav.nav-categories a.on{border:0;background:#fff;color:#1d4ed8;font-weight:700;box-shadow:0 1px 3px rgba(15,23,42,.08)}
 @media(max-width:640px){.sitenav.nav-categories{width:calc(100% - 24px);margin:12px auto 10px}.sitenav.nav-categories .sitenav-in{padding:5px;gap:3px}.sitenav.nav-categories a{padding:8px 10px;font-size:12px}}

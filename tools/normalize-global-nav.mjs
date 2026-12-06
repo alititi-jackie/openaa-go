@@ -48,7 +48,16 @@ for (const section of sections) {
     const html = fs.readFileSync(file, "utf8");
     const pattern = /<nav\s+class=["']sitenav["'][^>]*>[\s\S]*?<\/nav>/i;
     if (!pattern.test(html)) { skipped++; continue; }
-    const next = html.replace(pattern, navMarkup(activeSection(file)));
+    let next = html.replace(pattern, navMarkup(activeSection(file)));
+    if (section === "nav") {
+      const categoryPattern = /(<nav\\s+class=["']sitenav nav-categories["'][^>]*>[\\s\\S]*?<div class=["']sitenav-in["'][^>]*>)([\\s\\S]*?)(<\\/div>\\s*<\\/nav>)/i;
+      if (categoryPattern.test(next)) {
+        next = next.replace(categoryPattern, (match, before, items, after) => {
+          if (/href=["']https:\\/\\/openaa\\.com\\/navigation["']/.test(items)) return match;
+          return before + items + '<a href="https://openaa.com/navigation" target="_blank" rel="noopener noreferrer">OpenAA导航</a>' + after;
+        });
+      }
+    }
     if (next !== html) { fs.writeFileSync(file, next, "utf8"); changed++; }
   }
 }
