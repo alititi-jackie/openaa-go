@@ -403,6 +403,7 @@
 .app-copy{min-width:0;flex:1}
 .app-en{color:#8a8a93;font-size:11px;font-weight:500}
 .app-arrow{color:#a1a1aa;font-size:22px;line-height:1}
+.app-store-search{margin:14px 0 16px;padding:16px;border:1px solid #e8e8ed;border-radius:16px;background:#fff;text-align:center}.app-store-search-title{margin-bottom:8px;color:#52525b;font-size:14px;font-weight:700}.app-store-search a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:12px;background:#eff6ff;color:#1d4ed8;font-size:13px;font-weight:700}.app-store-search a:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}
 .app-note{margin-top:12px;padding:14px 14px 16px;border:1px solid #e8e8ed;border-radius:16px;background:#fff;color:#71717a;font-size:12px;line-height:1.75}
 .app-note p{margin:0 0 5px}
 .app-note p:last-child{margin-bottom:0}
@@ -435,7 +436,6 @@
 <input class="search" id="search" type="search" autocomplete="off" placeholder="搜索微信、Amazon、Google Maps…">
 </section>
 <nav class="jump" aria-label="APP分类">
-<a href="#popular">常用</a>
 <a href="#social">社交通讯</a>
 <a href="#work">工作求职</a>
 <a href="#travel">出行旅游</a>
@@ -444,18 +444,6 @@
 <a href="#other">其它</a>
 </nav>
 <div id="sections">
-<section class="section app-section" id="popular" data-section="popular"><div class="title">常用</div><div class="grid"><a class="item app-item" href="#" data-app="wechat" aria-label="下载 微信"><i class="ico">WE</i><div class="app-copy"><div class="name">微信 <span class="app-en">WeChat</span></div><div class="desc">中国应用；美国区商店可用性可能变化，下载前确认开发者为腾讯。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="whatsapp" aria-label="下载 WhatsApp"><i class="ico">WH</i><div class="app-copy"><div class="name">WhatsApp</div><div class="desc">美国常用即时通讯应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="google-maps" aria-label="下载 谷歌地图"><i class="ico">GO</i><div class="app-copy"><div class="name">谷歌地图 <span class="app-en">Google Maps</span></div><div class="desc">美国驾车、步行和公共交通导航常用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="youtube" aria-label="下载 YouTube"><i class="ico">YO</i><div class="app-copy"><div class="name">YouTube</div><div class="desc">视频、直播与创作者内容。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="amazon" aria-label="下载 亚马逊"><i class="ico">AM</i><div class="app-copy"><div class="name">亚马逊 <span class="app-en">Amazon Shopping</span></div><div class="desc">美国常用综合购物平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="chatgpt" aria-label="下载 ChatGPT"><i class="ico">CH</i><div class="app-copy"><div class="name">ChatGPT</div><div class="desc">OpenAI 官方应用；认准开发者 OpenAI。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="uber" aria-label="下载 优步"><i class="ico">UB</i><div class="app-copy"><div class="name">优步 <span class="app-en">Uber</span></div><div class="desc">打车与出行服务；价格和服务范围因地区而异。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="facebook" aria-label="下载 Facebook"><i class="ico">FA</i><div class="app-copy"><div class="name">Facebook</div><div class="desc">社交网络与本地社群。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="gmail" aria-label="下载 Gmail"><i class="ico">GM</i><div class="app-copy"><div class="name">Gmail</div><div class="desc">Google 邮箱服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="alipay" aria-label="下载 支付宝"><i class="ico">AL</i><div class="app-copy"><div class="name">支付宝 <span class="app-en">Alipay</span></div><div class="desc">中国支付应用；海外账户及功能可能有限制。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="tiktok" aria-label="下载 TikTok"><i class="ico">TI</i><div class="app-copy"><div class="name">TikTok</div><div class="desc">国际版短视频平台；与中国大陆版抖音不是同一个应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
-<a class="item app-item" href="#" data-app="doordash" aria-label="下载 DoorDash"><i class="ico">DO</i><div class="app-copy"><div class="name">DoorDash</div><div class="desc">美国外卖与本地配送服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
 <section class="section app-section" id="social" data-section="social"><div class="title">社交通讯</div><div class="grid"><a class="item app-item" href="#" data-app="wechat" aria-label="下载 微信"><i class="ico">WE</i><div class="app-copy"><div class="name">微信 <span class="app-en">WeChat</span></div><div class="desc">中国应用；美国区商店可用性可能变化，下载前确认开发者为腾讯。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
 <a class="item app-item" href="#" data-app="whatsapp" aria-label="下载 WhatsApp"><i class="ico">WH</i><div class="app-copy"><div class="name">WhatsApp</div><div class="desc">美国常用即时通讯应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
 <a class="item app-item" href="#" data-app="qq" aria-label="下载 QQ"><i class="ico">QQ</i><div class="app-copy"><div class="name">QQ</div><div class="desc">中国应用；部分功能和商店供应情况可能受地区影响。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
@@ -513,7 +501,11 @@
 <a class="item app-item" href="#" data-app="google-photos" aria-label="下载 Google 相册"><i class="ico">GO</i><div class="app-copy"><div class="name">Google 相册 <span class="app-en">Google Photos</span></div><div class="desc">照片备份、整理与分享。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
 <a class="item app-item" href="#" data-app="google-authenticator" aria-label="下载 Google 身份验证器"><i class="ico">GO</i><div class="app-copy"><div class="name">Google 身份验证器 <span class="app-en">Google Authenticator</span></div><div class="desc">两步验证动态验证码工具。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
 </div>
-<div class="empty" id="empty">没有找到相关 APP。<br><a id="store-search-link" class="my-nav" href="#" target="_blank" rel="noopener noreferrer">在当前应用商店搜索</a></div>
+<div class="empty" id="empty">没有找到匹配的 APP。</div>
+<div class="app-store-search">
+  <div class="app-store-search-title">没有找到想要的 APP？</div>
+  <a id="store-search-link" href="https://apps.apple.com/us/search?term=" target="_blank" rel="noopener noreferrer">去应用商店直接搜索 →</a>
+</div>
 <div class="app-note">
 <p>下载提示：请确认应用开发者及应用名称，优先从 Apple App Store 或 Google Play 官方商店下载。</p>
 <p>部分中国应用可能因国家或地区设置而无法下载；应用名称、供应情况及功能可能随商店政策变化。</p>
