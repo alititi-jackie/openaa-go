@@ -11,8 +11,8 @@ const sections = ["nav", "guides", "places", "travel"];
 const links = [
   ["Go首页", "https://go.openaa.com/"],
   ["生活指南", "https://go.openaa.com/guides/"],
-  ["美国中文地名", "https://go.openaa.com/places/"],
-  ["美国旅游攻略", "https://go.openaa.com/travel/"],
+  ["中文地名", "https://go.openaa.com/places/"],
+  ["旅游攻略", "https://go.openaa.com/travel/"],
   ["常用导航", "https://go.openaa.com/nav/onegobuy.html"],
 ];
 
