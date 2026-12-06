@@ -36,7 +36,7 @@ if(input&&results){
 }
 var path=location.pathname.replace(/\/+$/,"").split("/").pop();
 var detail=apps.find(function(a){return a.slug===path});
-if(detail){document.querySelectorAll('[data-store-link="apple"]').forEach(function(a){a.dataset.apple=appleUrl(detail)});document.querySelectorAll('[data-store-link="android"]').forEach(function(a){a.dataset.android=playUrl(detail)})}
+if(detail){document.querySelectorAll('[data-store-link="apple"]').forEach(function(a){a.dataset.apple=appleUrl(detail)});document.querySelectorAll('[data-store-link="android"]').forEach(function(a){a.dataset.android=playUrl(detail)});setPlatform(platform)}
 });
 setPlatform(platform);
 var siteBtn=document.querySelector("[data-sites-btn]"),menu=document.getElementById("sitesMenu");
