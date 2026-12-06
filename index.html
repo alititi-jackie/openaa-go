@@ -179,6 +179,10 @@
 <body>
   <header class="topbar" aria-label="页面操作">
     <div class="nav-wrap">
+      <button class="top-action" id="sitesButton" type="button" aria-label="OpenAA 家族站点" title="OpenAA 家族站点" aria-expanded="false" aria-controls="sitesMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></button>
+      <nav class="nav-menu" id="sitesMenu" aria-label="OpenAA 家族站点" hidden><a href="https://openaa.com/" target="_blank" rel="noopener noreferrer">OpenAA <span>↗</span></a><a href="https://go.openaa.com/" aria-current="page">Go导航 <span>↗</span></a><a href="https://en.openaa.com/" target="_blank" rel="noopener noreferrer">EN英语 <span>↗</span></a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener noreferrer">DMV题库 <span>↗</span></a><a href="https://tools.openaa.com/" target="_blank" rel="noopener noreferrer">Tools工具 <span>↗</span></a><a href="https://number.openaa.com/" target="_blank" rel="noopener noreferrer">Number手机靓号 <span>↗</span></a></nav>
+    </div>
+    <div class="nav-wrap">
       <button class="top-action" id="navButton" type="button" aria-label="打开导航菜单" title="导航" aria-expanded="false" aria-controls="navMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
       <nav class="nav-menu" id="navMenu" aria-label="导航页面" hidden> <a href="./guides/" target="_blank" rel="noopener noreferrer">生活指南 <span>↗</span></a> <a href="./places/" target="_blank" rel="noopener noreferrer">中文地名 <span>↗</span></a> <a href="./travel/" target="_blank" rel="noopener noreferrer">旅游攻略 <span>↗</span></a> <a href="./nav/shop.html" target="_blank" rel="noopener noreferrer">常用导航 <span>↗</span></a> </nav>
     </div>
@@ -237,7 +241,7 @@
     (()=>{
       "use strict";
       const STORAGE_KEY="openaa-go-search-engine";
-      const form=document.getElementById("searchForm"),input=document.getElementById("searchInput"),select=document.getElementById("engineSelect"),tabs=Array.from(document.querySelectorAll(".engine-tab")),shareButton=document.getElementById("shareButton"),installButton=document.getElementById("installButton"),navButton=document.getElementById("navButton"),navMenu=document.getElementById("navMenu");
+      const form=document.getElementById("searchForm"),input=document.getElementById("searchInput"),select=document.getElementById("engineSelect"),tabs=Array.from(document.querySelectorAll(".engine-tab")),shareButton=document.getElementById("shareButton"),installButton=document.getElementById("installButton"),navButton=document.getElementById("navButton"),navMenu=document.getElementById("navMenu"),sitesButton=document.getElementById("sitesButton"),sitesMenu=document.getElementById("sitesMenu");
       let deferredInstallPrompt=null;
       const shortcuts=document.getElementById("shortcuts");
       const shortcutItems=Array.from(shortcuts.querySelectorAll(".shortcut"));
@@ -282,8 +286,11 @@
       function toUrl(v){return /^https?:\/\//i.test(v)?v:"https://"+v}
       async function copyText(value){if(navigator.clipboard&&window.isSecureContext){try{await navigator.clipboard.writeText(value);return true}catch(_){}}const ta=document.createElement("textarea");ta.value=value;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.top="-9999px";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();return ok}
       function closeNav(){navMenu.hidden=true;navButton.setAttribute("aria-expanded","false")}
-      navButton.addEventListener("click",e=>{e.stopPropagation();const open=navMenu.hidden;navMenu.hidden=!open;navButton.setAttribute("aria-expanded",open?"true":"false")});
-      navMenu.addEventListener("click",e=>e.stopPropagation());document.addEventListener("click",closeNav);document.addEventListener("keydown",e=>{if(e.key==="Escape")closeNav()});
+      function closeSites(){sitesMenu.hidden=true;sitesButton.setAttribute("aria-expanded","false")}
+      function closeMenus(){closeNav();closeSites()}
+      navButton.addEventListener("click",e=>{e.stopPropagation();const open=navMenu.hidden;closeSites();navMenu.hidden=!open;navButton.setAttribute("aria-expanded",open?"true":"false")});
+      sitesButton.addEventListener("click",e=>{e.stopPropagation();const open=sitesMenu.hidden;closeNav();sitesMenu.hidden=!open;sitesButton.setAttribute("aria-expanded",open?"true":"false")});
+      navMenu.addEventListener("click",e=>e.stopPropagation());sitesMenu.addEventListener("click",e=>e.stopPropagation());document.addEventListener("click",closeMenus);document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenus()});
       select.addEventListener("change",()=>setEngine(select.value,true));tabs.forEach(t=>t.addEventListener("click",()=>setEngine(t.dataset.engine,true)));
       form.addEventListener("submit",e=>{e.preventDefault();const q=input.value.trim();if(!q){input.focus();return}const url=looksLikeUrl(q)?toUrl(q):engines[normalizeEngine(select.value)].buildUrl(q);const opened=window.open(url,"_blank","noopener,noreferrer");if(opened)opened.opener=null});
       shareButton.addEventListener("click",async()=>{const data={title:"OpenAA · 美国华人生活入口",text:"搜索网络，也搜索华人生活",url:location.href};if(navigator.share){try{await navigator.share(data);return}catch(e){if(e&&e.name==="AbortError")return}}const ok=await copyText(location.href);alert(ok?"链接已复制":"当前浏览器不支持分享，请手动复制地址栏链接。")});
