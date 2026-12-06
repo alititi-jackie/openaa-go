@@ -13,7 +13,7 @@ const links = [
   ["生活指南", "https://go.openaa.com/guides/"],
   ["中文地名", "https://go.openaa.com/places/"],
   ["旅游攻略", "https://go.openaa.com/travel/"],
-  ["常用导航", "https://go.openaa.com/nav/onegobuy.html"],
+  ["常用导航", "https://go.openaa.com/nav/shop.html"],
 ];
 
 function walk(dir) {
