@@ -1,0 +1,55 @@
+#!/usr/bin/env node
+/**
+ * Enforce the shared five-link global navigation at deploy time.
+ * Keeps the first-level bar sticky; the nav-category sub-bar is styled separately.
+ */
+import fs from "node:fs";
+import path from "node:path";
+
+const root = process.cwd();
+const sections = ["nav", "guides", "places", "travel"];
+const links = [
+  ["Go首页", "https://go.openaa.com/"],
+  ["生活指南", "https://go.openaa.com/guides/"],
+  ["美国中文地名", "https://go.openaa.com/places/"],
+  ["美国旅游攻略", "https://go.openaa.com/travel/"],
+  ["常用导航", "https://go.openaa.com/nav/onegobuy.html"],
+];
+
+function walk(dir) {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) return walk(full);
+    return entry.isFile() && entry.name.toLowerCase().endsWith(".html") ? [full] : [];
+  });
+}
+function activeSection(file) {
+  const relative = path.relative(root, file).split(path.sep).join("/");
+  if (relative.startsWith("nav/")) return "nav";
+  if (relative.startsWith("guides/")) return "guides";
+  if (relative.startsWith("places/")) return "places";
+  if (relative.startsWith("travel/")) return "travel";
+  return null;
+}
+function navMarkup(active) {
+  const activeIndex = ({ guides: 1, places: 2, travel: 3, nav: 4 })[active];
+  const anchors = links.map(([label, href], index) =>
+    '<a href="' + href + '"' + (index === activeIndex ? ' class="on" aria-current="page"' : "") + ">" + label + "</a>"
+  ).join("");
+  return '<nav class="sitenav" aria-label="全站导航"><div class="sitenav-in">' + anchors + "</div></nav>";
+}
+
+let scanned = 0, changed = 0, skipped = 0;
+for (const section of sections) {
+  const dir = path.join(root, section);
+  if (!fs.existsSync(dir)) continue;
+  for (const file of walk(dir)) {
+    scanned++;
+    const html = fs.readFileSync(file, "utf8");
+    const pattern = /<nav\s+class=["']sitenav["'][^>]*>[\s\S]*?<\/nav>/i;
+    if (!pattern.test(html)) { skipped++; continue; }
+    const next = html.replace(pattern, navMarkup(activeSection(file)));
+    if (next !== html) { fs.writeFileSync(file, next, "utf8"); changed++; }
+  }
+}
+console.log("Global navigation: scanned " + scanned + ", updated " + changed + ", skipped " + skipped);

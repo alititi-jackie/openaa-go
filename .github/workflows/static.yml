@@ -53,6 +53,8 @@ jobs:
           node travel/tools/validate.mjs
       - name: Generate and validate sitemaps
         run: node guides/tools/build-sitemap.mjs
+      - name: Normalize global navigation across all sections
+        run: node tools/normalize-global-nav.mjs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
