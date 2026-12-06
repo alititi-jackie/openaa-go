@@ -42,6 +42,8 @@ jobs:
         run: node guides/tools/build-sitemap.mjs
       - name: Normalize global navigation across all sections
         run: node tools/normalize-global-nav.mjs
+      - name: Sync shared homepage UI
+        run: node tools/sync-home-ui.mjs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
