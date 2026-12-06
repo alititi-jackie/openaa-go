@@ -50,12 +50,15 @@ for (const section of sections) {
     if (!pattern.test(html)) { skipped++; continue; }
     let next = html.replace(pattern, navMarkup(activeSection(file)));
     if (section === "nav") {
-      const categoryPattern = /(<nav\\s+class=["']sitenav nav-categories["'][^>]*>[\\s\\S]*?<div class=["']sitenav-in["'][^>]*>)([\\s\\S]*?)(<\\/div>\\s*<\\/nav>)/i;
-      if (categoryPattern.test(next)) {
-        next = next.replace(categoryPattern, (match, before, items, after) => {
-          if (/href=["']https:\\/\\/openaa\\.com\\/navigation["']/.test(items)) return match;
-          return before + items + '<a href="https://openaa.com/navigation" target="_blank" rel="noopener noreferrer">OpenAA导航</a>' + after;
-        });
+      const categoryStart = next.indexOf('<nav class="sitenav nav-categories"');
+      if (categoryStart >= 0) {
+        const categoryEnd = next.indexOf("</nav>", categoryStart);
+        const closeDiv = next.lastIndexOf("</div>", categoryEnd);
+        const categoryMarkup = next.slice(categoryStart, categoryEnd + 6);
+        if (closeDiv >= categoryStart && !categoryMarkup.includes('https://openaa.com/navigation')) {
+          const link = '<a href="https://openaa.com/navigation" target="_blank" rel="noopener noreferrer">OpenAA导航</a>';
+          next = next.slice(0, closeDiv) + link + next.slice(closeDiv);
+        }
       }
     }
     if (next !== html) { fs.writeFileSync(file, next, "utf8"); changed++; }
