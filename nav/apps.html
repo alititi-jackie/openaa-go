@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>美国华人常用APP｜OpenAA</title>
+<meta name="description" content="收集美国华人常用APP，支持 Apple App Store 和 Google Play，直接点击进入应用商店下载。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://go.openaa.com/nav/apps.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpenAA">
+<meta property="og:title" content="美国华人常用APP｜OpenAA">
+<meta property="og:description" content="收集美国华人常用APP，直接点击进入应用商店下载。">
+<meta property="og:url" content="https://go.openaa.com/nav/apps.html">
+<meta property="og:image" content="https://img.openaa.com/logo.png">
+<link rel="icon" href="https://img.openaa.com/favicon.ico">
+<link rel="apple-touch-icon" href="https://img.openaa.com/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"美国华人常用APP","url":"https://go.openaa.com/nav/apps.html","description":"收集美国华人常用APP，直接点击进入应用商店下载。","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"OpenAA","url":"https://openaa.com/"}}</script>
+<style>
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #f4f4f7;
+      color: #18181b;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .shell {
+      max-width: 1040px;
+      min-height: 100vh;
+      margin: auto;
+    }
+
+    
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      isolation: isolate;
+      background: rgba(255, 255, 255, .94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .topbar-in {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-sizing: border-box;
+      max-width: 1040px;
+      min-height: 56px;
+      margin: 0 auto;
+      padding: 8px 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      color: #111827;
+      font-weight: 800;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .brand img {
+      display: block;
+      flex: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+    }
+
+    .brand-name {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+      white-space: nowrap;
+    }
+
+    .brand-name b {
+      color: #111;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+
+    .brand-name b em {
+      color: #2563eb;
+      font-style: normal;
+    }
+
+    .brand-name .brand-dot {
+      flex: none;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #9ca3af;
+    }
+
+    .brand-name small {
+      color: #6b7280;
+      font-size: 13px;
+      font-weight: 400;
+      white-space: nowrap;
+    }
+
+    .header-actions {
+      display: flex;
+      flex: none;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .icon-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      background: transparent;
+      color: #52525b;
+      text-decoration: none;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+      transition: color .15s, border-color .15s;
+    }
+
+    .icon-action svg {
+      display: block;
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .icon-action:hover {
+      color: #2563eb;
+      border-color: #e5e7eb;
+    }
+
+    .icon-action:focus {
+      outline: none;
+    }
+
+    .icon-action:focus-visible {
+      outline: 2px solid #93c5fd;
+      outline-offset: 2px;
+    }
+
+    .icon-action:active {
+      background: transparent;
+    }
+
+    .share-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      z-index: 120;
+      max-width: calc(100vw - 32px);
+      padding: 10px 14px;
+      transform: translateX(-50%);
+      border-radius: 10px;
+      background: #202124;
+      color: #fff;
+      font-size: 14px;
+      line-height: 1.5;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, .16);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity .18s, visibility .18s;
+    }
+
+    .share-toast.is-visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    @media (max-width: 380px) {
+      .topbar-in { gap: 8px; padding-right: 12px; padding-left: 12px; }
+      .brand { gap: 7px; }
+      .brand img { width: 32px; height: 32px; }
+      .brand-name { gap: 5px; }
+      .brand-name b { font-size: 17px; }
+      .brand-name small { font-size: 11px; }
+      .header-actions { gap: 2px; }
+          }
+
+    .main {
+      padding: 14px 12px 28px;
+    }
+
+    .hero,
+    .section {
+      margin-bottom: 12px;
+      background: #fff;
+      border: 1px solid #e8e8ed;
+      border-radius: 16px;
+    }
+
+    .hero {
+      padding: 18px 16px;
+    }
+
+    .hero h1 {
+      margin: 0 0 7px;
+      font-size: 22px;
+    }
+
+    .hero p {
+      margin: 0;
+      color: #71717a;
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .my-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      padding: 8px 12px;
+      border: 1px solid #dbe3ee;
+      border-radius: 999px;
+      background: #f8fafc;
+      color: #475569;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .my-nav svg {
+      width: 15px;
+      height: 15px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .search {
+      width: 100%;
+      height: 46px;
+      margin-top: 13px;
+      padding: 0 14px;
+      border: 1px solid #e4e4e7;
+      border-radius: 14px;
+      outline: none;
+      background: #f8fafc;
+      font-size: 14px;
+    }
+
+    .search:focus {
+      border-color: #3b82f6;
+      background: #fff;
+    }
+
+    .jump {
+      display: flex;
+      gap: 7px;
+      overflow: auto;
+      padding: 0 0 12px;
+      scrollbar-width: none;
+    }
+
+    .jump a {
+      padding: 7px 11px;
+      border: 1px solid #e4e4e7;
+      border-radius: 999px;
+      background: #fff;
+      color: #475569;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .section {
+      overflow: hidden;
+    }
+
+    .title {
+      padding: 14px 14px 8px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      padding: 0 8px 8px;
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 9px;
+      border-radius: 11px;
+    }
+
+    .item:hover {
+      background: #f5f7fa;
+    }
+
+    .ico {
+      display: grid;
+      flex: 0 0 38px;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border: 1px solid #e7eaf0;
+      border-radius: 10px;
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 11px;
+      font-style: normal;
+      font-weight: 800;
+    }
+
+    .name {
+      font-size: 14px;
+      font-weight: 750;
+    }
+
+    .desc {
+      margin-top: 3px;
+      color: #8a8a93;
+      font-size: 11px;
+    }
+
+    .empty {
+      display: none;
+      padding: 22px;
+      border: 1px dashed #d4d4d8;
+      border-radius: 16px;
+      background: #fff;
+      color: #8a8a93;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .foot {
+      padding: 8px 0 18px;
+      color: #a1a1aa;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (min-width: 600px) {
+      .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 380px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  .sitenav { top: 57px; }
+
+/* App page controls; base typography, spacing and layout follow OneGoBuy. */
+.store-switch{display:flex;gap:8px;margin-top:13px}
+.store-btn{flex:1;min-height:40px;border:1px solid #e4e4e7;border-radius:12px;background:#fff;color:#52525b;font-size:13px;font-weight:700;cursor:pointer}
+.store-btn.is-active{border-color:#2563eb;background:#eff6ff;color:#1d4ed8}
+.app-item{min-width:0}
+.app-copy{min-width:0;flex:1}
+.app-en{color:#8a8a93;font-size:11px;font-weight:500}
+.app-arrow{color:#a1a1aa;font-size:22px;line-height:1}
+.app-note{margin-top:12px;padding:14px 14px 16px;border:1px solid #e8e8ed;border-radius:16px;background:#fff;color:#71717a;font-size:12px;line-height:1.75}
+.app-note p{margin:0 0 5px}
+.app-note p:last-child{margin-bottom:0}
+.app-section[hidden]{display:none}
+@media(max-width:380px){.store-btn{font-size:12px}}
+</style>
+<script defer src="https://openaa.com/analytics/tracker.js"></script>
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/footer.css">
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+      <a class="brand" href="/nav/apps.html" aria-label="美国华人常用APP"><img src="/logo.png" width="34" height="34" alt="OpenAA"><span class="brand-name"><b><em>Open</em>AA</b><i class="brand-dot" aria-hidden="true"></i><small>美国华人常用APP</small></span></a>
+      <div class="header-actions">
+        <div class="sites-wrap"><button class="icon-action" type="button" data-sites-btn aria-label="OpenAA 家族站点" title="OpenAA 家族站点" aria-expanded="false" aria-controls="sitesMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></button><nav class="sites-menu" id="sitesMenu" aria-label="OpenAA 家族站点" hidden><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a class="sites-self" href="https://go.openaa.com/" aria-current="page">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav></div>
+        <button class="icon-action" type="button" id="share-page" aria-label="分享当前页面" title="分享当前页面"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4"></path><path d="m8.7 13.3 6.6 4.4"></path></svg></button>
+      </div>
+    </div></header>
+<nav class="sitenav" aria-label="全站导航"><div class="sitenav-in"><a href="/">Go首页</a><a href="/guides/">生活指南</a><a href="/places/">美国中文地名</a><a href="/travel/">美国旅游攻略</a><a href="/nav/onegobuy.html" class="on" aria-current="page">购物导航</a><a href="/nav/ai.html">AI工具</a><a href="/nav/bank.html">银行金融</a><a href="/nav/dmv.html">DMV官网</a></div></nav>
+<div class="shell">
+<main class="main">
+<section class="hero">
+<h1>美国华人常用APP</h1>
+<p>收集美国华人常用APP，直接点击进入应用商店下载。</p>
+<div class="store-switch" role="group" aria-label="选择应用商店">
+<button class="store-btn" type="button" data-store="apple">Apple App Store</button>
+<button class="store-btn" type="button" data-store="google">Google Play</button>
+</div>
+<input class="search" id="search" type="search" autocomplete="off" placeholder="搜索微信、Amazon、Google Maps…">
+</section>
+<nav class="jump" aria-label="APP分类">
+<a href="#popular">常用</a>
+<a href="#social">社交通讯</a>
+<a href="#work">工作求职</a>
+<a href="#travel">出行旅游</a>
+<a href="#shopping">购物餐饮</a>
+<a href="#finance">银行支付</a>
+<a href="#other">其它</a>
+</nav>
+<div id="sections">
+<section class="section app-section" id="popular" data-section="popular"><div class="title">常用</div><div class="grid"><a class="item app-item" href="#" data-app="wechat" aria-label="下载 微信"><i class="ico">WE</i><div class="app-copy"><div class="name">微信 <span class="app-en">WeChat</span></div><div class="desc">中国应用；美国区商店可用性可能变化，下载前确认开发者为腾讯。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="whatsapp" aria-label="下载 WhatsApp"><i class="ico">WH</i><div class="app-copy"><div class="name">WhatsApp</div><div class="desc">美国常用即时通讯应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="google-maps" aria-label="下载 谷歌地图"><i class="ico">GO</i><div class="app-copy"><div class="name">谷歌地图 <span class="app-en">Google Maps</span></div><div class="desc">美国驾车、步行和公共交通导航常用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="youtube" aria-label="下载 YouTube"><i class="ico">YO</i><div class="app-copy"><div class="name">YouTube</div><div class="desc">视频、直播与创作者内容。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="amazon" aria-label="下载 亚马逊"><i class="ico">AM</i><div class="app-copy"><div class="name">亚马逊 <span class="app-en">Amazon Shopping</span></div><div class="desc">美国常用综合购物平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="chatgpt" aria-label="下载 ChatGPT"><i class="ico">CH</i><div class="app-copy"><div class="name">ChatGPT</div><div class="desc">OpenAI 官方应用；认准开发者 OpenAI。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="uber" aria-label="下载 优步"><i class="ico">UB</i><div class="app-copy"><div class="name">优步 <span class="app-en">Uber</span></div><div class="desc">打车与出行服务；价格和服务范围因地区而异。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="facebook" aria-label="下载 Facebook"><i class="ico">FA</i><div class="app-copy"><div class="name">Facebook</div><div class="desc">社交网络与本地社群。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="gmail" aria-label="下载 Gmail"><i class="ico">GM</i><div class="app-copy"><div class="name">Gmail</div><div class="desc">Google 邮箱服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="alipay" aria-label="下载 支付宝"><i class="ico">AL</i><div class="app-copy"><div class="name">支付宝 <span class="app-en">Alipay</span></div><div class="desc">中国支付应用；海外账户及功能可能有限制。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="tiktok" aria-label="下载 TikTok"><i class="ico">TI</i><div class="app-copy"><div class="name">TikTok</div><div class="desc">国际版短视频平台；与中国大陆版抖音不是同一个应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="doordash" aria-label="下载 DoorDash"><i class="ico">DO</i><div class="app-copy"><div class="name">DoorDash</div><div class="desc">美国外卖与本地配送服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
+<section class="section app-section" id="social" data-section="social"><div class="title">社交通讯</div><div class="grid"><a class="item app-item" href="#" data-app="wechat" aria-label="下载 微信"><i class="ico">WE</i><div class="app-copy"><div class="name">微信 <span class="app-en">WeChat</span></div><div class="desc">中国应用；美国区商店可用性可能变化，下载前确认开发者为腾讯。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="whatsapp" aria-label="下载 WhatsApp"><i class="ico">WH</i><div class="app-copy"><div class="name">WhatsApp</div><div class="desc">美国常用即时通讯应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="qq" aria-label="下载 QQ"><i class="ico">QQ</i><div class="app-copy"><div class="name">QQ</div><div class="desc">中国应用；部分功能和商店供应情况可能受地区影响。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="telegram" aria-label="下载 Telegram"><i class="ico">TE</i><div class="app-copy"><div class="name">Telegram</div><div class="desc">即时通讯应用；请从官方商店页面下载。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="facebook" aria-label="下载 Facebook"><i class="ico">FA</i><div class="app-copy"><div class="name">Facebook</div><div class="desc">社交网络与本地社群。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="instagram" aria-label="下载 Instagram"><i class="ico">IN</i><div class="app-copy"><div class="name">Instagram</div><div class="desc">照片、短视频与社交平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="tiktok" aria-label="下载 TikTok"><i class="ico">TI</i><div class="app-copy"><div class="name">TikTok</div><div class="desc">国际版短视频平台；与中国大陆版抖音不是同一个应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="xiaohongshu" aria-label="下载 小红书"><i class="ico">RE</i><div class="app-copy"><div class="name">小红书 <span class="app-en">REDnote</span></div><div class="desc">商店名称可能显示 REDnote；中国与美国地区供应情况可能不同。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="weibo" aria-label="下载 微博"><i class="ico">WE</i><div class="app-copy"><div class="name">微博 <span class="app-en">Weibo</span></div><div class="desc">中国社交媒体应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="youtube" aria-label="下载 YouTube"><i class="ico">YO</i><div class="app-copy"><div class="name">YouTube</div><div class="desc">视频、直播与创作者内容。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
+<section class="section app-section" id="work" data-section="work"><div class="title">工作求职</div><div class="grid"><a class="item app-item" href="#" data-app="wechatwork" aria-label="下载 企业微信"><i class="ico">WE</i><div class="app-copy"><div class="name">企业微信 <span class="app-en">WeCom</span></div><div class="desc">企业沟通与办公；需确认企业是否使用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="dingtalk" aria-label="下载 钉钉"><i class="ico">DI</i><div class="app-copy"><div class="name">钉钉 <span class="app-en">DingTalk</span></div><div class="desc">中国企业常用协作工具。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="gmail" aria-label="下载 Gmail"><i class="ico">GM</i><div class="app-copy"><div class="name">Gmail</div><div class="desc">Google 邮箱服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="google-drive" aria-label="下载 Google 云端硬盘"><i class="ico">GO</i><div class="app-copy"><div class="name">Google 云端硬盘 <span class="app-en">Google Drive</span></div><div class="desc">文件存储、共享与协作。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="indeed" aria-label="下载 Indeed"><i class="ico">IN</i><div class="app-copy"><div class="name">Indeed <span class="app-en">Indeed Job Search</span></div><div class="desc">美国招聘与求职平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="linkedin" aria-label="下载 领英"><i class="ico">LI</i><div class="app-copy"><div class="name">领英 <span class="app-en">LinkedIn</span></div><div class="desc">职业社交、招聘与行业人脉。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="ziprecruiter" aria-label="下载 ZipRecruiter"><i class="ico">ZI</i><div class="app-copy"><div class="name">ZipRecruiter</div><div class="desc">美国求职与招聘平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
+<section class="section app-section" id="travel" data-section="travel"><div class="title">出行旅游</div><div class="grid"><a class="item app-item" href="#" data-app="google-maps" aria-label="下载 谷歌地图"><i class="ico">GO</i><div class="app-copy"><div class="name">谷歌地图 <span class="app-en">Google Maps</span></div><div class="desc">美国驾车、步行和公共交通导航常用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="apple-maps" aria-label="下载 苹果地图"><i class="ico">AP</i><div class="app-copy"><div class="name">苹果地图 <span class="app-en">Apple Maps</span></div><div class="desc">iPhone 内置地图；Android 不提供同等官方应用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="waze" aria-label="下载 Waze"><i class="ico">WA</i><div class="app-copy"><div class="name">Waze</div><div class="desc">社区路况与驾车导航。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="uber" aria-label="下载 优步"><i class="ico">UB</i><div class="app-copy"><div class="name">优步 <span class="app-en">Uber</span></div><div class="desc">打车与出行服务；价格和服务范围因地区而异。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="lyft" aria-label="下载 Lyft"><i class="ico">LY</i><div class="app-copy"><div class="name">Lyft</div><div class="desc">美国常见网约车平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="airbnb" aria-label="下载 爱彼迎"><i class="ico">AI</i><div class="app-copy"><div class="name">爱彼迎 <span class="app-en">Airbnb</span></div><div class="desc">短租住宿与体验预订。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="expedia" aria-label="下载 Expedia"><i class="ico">EX</i><div class="app-copy"><div class="name">Expedia</div><div class="desc">机票、酒店和旅行预订。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="trip-com" aria-label="下载 携程国际版"><i class="ico">TR</i><div class="app-copy"><div class="name">携程国际版 <span class="app-en">Trip.com</span></div><div class="desc">国际旅行预订；与中国大陆携程 App 版本有所区别。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="12306" aria-label="下载 铁路12306"><i class="ico">CH</i><div class="app-copy"><div class="name">铁路12306 <span class="app-en">China Railway 12306</span></div><div class="desc">中国铁路官方购票应用；主要服务中国境内铁路出行。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
+<section class="section app-section" id="shopping" data-section="shopping"><div class="title">购物餐饮</div><div class="grid"><a class="item app-item" href="#" data-app="taobao" aria-label="下载 淘宝"><i class="ico">TA</i><div class="app-copy"><div class="name">淘宝 <span class="app-en">Taobao</span></div><div class="desc">中国电商平台；美国区商店供应情况可能变化。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="amazon" aria-label="下载 亚马逊"><i class="ico">AM</i><div class="app-copy"><div class="name">亚马逊 <span class="app-en">Amazon Shopping</span></div><div class="desc">美国常用综合购物平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="walmart" aria-label="下载 沃尔玛"><i class="ico">WA</i><div class="app-copy"><div class="name">沃尔玛 <span class="app-en">Walmart</span></div><div class="desc">购物、门店服务与订单管理。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="target" aria-label="下载 Target"><i class="ico">TA</i><div class="app-copy"><div class="name">Target</div><div class="desc">美国零售与门店自提服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="costco" aria-label="下载 好市多"><i class="ico">CO</i><div class="app-copy"><div class="name">好市多 <span class="app-en">Costco</span></div><div class="desc">会员制零售商；部分功能需会员。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="temu" aria-label="下载 Temu"><i class="ico">TE</i><div class="app-copy"><div class="name">Temu</div><div class="desc">跨境购物平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="doordash" aria-label="下载 DoorDash"><i class="ico">DO</i><div class="app-copy"><div class="name">DoorDash</div><div class="desc">美国外卖与本地配送服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="ubereats" aria-label="下载 Uber Eats"><i class="ico">UB</i><div class="app-copy"><div class="name">Uber Eats</div><div class="desc">餐饮外卖与配送。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="grubhub" aria-label="下载 Grubhub"><i class="ico">GR</i><div class="app-copy"><div class="name">Grubhub</div><div class="desc">餐饮外卖平台。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="instacart" aria-label="下载 Instacart"><i class="ico">IN</i><div class="app-copy"><div class="name">Instacart</div><div class="desc">超市杂货配送与自提。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="yelp" aria-label="下载 Yelp"><i class="ico">YE</i><div class="app-copy"><div class="name">Yelp</div><div class="desc">查找餐厅、商家和用户评价。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
+<section class="section app-section" id="finance" data-section="finance"><div class="title">银行支付</div><div class="grid"><a class="item app-item" href="#" data-app="alipay" aria-label="下载 支付宝"><i class="ico">AL</i><div class="app-copy"><div class="name">支付宝 <span class="app-en">Alipay</span></div><div class="desc">中国支付应用；海外账户及功能可能有限制。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="chase" aria-label="下载 大通银行"><i class="ico">CH</i><div class="app-copy"><div class="name">大通银行 <span class="app-en">Chase Mobile</span></div><div class="desc">银行账户、信用卡和转账服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="bank-of-america" aria-label="下载 美国银行"><i class="ico">BA</i><div class="app-copy"><div class="name">美国银行 <span class="app-en">Bank of America</span></div><div class="desc">银行账户、信用卡与移动存款。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="wells-fargo" aria-label="下载 富国银行"><i class="ico">WE</i><div class="app-copy"><div class="name">富国银行 <span class="app-en">Wells Fargo Mobile</span></div><div class="desc">银行账户与金融服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="zelle" aria-label="下载 Zelle"><i class="ico">ZE</i><div class="app-copy"><div class="name">Zelle</div><div class="desc">美国银行间转账网络；通常通过参与银行 App 使用。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="venmo" aria-label="下载 Venmo"><i class="ico">VE</i><div class="app-copy"><div class="name">Venmo</div><div class="desc">个人间付款；使用前了解费用和隐私设置。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="paypal" aria-label="下载 PayPal"><i class="ico">PA</i><div class="app-copy"><div class="name">PayPal</div><div class="desc">线上支付与个人转账。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="cash-app" aria-label="下载 Cash App"><i class="ico">CA</i><div class="app-copy"><div class="name">Cash App</div><div class="desc">付款与金融服务；功能因资格和地区而异。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="wise" aria-label="下载 Wise"><i class="ico">WI</i><div class="app-copy"><div class="name">Wise</div><div class="desc">国际汇款与多币种账户。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="remitly" aria-label="下载 Remitly"><i class="ico">RE</i><div class="app-copy"><div class="name">Remitly</div><div class="desc">国际汇款服务；费用和到账时间以实际报价为准。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
+<section class="section app-section" id="other" data-section="other"><div class="title">其它</div><div class="grid"><a class="item app-item" href="#" data-app="google-translate" aria-label="下载 谷歌翻译"><i class="ico">GO</i><div class="app-copy"><div class="name">谷歌翻译 <span class="app-en">Google Translate</span></div><div class="desc">文字、语音与相机翻译。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="chatgpt" aria-label="下载 ChatGPT"><i class="ico">CH</i><div class="app-copy"><div class="name">ChatGPT</div><div class="desc">OpenAI 官方应用；认准开发者 OpenAI。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="usps" aria-label="下载 美国邮政"><i class="ico">US</i><div class="app-copy"><div class="name">美国邮政 <span class="app-en">USPS Mobile</span></div><div class="desc">美国邮政官方移动服务。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="ups" aria-label="下载 UPS"><i class="ico">UP</i><div class="app-copy"><div class="name">UPS</div><div class="desc">包裹追踪、寄件与取件管理。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="fedex" aria-label="下载 FedEx"><i class="ico">FE</i><div class="app-copy"><div class="name">FedEx <span class="app-en">FedEx Mobile</span></div><div class="desc">包裹追踪与寄件管理。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="zillow" aria-label="下载 Zillow"><i class="ico">ZI</i><div class="app-copy"><div class="name">Zillow <span class="app-en">Zillow Real Estate</span></div><div class="desc">房屋买卖、出租信息与估价工具。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="apartments" aria-label="下载 Apartments.com"><i class="ico">AP</i><div class="app-copy"><div class="name">Apartments.com</div><div class="desc">美国公寓租赁搜索。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="google-photos" aria-label="下载 Google 相册"><i class="ico">GO</i><div class="app-copy"><div class="name">Google 相册 <span class="app-en">Google Photos</span></div><div class="desc">照片备份、整理与分享。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
+<a class="item app-item" href="#" data-app="google-authenticator" aria-label="下载 Google 身份验证器"><i class="ico">GO</i><div class="app-copy"><div class="name">Google 身份验证器 <span class="app-en">Google Authenticator</span></div><div class="desc">两步验证动态验证码工具。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
+</div>
+<div class="empty" id="empty">没有找到相关 APP。你可以在当前选择的应用商店搜索。</div>
+<div class="app-note">
+<p>下载提示：请确认应用开发者及应用名称，优先从 Apple App Store 或 Google Play 官方商店下载。</p>
+<p>部分中国应用可能因国家或地区设置而无法下载；应用名称、供应情况及功能可能随商店政策变化。</p>
+<p>本页面仅提供应用导航，应用服务、账户、收费及隐私政策由各应用开发者负责。</p>
+</div>
+<div class="foot">美国华人常用 APP · OpenAA</div>
+</main>
+</div>
+<footer class="site-footer"></footer>
+<script>
+const APPS=[{"slug":"wechat","name":"微信","nameEn":"WeChat","category":"social","categoryLabel":"社交通讯","aliases":"Weixin, we chat, weixin, 微信聊天","androidPackage":"com.tencent.mm","appleId":"414478124","official":"https://www.wechat.com/","description":"中国应用；美国区商店可用性可能变化，下载前确认开发者为腾讯。"},{"slug":"whatsapp","name":"WhatsApp","nameEn":"WhatsApp","category":"social","categoryLabel":"社交通讯","aliases":"瓦次艾普, whatsapp messenger, 聊天","androidPackage":"com.whatsapp","appleId":"310633997","official":"https://www.whatsapp.com/","description":"美国常用即时通讯应用。"},{"slug":"qq","name":"QQ","nameEn":"QQ","category":"social","categoryLabel":"社交通讯","aliases":"腾讯QQ, qq聊天, mobile qq","androidPackage":"com.tencent.mobileqq","appleId":"444934666","official":"https://im.qq.com/","description":"中国应用；部分功能和商店供应情况可能受地区影响。"},{"slug":"telegram","name":"Telegram","nameEn":"Telegram","category":"social","categoryLabel":"社交通讯","aliases":"电报, tg, telegram messenger","androidPackage":"org.telegram.messenger","appleId":"686449807","official":"https://telegram.org/","description":"即时通讯应用；请从官方商店页面下载。"},{"slug":"facebook","name":"Facebook","nameEn":"Facebook","category":"social","categoryLabel":"社交通讯","aliases":"脸书, fb, meta","androidPackage":"com.facebook.katana","appleId":"284882215","official":"https://www.facebook.com/","description":"社交网络与本地社群。"},{"slug":"instagram","name":"Instagram","nameEn":"Instagram","category":"social","categoryLabel":"社交通讯","aliases":"ins, ig, 照片分享","androidPackage":"com.instagram.android","appleId":"389801252","official":"https://www.instagram.com/","description":"照片、短视频与社交平台。"},{"slug":"tiktok","name":"TikTok","nameEn":"TikTok","category":"social","categoryLabel":"社交通讯","aliases":"抖音国际版, tik tok, 短视频","androidPackage":"com.zhiliaoapp.musically","appleId":"835599320","official":"https://www.tiktok.com/","description":"国际版短视频平台；与中国大陆版抖音不是同一个应用。"},{"slug":"xiaohongshu","name":"小红书","nameEn":"REDnote","category":"social","categoryLabel":"社交通讯","aliases":"rednote, xhs, little red book, 种草","androidPackage":"com.xingin.xhs","appleId":"741292507","official":"https://www.xiaohongshu.com/","description":"商店名称可能显示 REDnote；中国与美国地区供应情况可能不同。"},{"slug":"weibo","name":"微博","nameEn":"Weibo","category":"social","categoryLabel":"社交通讯","aliases":"新浪微博, weibo","androidPackage":"com.sina.weibo","appleId":"350962117","official":"https://weibo.com/","description":"中国社交媒体应用。"},{"slug":"youtube","name":"YouTube","nameEn":"YouTube","category":"social","categoryLabel":"视频媒体","aliases":"油管, yt, 视频","androidPackage":"com.google.android.youtube","appleId":"544007664","official":"https://www.youtube.com/","description":"视频、直播与创作者内容。"},{"slug":"wechatwork","name":"企业微信","nameEn":"WeCom","category":"work","categoryLabel":"工作办公","aliases":"企业微信, wecom, 微信办公","androidPackage":"com.tencent.wework","appleId":"100059572","official":"https://work.weixin.qq.com/","description":"企业沟通与办公；需确认企业是否使用。"},{"slug":"dingtalk","name":"钉钉","nameEn":"DingTalk","category":"work","categoryLabel":"工作办公","aliases":"ding talk, 阿里钉钉, 办公","androidPackage":"com.alibaba.android.rimet","appleId":"930368978","official":"https://www.dingtalk.com/","description":"中国企业常用协作工具。"},{"slug":"gmail","name":"Gmail","nameEn":"Gmail","category":"work","categoryLabel":"工作办公","aliases":"谷歌邮箱, google mail, 邮件","androidPackage":"com.google.android.gm","appleId":"422689480","official":"https://mail.google.com/","description":"Google 邮箱服务。"},{"slug":"google-drive","name":"Google 云端硬盘","nameEn":"Google Drive","category":"work","categoryLabel":"工作办公","aliases":"谷歌云盘, drive, 网盘","androidPackage":"com.google.android.apps.docs","appleId":"507874739","official":"https://drive.google.com/","description":"文件存储、共享与协作。"},{"slug":"google-translate","name":"谷歌翻译","nameEn":"Google Translate","category":"utilities","categoryLabel":"工具翻译","aliases":"google translate, 翻译, translate","androidPackage":"com.google.android.apps.translate","appleId":"414706506","official":"https://translate.google.com/","description":"文字、语音与相机翻译。"},{"slug":"chatgpt","name":"ChatGPT","nameEn":"ChatGPT","category":"utilities","categoryLabel":"工具翻译","aliases":"openai, gpt, ai, 人工智能, 聊天机器人","androidPackage":"com.openai.chatgpt","appleId":"6448311069","official":"https://chatgpt.com/","description":"OpenAI 官方应用；认准开发者 OpenAI。"},{"slug":"google-maps","name":"谷歌地图","nameEn":"Google Maps","category":"maps","categoryLabel":"地图出行","aliases":"google map, 谷歌导航, 地图, 导航","androidPackage":"com.google.android.apps.maps","appleId":"585027354","official":"https://maps.google.com/","description":"美国驾车、步行和公共交通导航常用。"},{"slug":"apple-maps","name":"苹果地图","nameEn":"Apple Maps","category":"maps","categoryLabel":"地图出行","aliases":"apple map, 地图, iphone地图","androidPackage":"","appleId":"915056765","official":"https://www.apple.com/maps/","description":"iPhone 内置地图；Android 不提供同等官方应用。"},{"slug":"waze","name":"Waze","nameEn":"Waze","category":"maps","categoryLabel":"地图出行","aliases":"路况, 导航, 实时交通","androidPackage":"com.waze","appleId":"323229106","official":"https://www.waze.com/","description":"社区路况与驾车导航。"},{"slug":"uber","name":"优步","nameEn":"Uber","category":"maps","categoryLabel":"地图出行","aliases":"打车, ride share, 网约车","androidPackage":"com.ubercab","appleId":"368677368","official":"https://www.uber.com/","description":"打车与出行服务；价格和服务范围因地区而异。"},{"slug":"lyft","name":"Lyft","nameEn":"Lyft","category":"maps","categoryLabel":"地图出行","aliases":"打车, ride share, 网约车","androidPackage":"me.lyft.android","appleId":"529379082","official":"https://www.lyft.com/","description":"美国常见网约车平台。"},{"slug":"airbnb","name":"爱彼迎","nameEn":"Airbnb","category":"travel","categoryLabel":"旅行住宿","aliases":"民宿, 短租, 住宿, air bnb","androidPackage":"com.airbnb.android","appleId":"401626263","official":"https://www.airbnb.com/","description":"短租住宿与体验预订。"},{"slug":"expedia","name":"Expedia","nameEn":"Expedia","category":"travel","categoryLabel":"旅行住宿","aliases":"机票, 酒店, 旅行","androidPackage":"com.expedia.bookings","appleId":"427916203","official":"https://www.expedia.com/","description":"机票、酒店和旅行预订。"},{"slug":"trip-com","name":"携程国际版","nameEn":"Trip.com","category":"travel","categoryLabel":"旅行住宿","aliases":"携程, trip, 机票, 酒店","androidPackage":"com.trip.android","appleId":"681752345","official":"https://www.trip.com/","description":"国际旅行预订；与中国大陆携程 App 版本有所区别。"},{"slug":"12306","name":"铁路12306","nameEn":"China Railway 12306","category":"travel","categoryLabel":"旅行住宿","aliases":"12306, 火车票, 中国铁路","androidPackage":"com.MobileTicket","appleId":"564818797","official":"https://www.12306.cn/","description":"中国铁路官方购票应用；主要服务中国境内铁路出行。"},{"slug":"taobao","name":"淘宝","nameEn":"Taobao","category":"shopping","categoryLabel":"购物零售","aliases":"淘宝网, taobao, 网购","androidPackage":"com.taobao.taobao","appleId":"387682726","official":"https://www.taobao.com/","description":"中国电商平台；美国区商店供应情况可能变化。"},{"slug":"alipay","name":"支付宝","nameEn":"Alipay","category":"finance","categoryLabel":"支付汇款","aliases":"zhifubao, 支付宝钱包, ali pay","androidPackage":"com.eg.android.AlipayGphone","appleId":"333206289","official":"https://www.alipay.com/","description":"中国支付应用；海外账户及功能可能有限制。"},{"slug":"amazon","name":"亚马逊","nameEn":"Amazon Shopping","category":"shopping","categoryLabel":"购物零售","aliases":"amazon, 亚马逊购物, 网购","androidPackage":"com.amazon.mShop.android.shopping","appleId":"297606951","official":"https://www.amazon.com/","description":"美国常用综合购物平台。"},{"slug":"walmart","name":"沃尔玛","nameEn":"Walmart","category":"shopping","categoryLabel":"购物零售","aliases":"沃尔玛购物, walmart app","androidPackage":"com.walmart.android","appleId":"338137227","official":"https://www.walmart.com/","description":"购物、门店服务与订单管理。"},{"slug":"target","name":"Target","nameEn":"Target","category":"shopping","categoryLabel":"购物零售","aliases":"塔吉特, target购物","androidPackage":"com.target.ui","appleId":"297430070","official":"https://www.target.com/","description":"美国零售与门店自提服务。"},{"slug":"costco","name":"好市多","nameEn":"Costco","category":"shopping","categoryLabel":"购物零售","aliases":"开市客, costco wholesale","androidPackage":"com.costco.app.android","appleId":"535509415","official":"https://www.costco.com/","description":"会员制零售商；部分功能需会员。"},{"slug":"temu","name":"Temu","nameEn":"Temu","category":"shopping","categoryLabel":"购物零售","aliases":"拼多多海外版, temu购物","androidPackage":"com.einnovation.temu","appleId":"1641486558","official":"https://www.temu.com/","description":"跨境购物平台。"},{"slug":"doordash","name":"DoorDash","nameEn":"DoorDash","category":"food","categoryLabel":"外卖餐饮","aliases":"外卖, doordash delivery","androidPackage":"com.dd.doordash","appleId":"719972451","official":"https://www.doordash.com/","description":"美国外卖与本地配送服务。"},{"slug":"ubereats","name":"Uber Eats","nameEn":"Uber Eats","category":"food","categoryLabel":"外卖餐饮","aliases":"优食, 外卖, uber eats","androidPackage":"com.ubercab.eats","appleId":"1058959277","official":"https://www.ubereats.com/","description":"餐饮外卖与配送。"},{"slug":"grubhub","name":"Grubhub","nameEn":"Grubhub","category":"food","categoryLabel":"外卖餐饮","aliases":"外卖, grub hub","androidPackage":"com.grubhub.android","appleId":"302920553","official":"https://www.grubhub.com/","description":"餐饮外卖平台。"},{"slug":"instacart","name":"Instacart","nameEn":"Instacart","category":"food","categoryLabel":"外卖餐饮","aliases":"买菜配送, grocery delivery","androidPackage":"com.instacart.client","appleId":"545599256","official":"https://www.instacart.com/","description":"超市杂货配送与自提。"},{"slug":"yelp","name":"Yelp","nameEn":"Yelp","category":"food","categoryLabel":"外卖餐饮","aliases":"点评, 餐厅评价, 商家评价","androidPackage":"com.yelp.android","appleId":"284910350","official":"https://www.yelp.com/","description":"查找餐厅、商家和用户评价。"},{"slug":"chase","name":"大通银行","nameEn":"Chase Mobile","category":"finance","categoryLabel":"银行支付","aliases":"摩根大通, chase bank, 大通","androidPackage":"com.chase.sig.android","appleId":"298867247","official":"https://www.chase.com/","description":"银行账户、信用卡和转账服务。"},{"slug":"bank-of-america","name":"美国银行","nameEn":"Bank of America","category":"finance","categoryLabel":"银行支付","aliases":"boa, bofa, 美国银行app","androidPackage":"com.infonow.bofa","appleId":"284847138","official":"https://www.bankofamerica.com/","description":"银行账户、信用卡与移动存款。"},{"slug":"wells-fargo","name":"富国银行","nameEn":"Wells Fargo Mobile","category":"finance","categoryLabel":"银行支付","aliases":"wells fargo, 富国","androidPackage":"com.wf.wellsfargomobile","appleId":"311548709","official":"https://www.wellsfargo.com/","description":"银行账户与金融服务。"},{"slug":"zelle","name":"Zelle","nameEn":"Zelle","category":"finance","categoryLabel":"银行支付","aliases":"转账, zelle payment","androidPackage":"com.zellepay.zelle","appleId":"1260755201","official":"https://www.zellepay.com/","description":"美国银行间转账网络；通常通过参与银行 App 使用。"},{"slug":"venmo","name":"Venmo","nameEn":"Venmo","category":"finance","categoryLabel":"银行支付","aliases":"转账, 朋友收款","androidPackage":"com.venmo","appleId":"351727428","official":"https://venmo.com/","description":"个人间付款；使用前了解费用和隐私设置。"},{"slug":"paypal","name":"PayPal","nameEn":"PayPal","category":"finance","categoryLabel":"银行支付","aliases":"贝宝, paypal payment","androidPackage":"com.paypal.android.p2pmobile","appleId":"283646709","official":"https://www.paypal.com/","description":"线上支付与个人转账。"},{"slug":"cash-app","name":"Cash App","nameEn":"Cash App","category":"finance","categoryLabel":"银行支付","aliases":"现金应用, cashapp, 转账","androidPackage":"com.squareup.cash","appleId":"711923939","official":"https://cash.app/","description":"付款与金融服务；功能因资格和地区而异。"},{"slug":"wise","name":"Wise","nameEn":"Wise","category":"finance","categoryLabel":"支付汇款","aliases":"transferwise, 国际汇款, 换汇","androidPackage":"com.transferwise.android","appleId":"612261027","official":"https://wise.com/","description":"国际汇款与多币种账户。"},{"slug":"remitly","name":"Remitly","nameEn":"Remitly","category":"finance","categoryLabel":"支付汇款","aliases":"国际汇款, remit","androidPackage":"com.remitly.androidapp","appleId":"674258465","official":"https://www.remitly.com/","description":"国际汇款服务；费用和到账时间以实际报价为准。"},{"slug":"usps","name":"美国邮政","nameEn":"USPS Mobile","category":"utilities","categoryLabel":"生活服务","aliases":"usps, 邮局, 邮件追踪, 寄件","androidPackage":"com.usps","appleId":"339597578","official":"https://www.usps.com/","description":"美国邮政官方移动服务。"},{"slug":"ups","name":"UPS","nameEn":"UPS","category":"utilities","categoryLabel":"生活服务","aliases":"快递, 包裹追踪, united parcel service","androidPackage":"com.ups.mobile.android","appleId":"336377331","official":"https://www.ups.com/","description":"包裹追踪、寄件与取件管理。"},{"slug":"fedex","name":"FedEx","nameEn":"FedEx Mobile","category":"utilities","categoryLabel":"生活服务","aliases":"联邦快递, 快递查询","androidPackage":"com.fedex.ida.android","appleId":"382775642","official":"https://www.fedex.com/","description":"包裹追踪与寄件管理。"},{"slug":"indeed","name":"Indeed","nameEn":"Indeed Job Search","category":"work","categoryLabel":"工作求职","aliases":"找工作, 招聘, 求职, indeed jobs","androidPackage":"com.indeed.android.jobsearch","appleId":"309735670","official":"https://www.indeed.com/","description":"美国招聘与求职平台。"},{"slug":"linkedin","name":"领英","nameEn":"LinkedIn","category":"work","categoryLabel":"工作求职","aliases":"linkedin, 职业社交, 简历","androidPackage":"com.linkedin.android","appleId":"288429040","official":"https://www.linkedin.com/","description":"职业社交、招聘与行业人脉。"},{"slug":"ziprecruiter","name":"ZipRecruiter","nameEn":"ZipRecruiter","category":"work","categoryLabel":"工作求职","aliases":"找工作, 招聘, zip recruiter","androidPackage":"com.ziprecruiter.android","appleId":"498801050","official":"https://www.ziprecruiter.com/","description":"美国求职与招聘平台。"},{"slug":"zillow","name":"Zillow","nameEn":"Zillow Real Estate","category":"housing","categoryLabel":"房屋租售","aliases":"租房, 买房, 房地产, zillow","androidPackage":"com.zillow.android.zillowmap","appleId":"310738695","official":"https://www.zillow.com/","description":"房屋买卖、出租信息与估价工具。"},{"slug":"apartments","name":"Apartments.com","nameEn":"Apartments.com","category":"housing","categoryLabel":"房屋租售","aliases":"租房, 公寓, apartment finder","androidPackage":"com.apartments.mobile.android","appleId":"327227300","official":"https://www.apartments.com/","description":"美国公寓租赁搜索。"},{"slug":"google-photos","name":"Google 相册","nameEn":"Google Photos","category":"utilities","categoryLabel":"工具翻译","aliases":"照片备份, 相册, google photos","androidPackage":"com.google.android.apps.photos","appleId":"962194608","official":"https://photos.google.com/","description":"照片备份、整理与分享。"},{"slug":"google-authenticator","name":"Google 身份验证器","nameEn":"Google Authenticator","category":"utilities","categoryLabel":"工具翻译","aliases":"验证码, 双重验证, 2fa","androidPackage":"com.google.android.apps.authenticator2","appleId":"388497605","official":"https://support.google.com/accounts/answer/1066447","description":"两步验证动态验证码工具。"}];
+const STORE_KEY="openaa-app-store";
+const search=document.getElementById("search");
+const sections=[...document.querySelectorAll(".app-section")];
+const items=[...document.querySelectorAll(".app-item")];
+const empty=document.getElementById("empty");
+let store="apple";
+try{
+ const saved=localStorage.getItem(STORE_KEY);
+ if(saved==="apple"||saved==="google") store=saved;
+ else if(/Android/i.test(navigator.userAgent)) store="google";
+ else store="apple";
+}catch(e){if(/Android/i.test(navigator.userAgent))store="google";}
+function storeUrl(app){
+ if(store==="google"){
+  return app.androidPackage
+   ?"https://play.google.com/store/apps/details?id="+encodeURIComponent(app.androidPackage)
+   :"https://play.google.com/store/search?q="+encodeURIComponent(app.nameEn||app.name)+"&c=apps";
+ }
+ return app.appleId
+  ?"https://apps.apple.com/us/app/id"+encodeURIComponent(app.appleId)
+  :"https://www.google.com/search?q="+encodeURIComponent("site:apps.apple.com "+(app.nameEn||app.name));
+}
+function updateStore(){
+ document.querySelectorAll("[data-store]").forEach(btn=>{
+  const active=btn.dataset.store===store;
+  btn.classList.toggle("is-active",active);
+  btn.setAttribute("aria-pressed",String(active));
+ });
+ items.forEach(link=>{
+  const app=APPS.find(a=>a.slug===link.dataset.app);
+  if(app)link.href=storeUrl(app);
+  link.target="_blank";link.rel="noopener noreferrer";
+ });
+}
+document.querySelectorAll("[data-store]").forEach(btn=>btn.addEventListener("click",()=>{
+ store=btn.dataset.store;
+ try{localStorage.setItem(STORE_KEY,store)}catch(e){}
+ updateStore();
+}));
+function filterApps(){
+ const q=search.value.trim().toLocaleLowerCase();
+ let visible=0;
+ items.forEach(link=>{
+  const app=APPS.find(a=>a.slug===link.dataset.app);
+  const hay=[app?.name,app?.nameEn,app?.aliases,app?.description,app?.categoryLabel].join(" ").toLocaleLowerCase();
+  const show=!q||hay.includes(q);
+  link.hidden=!show;
+  if(show)visible++;
+ });
+ sections.forEach(section=>{
+  const count=[...section.querySelectorAll(".app-item")].filter(item=>!item.hidden).length;
+  section.hidden=count===0;
+ });
+ empty.style.display=visible===0?"block":"none";
+}
+search.addEventListener("input",filterApps);
+updateStore();
+</script>
+</body>
+</html>
