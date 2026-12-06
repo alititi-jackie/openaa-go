@@ -2,7 +2,6 @@
 /**
  * Build public sitemaps from the actual, deployable HTML pages.
  * Canonical URLs define the public URL; Git history supplies lastmod.
- * Generated App directory pages use the source data's explicit updated date.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -12,7 +11,6 @@ const repoRoot = process.cwd();
 const baseUrl = "https://go.openaa.com";
 const namespace = "http://www.sitemaps.org/schemas/sitemap/0.9";
 const excludedFiles = new Set(["404.html", "baidu_verify_codeva-zLv4FfYxPB.html"]);
-const appDataPath = "apps/data/apps.json";
 
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
@@ -39,14 +37,6 @@ function gitLastModified(relativePath) {
   return value;
 }
 
-function appDataLastModified() {
-  if (!fs.existsSync(path.join(repoRoot, appDataPath))) return null;
-  const data = JSON.parse(fs.readFileSync(path.join(repoRoot, appDataPath), "utf8"));
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(data.updated || "")) {
-    throw new Error(appDataPath + " must contain a valid updated date.");
-  }
-  return data.updated;
-}
 
 function isNoIndex(html) {
   return /<meta\s+[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html)
@@ -54,7 +44,6 @@ function isNoIndex(html) {
 }
 
 function readPublicPages() {
-  const appLastmod = appDataLastModified();
   const pages = [];
   for (const file of walk(repoRoot)) {
     const relativePath = path.relative(repoRoot, file).split(path.sep).join("/");
@@ -74,11 +63,7 @@ function readPublicPages() {
     }
     if (/[?#]/.test(url)) throw new Error(relativePath + " canonical URL must not contain a query or fragment: " + url);
 
-    // App pages are generated from apps/data/apps.json during this workflow,
-    // so their content date comes from that source rather than an untracked HTML file.
-    const lastmod = relativePath.startsWith("apps/") && appLastmod
-      ? appLastmod
-      : gitLastModified(relativePath);
+    const lastmod = gitLastModified(relativePath);
 
     pages.push({
       relativePath,
@@ -131,4 +116,4 @@ fs.writeFileSync(path.join(repoRoot, "guides/sitemap.xml"), guideXml, "utf8");
 console.log("Root sitemap URLs: " + pages.length);
 console.log("Guide sitemap URLs: " + guidePages.length);
 console.log("APP navigation included: " + pages.some(page => page.url === baseUrl + "/nav/apps.html"));
-console.log("Lastmod dates sourced from Git history; generated App pages use " + (appDataLastModified() || "Git history") + ".");
+console.log("Lastmod dates sourced from Git history.");
