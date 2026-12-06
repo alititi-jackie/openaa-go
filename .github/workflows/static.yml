@@ -47,6 +47,10 @@ jobs:
         run: |
           node travel/tools/build.mjs
           node travel/tools/validate.mjs
+      - name: Build and validate App directory
+        run: |
+          node apps/tools/build.mjs
+          node apps/tools/validate.mjs
       - name: Generate and validate sitemaps
         run: node guides/tools/build-sitemap.mjs
       - name: Upload artifact
