@@ -16,7 +16,7 @@
     .nav-wrap{position:relative}
     #navMenu{position:absolute;right:0;top:44px;width:max-content;min-width:0;padding:6px;background:#fff;border:1px solid #e4e4e7;border-radius:12px;box-shadow:0 4px 14px rgba(32,33,36,.12);z-index:30;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif}
     .nav-menu[hidden]{display:none}
-    #navMenu a{display:flex;align-items:center;justify-content:flex-start;min-height:38px;padding:0 10px;border-radius:8px;color:#27272a;font-size:13px;line-height:1.4;text-decoration:none;white-space:nowrap}
+    #navMenu a{display:flex;align-items:center;justify-content:flex-start;min-height:38px;padding:0 16px;border-radius:8px;color:#27272a;font-size:13px;line-height:1.4;text-decoration:none;white-space:nowrap}
     #navMenu a:hover,#navMenu a:focus-visible{background:#f4f4f5;outline:none}
     @media(max-width:680px){
       .topbar>#sitesWrap,.topbar>#navWrap,.topbar>.top-action{top:7px}
