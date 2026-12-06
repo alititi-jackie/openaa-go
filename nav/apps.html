@@ -403,7 +403,7 @@
 .app-copy{min-width:0;flex:1}
 .app-en{color:#8a8a93;font-size:11px;font-weight:500}
 .app-arrow{color:#a1a1aa;font-size:22px;line-height:1}
-.app-store-search{margin:14px 0 16px;padding:16px;border:1px solid #e8e8ed;border-radius:16px;background:#fff;text-align:center}.app-store-search-title{margin-bottom:8px;color:#52525b;font-size:14px;font-weight:700}.app-store-search a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:12px;background:#eff6ff;color:#1d4ed8;font-size:13px;font-weight:700}.app-store-search a:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}
+.app-store-search[hidden]{display:none}.app-store-search{margin:14px 0 16px;padding:16px;border:1px solid #e8e8ed;border-radius:16px;background:#fff;text-align:center}.app-store-search-title{margin-bottom:8px;color:#52525b;font-size:14px;font-weight:700}.app-store-search a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:12px;background:#eff6ff;color:#1d4ed8;font-size:13px;font-weight:700}.app-store-search a:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}
 .app-note{margin-top:12px;padding:14px 14px 16px;border:1px solid #e8e8ed;border-radius:16px;background:#fff;color:#71717a;font-size:12px;line-height:1.75}
 .app-note p{margin:0 0 5px}
 .app-note p:last-child{margin-bottom:0}
@@ -502,7 +502,7 @@
 <a class="item app-item" href="#" data-app="google-authenticator" aria-label="下载 Google 身份验证器"><i class="ico">GO</i><div class="app-copy"><div class="name">Google 身份验证器 <span class="app-en">Google Authenticator</span></div><div class="desc">两步验证动态验证码工具。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
 </div>
 <div class="empty" id="empty">没有找到匹配的 APP。</div>
-<div class="app-store-search">
+<div class="app-store-search" id="app-store-search" hidden>
   <div class="app-store-search-title">没有找到想要的 APP？</div>
   <a id="store-search-link" href="https://apps.apple.com/us/search?term=" target="_blank" rel="noopener noreferrer">去应用商店直接搜索 →</a>
 </div>
@@ -635,9 +635,12 @@ function filterApps(){
   const count=[...section.querySelectorAll(".app-item")].filter(item=>!item.hidden).length;
   section.hidden=count===0;
  });
- empty.style.display=visible===0?"block":"none";
- const fallback=document.getElementById("store-search-link");
  const term=search.value.trim();
+ const searching=term.length>0;
+ empty.style.display=searching&&visible===0?"block":"none";
+ const searchFooter=document.getElementById("app-store-search");
+ searchFooter.hidden=!searching;
+ const fallback=document.getElementById("store-search-link");
  fallback.href=store==="google"?"https://play.google.com/store/search?q="+encodeURIComponent(term)+"&c=apps":"https://apps.apple.com/us/search?term="+encodeURIComponent(term);
 }
 search.addEventListener("input",filterApps);
