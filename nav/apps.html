@@ -506,7 +506,7 @@
 <a class="item app-item" href="#" data-app="google-photos" aria-label="下载 Google 相册"><i class="ico">GO</i><div class="app-copy"><div class="name">Google 相册 <span class="app-en">Google Photos</span></div><div class="desc">照片备份、整理与分享。</div></div><span class="app-arrow" aria-hidden="true">›</span></a>
 <a class="item app-item" href="#" data-app="google-authenticator" aria-label="下载 Google 身份验证器"><i class="ico">GO</i><div class="app-copy"><div class="name">Google 身份验证器 <span class="app-en">Google Authenticator</span></div><div class="desc">两步验证动态验证码工具。</div></div><span class="app-arrow" aria-hidden="true">›</span></a></div></section>
 </div>
-<div class="empty" id="empty">没有找到相关 APP。你可以在当前选择的应用商店搜索。</div>
+<div class="empty" id="empty">没有找到相关 APP。<br><a id="store-search-link" class="my-nav" href="#" target="_blank" rel="noopener noreferrer">在当前应用商店搜索</a></div>
 <div class="app-note">
 <p>下载提示：请确认应用开发者及应用名称，优先从 Apple App Store 或 Google Play 官方商店下载。</p>
 <p>部分中国应用可能因国家或地区设置而无法下载；应用名称、供应情况及功能可能随商店政策变化。</p>
@@ -515,7 +515,72 @@
 <div class="foot">美国华人常用 APP · OpenAA</div>
 </main>
 </div>
-<footer class="site-footer"></footer>
+<div id="share-toast" class="share-toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var button = document.getElementById('share-page');
+  var toast = document.getElementById('share-toast');
+  if (!button || !toast) return;
+
+  var hideTimer;
+  function showToast(message) {
+    toast.textContent = message;
+    toast.classList.add('is-visible');
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(function () {
+      toast.classList.remove('is-visible');
+    }, 2200);
+  }
+
+  function fallbackCopy(url) {
+    var field = document.createElement('textarea');
+    field.value = url;
+    field.setAttribute('readonly', '');
+    field.style.position = 'fixed';
+    field.style.left = '-9999px';
+    document.body.appendChild(field);
+    field.focus();
+    field.select();
+    var copied = false;
+    try { copied = document.execCommand('copy'); } catch (error) {}
+    field.remove();
+    showToast(copied ? '页面链接已复制' : '请复制浏览器地址栏中的链接');
+  }
+
+  async function copyCurrentUrl() {
+    var url = window.location.href;
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(url);
+        showToast('页面链接已复制');
+        return;
+      } catch (error) {}
+    }
+    fallbackCopy(url);
+  }
+
+  button.addEventListener('click', async function () {
+    if (typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title: document.title, url: window.location.href });
+        return;
+      } catch (error) {
+        if (error && error.name === 'AbortError') return;
+      }
+    }
+    await copyCurrentUrl();
+  });
+})();
+</script>
+
+<footer class="uft">
+<nav class="uft-row" aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button></nav>
+<nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a class="uft-self-link" href="https://go.openaa.com/" aria-current="page">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav>
+<p class="uft-copy">© 2026 OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达</p>
+</footer>
+<script src="/install.js" defer></script>
+
 <script>
 const APPS=[{"slug":"wechat","name":"微信","nameEn":"WeChat","category":"social","categoryLabel":"社交通讯","aliases":"Weixin, we chat, weixin, 微信聊天","androidPackage":"com.tencent.mm","appleId":"414478124","official":"https://www.wechat.com/","description":"中国应用；美国区商店可用性可能变化，下载前确认开发者为腾讯。"},{"slug":"whatsapp","name":"WhatsApp","nameEn":"WhatsApp","category":"social","categoryLabel":"社交通讯","aliases":"瓦次艾普, whatsapp messenger, 聊天","androidPackage":"com.whatsapp","appleId":"310633997","official":"https://www.whatsapp.com/","description":"美国常用即时通讯应用。"},{"slug":"qq","name":"QQ","nameEn":"QQ","category":"social","categoryLabel":"社交通讯","aliases":"腾讯QQ, qq聊天, mobile qq","androidPackage":"com.tencent.mobileqq","appleId":"444934666","official":"https://im.qq.com/","description":"中国应用；部分功能和商店供应情况可能受地区影响。"},{"slug":"telegram","name":"Telegram","nameEn":"Telegram","category":"social","categoryLabel":"社交通讯","aliases":"电报, tg, telegram messenger","androidPackage":"org.telegram.messenger","appleId":"686449807","official":"https://telegram.org/","description":"即时通讯应用；请从官方商店页面下载。"},{"slug":"facebook","name":"Facebook","nameEn":"Facebook","category":"social","categoryLabel":"社交通讯","aliases":"脸书, fb, meta","androidPackage":"com.facebook.katana","appleId":"284882215","official":"https://www.facebook.com/","description":"社交网络与本地社群。"},{"slug":"instagram","name":"Instagram","nameEn":"Instagram","category":"social","categoryLabel":"社交通讯","aliases":"ins, ig, 照片分享","androidPackage":"com.instagram.android","appleId":"389801252","official":"https://www.instagram.com/","description":"照片、短视频与社交平台。"},{"slug":"tiktok","name":"TikTok","nameEn":"TikTok","category":"social","categoryLabel":"社交通讯","aliases":"抖音国际版, tik tok, 短视频","androidPackage":"com.zhiliaoapp.musically","appleId":"835599320","official":"https://www.tiktok.com/","description":"国际版短视频平台；与中国大陆版抖音不是同一个应用。"},{"slug":"xiaohongshu","name":"小红书","nameEn":"REDnote","category":"social","categoryLabel":"社交通讯","aliases":"rednote, xhs, little red book, 种草","androidPackage":"com.xingin.xhs","appleId":"741292507","official":"https://www.xiaohongshu.com/","description":"商店名称可能显示 REDnote；中国与美国地区供应情况可能不同。"},{"slug":"weibo","name":"微博","nameEn":"Weibo","category":"social","categoryLabel":"社交通讯","aliases":"新浪微博, weibo","androidPackage":"com.sina.weibo","appleId":"350962117","official":"https://weibo.com/","description":"中国社交媒体应用。"},{"slug":"youtube","name":"YouTube","nameEn":"YouTube","category":"social","categoryLabel":"视频媒体","aliases":"油管, yt, 视频","androidPackage":"com.google.android.youtube","appleId":"544007664","official":"https://www.youtube.com/","description":"视频、直播与创作者内容。"},{"slug":"wechatwork","name":"企业微信","nameEn":"WeCom","category":"work","categoryLabel":"工作办公","aliases":"企业微信, wecom, 微信办公","androidPackage":"com.tencent.wework","appleId":"100059572","official":"https://work.weixin.qq.com/","description":"企业沟通与办公；需确认企业是否使用。"},{"slug":"dingtalk","name":"钉钉","nameEn":"DingTalk","category":"work","categoryLabel":"工作办公","aliases":"ding talk, 阿里钉钉, 办公","androidPackage":"com.alibaba.android.rimet","appleId":"930368978","official":"https://www.dingtalk.com/","description":"中国企业常用协作工具。"},{"slug":"gmail","name":"Gmail","nameEn":"Gmail","category":"work","categoryLabel":"工作办公","aliases":"谷歌邮箱, google mail, 邮件","androidPackage":"com.google.android.gm","appleId":"422689480","official":"https://mail.google.com/","description":"Google 邮箱服务。"},{"slug":"google-drive","name":"Google 云端硬盘","nameEn":"Google Drive","category":"work","categoryLabel":"工作办公","aliases":"谷歌云盘, drive, 网盘","androidPackage":"com.google.android.apps.docs","appleId":"507874739","official":"https://drive.google.com/","description":"文件存储、共享与协作。"},{"slug":"google-translate","name":"谷歌翻译","nameEn":"Google Translate","category":"utilities","categoryLabel":"工具翻译","aliases":"google translate, 翻译, translate","androidPackage":"com.google.android.apps.translate","appleId":"414706506","official":"https://translate.google.com/","description":"文字、语音与相机翻译。"},{"slug":"chatgpt","name":"ChatGPT","nameEn":"ChatGPT","category":"utilities","categoryLabel":"工具翻译","aliases":"openai, gpt, ai, 人工智能, 聊天机器人","androidPackage":"com.openai.chatgpt","appleId":"6448311069","official":"https://chatgpt.com/","description":"OpenAI 官方应用；认准开发者 OpenAI。"},{"slug":"google-maps","name":"谷歌地图","nameEn":"Google Maps","category":"maps","categoryLabel":"地图出行","aliases":"google map, 谷歌导航, 地图, 导航","androidPackage":"com.google.android.apps.maps","appleId":"585027354","official":"https://maps.google.com/","description":"美国驾车、步行和公共交通导航常用。"},{"slug":"apple-maps","name":"苹果地图","nameEn":"Apple Maps","category":"maps","categoryLabel":"地图出行","aliases":"apple map, 地图, iphone地图","androidPackage":"","appleId":"915056765","official":"https://www.apple.com/maps/","description":"iPhone 内置地图；Android 不提供同等官方应用。"},{"slug":"waze","name":"Waze","nameEn":"Waze","category":"maps","categoryLabel":"地图出行","aliases":"路况, 导航, 实时交通","androidPackage":"com.waze","appleId":"323229106","official":"https://www.waze.com/","description":"社区路况与驾车导航。"},{"slug":"uber","name":"优步","nameEn":"Uber","category":"maps","categoryLabel":"地图出行","aliases":"打车, ride share, 网约车","androidPackage":"com.ubercab","appleId":"368677368","official":"https://www.uber.com/","description":"打车与出行服务；价格和服务范围因地区而异。"},{"slug":"lyft","name":"Lyft","nameEn":"Lyft","category":"maps","categoryLabel":"地图出行","aliases":"打车, ride share, 网约车","androidPackage":"me.lyft.android","appleId":"529379082","official":"https://www.lyft.com/","description":"美国常见网约车平台。"},{"slug":"airbnb","name":"爱彼迎","nameEn":"Airbnb","category":"travel","categoryLabel":"旅行住宿","aliases":"民宿, 短租, 住宿, air bnb","androidPackage":"com.airbnb.android","appleId":"401626263","official":"https://www.airbnb.com/","description":"短租住宿与体验预订。"},{"slug":"expedia","name":"Expedia","nameEn":"Expedia","category":"travel","categoryLabel":"旅行住宿","aliases":"机票, 酒店, 旅行","androidPackage":"com.expedia.bookings","appleId":"427916203","official":"https://www.expedia.com/","description":"机票、酒店和旅行预订。"},{"slug":"trip-com","name":"携程国际版","nameEn":"Trip.com","category":"travel","categoryLabel":"旅行住宿","aliases":"携程, trip, 机票, 酒店","androidPackage":"com.trip.android","appleId":"681752345","official":"https://www.trip.com/","description":"国际旅行预订；与中国大陆携程 App 版本有所区别。"},{"slug":"12306","name":"铁路12306","nameEn":"China Railway 12306","category":"travel","categoryLabel":"旅行住宿","aliases":"12306, 火车票, 中国铁路","androidPackage":"com.MobileTicket","appleId":"564818797","official":"https://www.12306.cn/","description":"中国铁路官方购票应用；主要服务中国境内铁路出行。"},{"slug":"taobao","name":"淘宝","nameEn":"Taobao","category":"shopping","categoryLabel":"购物零售","aliases":"淘宝网, taobao, 网购","androidPackage":"com.taobao.taobao","appleId":"387682726","official":"https://www.taobao.com/","description":"中国电商平台；美国区商店供应情况可能变化。"},{"slug":"alipay","name":"支付宝","nameEn":"Alipay","category":"finance","categoryLabel":"支付汇款","aliases":"zhifubao, 支付宝钱包, ali pay","androidPackage":"com.eg.android.AlipayGphone","appleId":"333206289","official":"https://www.alipay.com/","description":"中国支付应用；海外账户及功能可能有限制。"},{"slug":"amazon","name":"亚马逊","nameEn":"Amazon Shopping","category":"shopping","categoryLabel":"购物零售","aliases":"amazon, 亚马逊购物, 网购","androidPackage":"com.amazon.mShop.android.shopping","appleId":"297606951","official":"https://www.amazon.com/","description":"美国常用综合购物平台。"},{"slug":"walmart","name":"沃尔玛","nameEn":"Walmart","category":"shopping","categoryLabel":"购物零售","aliases":"沃尔玛购物, walmart app","androidPackage":"com.walmart.android","appleId":"338137227","official":"https://www.walmart.com/","description":"购物、门店服务与订单管理。"},{"slug":"target","name":"Target","nameEn":"Target","category":"shopping","categoryLabel":"购物零售","aliases":"塔吉特, target购物","androidPackage":"com.target.ui","appleId":"297430070","official":"https://www.target.com/","description":"美国零售与门店自提服务。"},{"slug":"costco","name":"好市多","nameEn":"Costco","category":"shopping","categoryLabel":"购物零售","aliases":"开市客, costco wholesale","androidPackage":"com.costco.app.android","appleId":"535509415","official":"https://www.costco.com/","description":"会员制零售商；部分功能需会员。"},{"slug":"temu","name":"Temu","nameEn":"Temu","category":"shopping","categoryLabel":"购物零售","aliases":"拼多多海外版, temu购物","androidPackage":"com.einnovation.temu","appleId":"1641486558","official":"https://www.temu.com/","description":"跨境购物平台。"},{"slug":"doordash","name":"DoorDash","nameEn":"DoorDash","category":"food","categoryLabel":"外卖餐饮","aliases":"外卖, doordash delivery","androidPackage":"com.dd.doordash","appleId":"719972451","official":"https://www.doordash.com/","description":"美国外卖与本地配送服务。"},{"slug":"ubereats","name":"Uber Eats","nameEn":"Uber Eats","category":"food","categoryLabel":"外卖餐饮","aliases":"优食, 外卖, uber eats","androidPackage":"com.ubercab.eats","appleId":"1058959277","official":"https://www.ubereats.com/","description":"餐饮外卖与配送。"},{"slug":"grubhub","name":"Grubhub","nameEn":"Grubhub","category":"food","categoryLabel":"外卖餐饮","aliases":"外卖, grub hub","androidPackage":"com.grubhub.android","appleId":"302920553","official":"https://www.grubhub.com/","description":"餐饮外卖平台。"},{"slug":"instacart","name":"Instacart","nameEn":"Instacart","category":"food","categoryLabel":"外卖餐饮","aliases":"买菜配送, grocery delivery","androidPackage":"com.instacart.client","appleId":"545599256","official":"https://www.instacart.com/","description":"超市杂货配送与自提。"},{"slug":"yelp","name":"Yelp","nameEn":"Yelp","category":"food","categoryLabel":"外卖餐饮","aliases":"点评, 餐厅评价, 商家评价","androidPackage":"com.yelp.android","appleId":"284910350","official":"https://www.yelp.com/","description":"查找餐厅、商家和用户评价。"},{"slug":"chase","name":"大通银行","nameEn":"Chase Mobile","category":"finance","categoryLabel":"银行支付","aliases":"摩根大通, chase bank, 大通","androidPackage":"com.chase.sig.android","appleId":"298867247","official":"https://www.chase.com/","description":"银行账户、信用卡和转账服务。"},{"slug":"bank-of-america","name":"美国银行","nameEn":"Bank of America","category":"finance","categoryLabel":"银行支付","aliases":"boa, bofa, 美国银行app","androidPackage":"com.infonow.bofa","appleId":"284847138","official":"https://www.bankofamerica.com/","description":"银行账户、信用卡与移动存款。"},{"slug":"wells-fargo","name":"富国银行","nameEn":"Wells Fargo Mobile","category":"finance","categoryLabel":"银行支付","aliases":"wells fargo, 富国","androidPackage":"com.wf.wellsfargomobile","appleId":"311548709","official":"https://www.wellsfargo.com/","description":"银行账户与金融服务。"},{"slug":"zelle","name":"Zelle","nameEn":"Zelle","category":"finance","categoryLabel":"银行支付","aliases":"转账, zelle payment","androidPackage":"com.zellepay.zelle","appleId":"1260755201","official":"https://www.zellepay.com/","description":"美国银行间转账网络；通常通过参与银行 App 使用。"},{"slug":"venmo","name":"Venmo","nameEn":"Venmo","category":"finance","categoryLabel":"银行支付","aliases":"转账, 朋友收款","androidPackage":"com.venmo","appleId":"351727428","official":"https://venmo.com/","description":"个人间付款；使用前了解费用和隐私设置。"},{"slug":"paypal","name":"PayPal","nameEn":"PayPal","category":"finance","categoryLabel":"银行支付","aliases":"贝宝, paypal payment","androidPackage":"com.paypal.android.p2pmobile","appleId":"283646709","official":"https://www.paypal.com/","description":"线上支付与个人转账。"},{"slug":"cash-app","name":"Cash App","nameEn":"Cash App","category":"finance","categoryLabel":"银行支付","aliases":"现金应用, cashapp, 转账","androidPackage":"com.squareup.cash","appleId":"711923939","official":"https://cash.app/","description":"付款与金融服务；功能因资格和地区而异。"},{"slug":"wise","name":"Wise","nameEn":"Wise","category":"finance","categoryLabel":"支付汇款","aliases":"transferwise, 国际汇款, 换汇","androidPackage":"com.transferwise.android","appleId":"612261027","official":"https://wise.com/","description":"国际汇款与多币种账户。"},{"slug":"remitly","name":"Remitly","nameEn":"Remitly","category":"finance","categoryLabel":"支付汇款","aliases":"国际汇款, remit","androidPackage":"com.remitly.androidapp","appleId":"674258465","official":"https://www.remitly.com/","description":"国际汇款服务；费用和到账时间以实际报价为准。"},{"slug":"usps","name":"美国邮政","nameEn":"USPS Mobile","category":"utilities","categoryLabel":"生活服务","aliases":"usps, 邮局, 邮件追踪, 寄件","androidPackage":"com.usps","appleId":"339597578","official":"https://www.usps.com/","description":"美国邮政官方移动服务。"},{"slug":"ups","name":"UPS","nameEn":"UPS","category":"utilities","categoryLabel":"生活服务","aliases":"快递, 包裹追踪, united parcel service","androidPackage":"com.ups.mobile.android","appleId":"336377331","official":"https://www.ups.com/","description":"包裹追踪、寄件与取件管理。"},{"slug":"fedex","name":"FedEx","nameEn":"FedEx Mobile","category":"utilities","categoryLabel":"生活服务","aliases":"联邦快递, 快递查询","androidPackage":"com.fedex.ida.android","appleId":"382775642","official":"https://www.fedex.com/","description":"包裹追踪与寄件管理。"},{"slug":"indeed","name":"Indeed","nameEn":"Indeed Job Search","category":"work","categoryLabel":"工作求职","aliases":"找工作, 招聘, 求职, indeed jobs","androidPackage":"com.indeed.android.jobsearch","appleId":"309735670","official":"https://www.indeed.com/","description":"美国招聘与求职平台。"},{"slug":"linkedin","name":"领英","nameEn":"LinkedIn","category":"work","categoryLabel":"工作求职","aliases":"linkedin, 职业社交, 简历","androidPackage":"com.linkedin.android","appleId":"288429040","official":"https://www.linkedin.com/","description":"职业社交、招聘与行业人脉。"},{"slug":"ziprecruiter","name":"ZipRecruiter","nameEn":"ZipRecruiter","category":"work","categoryLabel":"工作求职","aliases":"找工作, 招聘, zip recruiter","androidPackage":"com.ziprecruiter.android","appleId":"498801050","official":"https://www.ziprecruiter.com/","description":"美国求职与招聘平台。"},{"slug":"zillow","name":"Zillow","nameEn":"Zillow Real Estate","category":"housing","categoryLabel":"房屋租售","aliases":"租房, 买房, 房地产, zillow","androidPackage":"com.zillow.android.zillowmap","appleId":"310738695","official":"https://www.zillow.com/","description":"房屋买卖、出租信息与估价工具。"},{"slug":"apartments","name":"Apartments.com","nameEn":"Apartments.com","category":"housing","categoryLabel":"房屋租售","aliases":"租房, 公寓, apartment finder","androidPackage":"com.apartments.mobile.android","appleId":"327227300","official":"https://www.apartments.com/","description":"美国公寓租赁搜索。"},{"slug":"google-photos","name":"Google 相册","nameEn":"Google Photos","category":"utilities","categoryLabel":"工具翻译","aliases":"照片备份, 相册, google photos","androidPackage":"com.google.android.apps.photos","appleId":"962194608","official":"https://photos.google.com/","description":"照片备份、整理与分享。"},{"slug":"google-authenticator","name":"Google 身份验证器","nameEn":"Google Authenticator","category":"utilities","categoryLabel":"工具翻译","aliases":"验证码, 双重验证, 2fa","androidPackage":"com.google.android.apps.authenticator2","appleId":"388497605","official":"https://support.google.com/accounts/answer/1066447","description":"两步验证动态验证码工具。"}];
 const STORE_KEY="openaa-app-store";
@@ -538,7 +603,7 @@ function storeUrl(app){
  }
  return app.appleId
   ?"https://apps.apple.com/us/app/id"+encodeURIComponent(app.appleId)
-  :"https://www.google.com/search?q="+encodeURIComponent("site:apps.apple.com "+(app.nameEn||app.name));
+   :"https://apps.apple.com/us/search?term="+encodeURIComponent(app.nameEn||app.name);
 }
 function updateStore(){
  document.querySelectorAll("[data-store]").forEach(btn=>{
@@ -571,7 +636,7 @@ function filterApps(){
   const count=[...section.querySelectorAll(".app-item")].filter(item=>!item.hidden).length;
   section.hidden=count===0;
  });
- empty.style.display=visible===0?"block":"none";
+ empty.style.display=visible===0?"block":"none";\n const fallback=document.getElementById("store-search-link");\n const term=search.value.trim();\n fallback.href=store==="google"?"https://play.google.com/store/search?q="+encodeURIComponent(term)+"&c=apps":"https://apps.apple.com/us/search?term="+encodeURIComponent(term);
 }
 search.addEventListener("input",filterApps);
 updateStore();
