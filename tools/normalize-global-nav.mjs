@@ -55,9 +55,15 @@ for (const section of sections) {
         const categoryEnd = next.indexOf("</nav>", categoryStart);
         const closeDiv = next.lastIndexOf("</div>", categoryEnd);
         const categoryMarkup = next.slice(categoryStart, categoryEnd + 6);
-        if (closeDiv >= categoryStart && !categoryMarkup.includes('https://openaa.com/navigation')) {
-          const link = '<a href="https://openaa.com/navigation" target="_blank" rel="noopener noreferrer">OpenAA导航</a>';
-          next = next.slice(0, closeDiv) + link + next.slice(closeDiv);
+        if (closeDiv >= categoryStart) {
+          let links = "";
+          if (!categoryMarkup.includes('https://tools.openaa.com/usa/nyc-attractions/')) {
+            links += '<a href="https://tools.openaa.com/usa/nyc-attractions/" target="_blank" rel="noopener noreferrer">纽约地址</a>';
+          }
+          if (!categoryMarkup.includes('https://openaa.com/navigation')) {
+            links += '<a href="https://openaa.com/navigation" target="_blank" rel="noopener noreferrer">OpenAA导航</a>';
+          }
+          if (links) next = next.slice(0, closeDiv) + links + next.slice(closeDiv);
         }
       }
     }
