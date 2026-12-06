@@ -14,11 +14,11 @@
     .top-action:disabled{color:#9aa0a6;cursor:default}
     .top-action svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
     .nav-wrap{position:relative}
-    .nav-menu{position:absolute;right:0;top:44px;width:156px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 14px rgba(32,33,36,.12);z-index:30}
+    #navMenu{position:absolute;right:0;top:44px;width:156px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 14px rgba(32,33,36,.12);z-index:30}
     .nav-menu[hidden]{display:none}
-    .nav-menu a{display:flex;align-items:center;justify-content:space-between;min-height:38px;padding:0 10px;border-radius:8px;color:#3c4043;font-size:13px}
+    #navMenu a{display:flex;align-items:center;justify-content:space-between;min-height:38px;padding:0 10px;border-radius:8px;color:#3c4043;font-size:13px}
     .nav-menu a:hover,.nav-menu a:focus-visible{background:var(--soft);outline:none}
-    #sitesMenu a[aria-current="page"]{font-weight:700}
+    #navMenu a:hover,#navMenu a:focus-visible{background:var(--soft);outline:none}
     @media(max-width:680px){
       .topbar>#sitesWrap,.topbar>#navWrap,.topbar>.top-action{top:7px}
       .topbar>#installButton{right:16px}
@@ -26,7 +26,7 @@
       .topbar>#shareButton{right:96px}
       .topbar>#sitesWrap{right:136px}
       .top-action{width:38px;height:38px;min-height:38px}
-      .nav-menu{top:41px}
+      #navMenu{top:41px}
     }
   `;
   document.head.appendChild(style);
