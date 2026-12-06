@@ -214,7 +214,7 @@ let sitemapUrls = ['https://go.openaa.com/travel/', 'https://go.openaa.com/trave
   }).join('');
   const body = `<div class="hero"><h1>美国旅游攻略｜纽约一日游、景点路线与出行指南</h1>
 <p class="lede">提供纽约及周边旅游路线、必去景点、交通方式、预算参考和实用旅行建议，帮助华人更轻松地安排美国旅行。</p>
-<p style="margin-top:16px"><a href="/travel/new-york/" style="font-weight:700">浏览纽约旅游攻略 →</a> &nbsp; <a href="/travel/new-york/one-day-itinerary/">查看纽约一日游路线 →</a></p></div>
+<p style="margin-top:16px"><a href="/travel/new-york/" style="font-weight:700">浏览纽约旅游攻略 →</a> &nbsp; <a href="/travel/new-york/one-day-itinerary/">查看纽约一日游路线 →</a> &nbsp; <a href="https://tools.openaa.com/usa/nyc-attractions/" target="_blank" rel="noopener noreferrer">查找景点地址与地图导航 →</a></p></div>
 <h2 style="font-size:20px;margin:24px 0 12px">纽约精选攻略</h2>
 <div class="cards">${cards}</div>`;
   writeFileSync(out('index.html'), layout({
