@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-const revision='0b35e9328990805a68653f4fa0a7889ddb5d4e17';
+const revision='4864c1046b8fe8b1eb963f11da34946c8fc48665';
 async function get(path){const r=await fetch('https://raw.githubusercontent.com/alititi-jackie/openaa-ui/'+revision+'/'+path);if(!r.ok)throw Error(path+': '+r.status);return Buffer.from(await r.arrayBuffer());}
 await fs.mkdir('assets/openaa-ui',{recursive:true});
 for(const name of ['logo.png','favicon.ico']){const bytes=await get('assets/brand/'+name);const old=await fs.readFile(name);if(!old.equals(bytes))throw Error('Brand mismatch: '+name);await fs.writeFile(name,bytes);}
@@ -35,3 +35,6 @@ install=install.replace('b.hidden=standalone()','b.hidden=standalone()&&!b.hasAt
 await fs.writeFile('assets/openaa-ui/install.js',install);
 await fs.writeFile('assets/openaa-ui/install.css',await get('install.css'));
 async function walk(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await walk(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('data-install'))continue;s=s.replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/install.css"><script defer src="/assets/openaa-ui/install.js"></script></head>');await fs.writeFile(p,s);}}}await walk('.');
+
+for(const name of ['floating-navigation.css','floating-navigation.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
+async function addFloating(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await addFloating(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('</head>')||s.includes('/assets/openaa-ui/floating-navigation.js'))continue;s=s.replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/floating-navigation.css"><script defer src="/assets/openaa-ui/floating-navigation.js"></script></head>');await fs.writeFile(p,s);}}}await addFloating('.');
