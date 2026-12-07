@@ -6,7 +6,7 @@ html:has(body .topbar .brand) {
 html:has(body .topbar .brand) body {
   box-sizing: border-box;
   width: 100%;
-  max-width: 1040px;
+  max-width: var(--oa-page);
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0 auto;
@@ -19,14 +19,11 @@ html:has(body .topbar .brand) .topbar > .wrap,
 html:has(body .topbar .brand) .sitenav:not(.nav-categories) > .sitenav-in {
   box-sizing: border-box;
   width: 100%;
-  max-width: 960px;
+  max-width: var(--oa-content);
   margin-inline: auto;
   padding-inline: 16px;
 }
 html:has(body .topbar .brand) .shell {
-  max-width: 960px;
+  max-width: var(--oa-content);
   margin-inline: auto;
-}
-@media (max-width: 1040px) {
-  html:has(body .topbar .brand) body { box-shadow: none; }
 }
