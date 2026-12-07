@@ -46,13 +46,4 @@
   document.addEventListener("keydown",e=>{if(e.key==="Escape")closeNav()});
   shareButton.addEventListener("click",()=>window.OpenAAUI.share({title:"OpenAA · 美国华人生活入口",text:"搜索网络，也搜索华人生活",url:location.href},ok=>alert(ok?"链接已复制":"当前浏览器不支持分享，请手动复制地址栏链接。")));
 
-  let deferredInstallPrompt=null;
-  window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstallPrompt=e});
-  window.addEventListener("appinstalled",()=>{deferredInstallPrompt=null;installButton.disabled=true;installButton.title="已安装";installButton.setAttribute("aria-label","已安装")});
-  installButton.addEventListener("click",async()=>{
-    if(deferredInstallPrompt){const prompt=deferredInstallPrompt;deferredInstallPrompt=null;try{await prompt.prompt();await prompt.userChoice}catch(_){}return}
-    if(/iPad|iPhone|iPod/.test(navigator.userAgent)){alert("iPhone / iPad：点浏览器的“分享”按钮，再选择“添加到主屏幕”。");return}
-    if(window.matchMedia("(display-mode: standalone)").matches){alert("这个网页已经作为应用打开，无需再次安装。");return}
-    alert("浏览器当前没有提供安装弹窗。请用 Chrome 或 Edge 打开此页，在地址栏点击安装图标；如果没有安装图标，打开浏览器菜单，选择“安装此网站”或“创建快捷方式”。");
-  });
 })();
