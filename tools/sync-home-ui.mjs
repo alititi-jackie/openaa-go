@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-const revision='3b0ab8c7dfb2b4bf97eb766a3cd2f797519790b0';
+const revision='db5b6ba290538c1406e1dd25a305a4ef51984c29';
 async function get(path){const r=await fetch('https://raw.githubusercontent.com/alititi-jackie/openaa-ui/'+revision+'/'+path);if(!r.ok)throw Error(path+': '+r.status);return Buffer.from(await r.arrayBuffer());}
 await fs.mkdir('assets/openaa-ui',{recursive:true});
 for(const name of ['logo.png','favicon.ico']){const bytes=await get('assets/brand/'+name);const old=await fs.readFile(name);if(!old.equals(bytes))throw Error('Brand mismatch: '+name);await fs.writeFile(name,bytes);}
@@ -18,3 +18,13 @@ for(const [id,name] of [['sitesButton','grid'],['shareButton','share']]){
 }
 await fs.writeFile('index.html',html);
 console.log('Go home shared UI synced: '+revision);
+
+// Keep the legacy inner-page adapter scoped away from the homepage.
+const scope='html:has(body .topbar .brand)';
+let inner=await fs.readFile('openaa-ui-inner.css','utf8');
+const tokens=(await get('tokens.css')).toString().replaceAll(':root',scope);
+inner=inner.replace(/^\/\*[^]*?\*\/\s*[^\n]*\n/, '/* Shared UI '+revision+'; inner pages only. */\n'+tokens+'\n');
+inner=inner.replace('@media(max-width:1040px){'+scope+' body{box-shadow:none}}','');
+inner=inner.replace('.shell{box-sizing:',scope+' .shell{box-sizing:');
+inner=inner.replaceAll('{:is(.topbar > .in','{'+scope+' :is(.topbar > .in');
+await fs.writeFile('openaa-ui-inner.css',inner);
