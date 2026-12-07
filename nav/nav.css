@@ -64,24 +64,36 @@ body {
 .section-head span { color: #a1a1aa; font-size: 11px; line-height: 1.4; }
 .grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2px; padding: 0 8px 8px;
+  gap: 8px; padding: 4px 12px 12px;
 }
 .item,
 .tool {
   display: flex; align-items: center; gap: 10px; min-width: 0;
-  min-height: 60px; padding: 11px 9px; border-radius: 11px;
+  min-height: 60px; padding: 10px 9px; border-radius: 12px;
+  border: 1px solid #dce2ea; background: #fff;
+  box-shadow: 0 1px 3px rgba(15,23,42,.08);
   color: inherit; text-decoration: none;
-  transition: background-color .15s ease, color .15s ease;
+  transition: background-color .15s ease, border-color .15s ease, box-shadow .15s ease, transform .15s ease;
 }
-.item:hover,
-.tool:hover { background: #f5f7fa; }
+@media (hover: hover) and (pointer: fine) {
+  .item:hover, .tool:hover {
+    background: #fff; border-color: #a9c2e5;
+    box-shadow: 0 4px 10px rgba(15,23,42,.12); transform: translateY(-2px);
+  }
+}
+.item:active, .tool:active { transform: translateY(1px); background: #f1f5f9; box-shadow: 0 1px 2px rgba(15,23,42,.06); }
+.item:focus-visible, .tool:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .item, .tool { transition: none; }
+  .item:hover, .tool:hover, .item:active, .tool:active { transform: none; }
+}
 .item > div,
 .tool .info,
 .app-copy { min-width: 0; flex: 1 1 auto; }
 .ico {
   display: grid; flex: 0 0 38px; width: 38px; height: 38px;
-  place-items: center; border: 1px solid #e7eaf0; border-radius: 10px;
-  background: #f1f5f9; color: #334155; font-size: 12px;
+  place-items: center; border: 1px solid #dbe3ed; border-radius: 10px;
+  background: #eaf0f7; color: #334155; font-size: 12px;
   font-style: normal; font-weight: 800;
 }
 .name {
@@ -89,8 +101,8 @@ body {
   font-weight: 750; text-overflow: ellipsis; white-space: nowrap;
 }
 .desc {
-  overflow: hidden; margin-top: 3px; color: #8a8a93;
-  font-size: 11px; line-height: 1.45; text-overflow: ellipsis; white-space: nowrap;
+  overflow: hidden; margin-top: 3px; color: #64748b;
+  font-size: 12px; line-height: 1.45; text-overflow: ellipsis; white-space: nowrap;
 }
 .empty { margin: 12px 0; color: #8a8a93; font-size: 13px; text-align: center; }
 .foot { padding: 8px 0 18px; color: #a1a1aa; font-size: 12px; line-height: 1.6; text-align: center; }
