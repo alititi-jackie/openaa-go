@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-const revision='db5b6ba290538c1406e1dd25a305a4ef51984c29';
+const revision='a33ac7fede467292dbe69a79d088dc2aa0f5de06';
 async function get(path){const r=await fetch('https://raw.githubusercontent.com/alititi-jackie/openaa-ui/'+revision+'/'+path);if(!r.ok)throw Error(path+': '+r.status);return Buffer.from(await r.arrayBuffer());}
 await fs.mkdir('assets/openaa-ui',{recursive:true});
 for(const name of ['logo.png','favicon.ico']){const bytes=await get('assets/brand/'+name);const old=await fs.readFile(name);if(!old.equals(bytes))throw Error('Brand mismatch: '+name);await fs.writeFile(name,bytes);}
@@ -28,3 +28,7 @@ inner=inner.replace('@media(max-width:1040px){'+scope+' body{box-shadow:none}}',
 inner=inner.replace('.shell{box-sizing:',scope+' .shell{box-sizing:');
 inner=inner.replaceAll('{:is(.topbar > .in','{'+scope+' :is(.topbar > .in');
 await fs.writeFile('openaa-ui-inner.css',inner);
+
+await fs.writeFile('assets/openaa-ui/install.js',await get('scripts/install.js'));
+await fs.writeFile('assets/openaa-ui/install.css',await get('install.css'));
+async function walk(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await walk(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('data-install'))continue;s=s.replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/install.css"><script defer src="/assets/openaa-ui/install.js"></script></head>');await fs.writeFile(p,s);}}}await walk('.');
