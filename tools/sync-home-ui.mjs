@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-const revision='271679ef3049ca990d5f5027c4ff890a2559221f';
+const revision='a8cf8a168a1f3b6156955c9a4404a9cc8334d631';
 async function get(path){const r=await fetch('https://raw.githubusercontent.com/alititi-jackie/openaa-ui/'+revision+'/'+path);if(!r.ok)throw Error(path+': '+r.status);return Buffer.from(await r.arrayBuffer());}
 await fs.mkdir('assets/openaa-ui',{recursive:true});
 for(const name of ['logo.png','favicon.ico']){const bytes=await get('assets/brand/'+name);const old=await fs.readFile(name);if(!old.equals(bytes))throw Error('Brand mismatch: '+name);await fs.writeFile(name,bytes);}
@@ -38,3 +38,6 @@ async function walk(dir){for(const entry of await fs.readdir(dir,{withFileTypes:
 
 for(const name of ['floating-navigation.css','floating-navigation.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
 async function addFloating(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await addFloating(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('</head>')||s.includes('/assets/openaa-ui/floating-navigation.js'))continue;s=s.replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/floating-navigation.css"><script defer src="/assets/openaa-ui/floating-navigation.js"></script></head>');await fs.writeFile(p,s);}}}await addFloating('.');
+
+for(const name of ['progress.css','progress.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
+async function addProgress(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await addProgress(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('</head>')||s.includes('/assets/openaa-ui/progress.js'))continue;s=s.replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/progress.css"><script defer src="/assets/openaa-ui/progress.js"></script></head>');await fs.writeFile(p,s);}}}await addProgress('.');
