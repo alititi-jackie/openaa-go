@@ -40,4 +40,5 @@
 ## 7. 统一发布
 新增栏目在 tools/sections.json 登记。只发布 dist。执行 node tools/build.mjs 两次生成校验，浏览器回归使用 tools/browser-test.mjs。普通页外壳由构建器生成，禁止新增独立模板。保留首页冻结区及全部 URL。不要提交 dist、screens、node_modules 或 .go-cache。
 
-首页冻结布局、尺寸和交互，颜色、装饰和节日标语随 openaa-ui 同步。预览仅在 home-preview.html，禁止首页手写日期表。
+## 正式站维护
+仅发布 go.openaa.com。无需备用域名。普通页面使用 data-go-header、data-go-footer 占位，栏目由 tools/sections.json 登记。公共外壳只由 tools/build.mjs 套用 openaa-ui 模板。禁止重新提交地名及旅游生成 HTML、生成索引、sitemap 或同步的公共资源。指南分享使用 /guides/share.js。保留首页主题与站内 home-preview.html。发布前必须检查构建、URL、内容和手机显示。

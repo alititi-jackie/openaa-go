@@ -28,7 +28,7 @@ function xmlEscape(value) {
 }
 
 function gitLastModified(relativePath) {
-  const value = execFileSync("git", ["log", "-1", "--format=%cs", "--", ...(/^(places|travel)\//.test(relativePath) ? [relativePath.split("/")[0]+"/data",relativePath] : [relativePath])], {
+  const value = execFileSync("git", ["log", "--invert-grep", "--grep=^Retire legacy shells and generated copies, preserve page content$", "-1", "--format=%cs", "--", ...(/^(places|travel)\//.test(relativePath) ? [relativePath.split("/")[0]+"/data",relativePath] : [relativePath])], {
     cwd: path.dirname(repoRoot), encoding: "utf8"
   }).trim();
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) {
