@@ -26,21 +26,14 @@ const CSS = `
 body{margin:0 auto;max-width:1040px;min-height:100dvh;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;color:#111827;background:#fff;line-height:1.75;box-shadow:0 0 40px rgba(15,23,42,.12)}
 @media(max-width:1040px){body{box-shadow:none}}
 a{color:#1a73e8}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
-.topbar{position:sticky;top:0;z-index:100;isolation:isolate;border-bottom:1px solid #e5e7eb;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;font-weight:800;flex:none}
 .brand img{width:34px;height:34px;border-radius:50%;flex:none;display:block}.brand-name{display:flex;align-items:center;gap:7px}.brand-name b{font-size:19px;color:#111;font-weight:800;letter-spacing:-.5px}.brand-name b em{font-style:normal;color:#1a73e8}.brand-name .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}.brand-name small{font-size:13px;color:#6b7280;font-weight:400}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:8px 0;margin:0 auto 2px}
 .subnav a{white-space:nowrap;padding:6px 12px;border-radius:999px;text-decoration:none;color:#4b5563;font-size:14px}
 .subnav a:hover,.subnav a.on{background:#eff6ff;color:#1765cc}
-
-.header-actions{display:flex;align-items:center;gap:6px;flex:none}
-.icon-action{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid transparent;border-radius:10px;background:transparent;color:#52525b;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .15s,border-color .15s}
-.icon-action svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.icon-action:hover{color:#1a73e8;border-color:#e5e7eb}.icon-action:focus{outline:none}.icon-action:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}
 .share-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:120;max-width:calc(100vw - 32px);padding:10px 14px;border-radius:10px;background:#202124;color:#fff;font-size:14px;line-height:1.5;box-shadow:0 8px 28px rgba(0,0,0,.16);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,visibility .18s}
 .share-toast.is-visible{opacity:1;visibility:visible}
-@media(max-width:640px){.topbar-in{padding:8px 0}.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}.header-actions{gap:2px}}
+@media(max-width:640px){.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}}
 
 .hero{text-align:center;padding:36px 0 24px}
 .hero h1{font-size:28px;margin:0 0 8px}.hero p{color:#4b5563;margin:0}
@@ -63,7 +56,7 @@ h2.sec{font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:2px so
 .faq{margin:16px 0}.faq details{border:1px solid #e5e7eb;border-radius:8px;margin-bottom:8px;padding:12px 16px}
 .faq summary{font-weight:700;cursor:pointer}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media(max-width:640px){.hero h1{font-size:22px}.info{grid-template-columns:100px 1fr}.topbar-in{padding:8px 0}.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}.header-actions{gap:2px}}
+@media(max-width:640px){.hero h1{font-size:22px}.info{grid-template-columns:100px 1fr}.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}}
 `;
 
 function layout({ title, desc, canon, nav, body, jsonld }) {
@@ -88,11 +81,8 @@ function layout({ title, desc, canon, nav, body, jsonld }) {
 ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body>
-<header class="topbar"><div class="topbar-in">
-<a class="brand" href="/places/" aria-label="美国中文地名大全首页"><img src="/logo.png" width="34" height="34" alt="OpenAA"><span class="brand-name"><b><em>Open</em>AA</b><i class="brand-dot" aria-hidden="true"></i><small>美国中文地名大全</small></span></a>
-<div class="header-actions"><div class="sites-wrap"><button class="icon-action" type="button" data-sites-btn aria-label="OpenAA 家族站点" title="OpenAA 家族站点" aria-expanded="false" aria-controls="sitesMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></button><nav class="sites-menu" id="sitesMenu" aria-label="OpenAA 家族站点" hidden><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a class="sites-self" href="https://go.openaa.com/" aria-current="page">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://box.openaa.com/" target="_blank" rel="noopener">Box百宝箱</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav></div><button class="icon-action" id="share-page" type="button" aria-label="分享当前页面" title="分享当前页面"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4"></path><path d="m8.7 13.3 6.6 4.4"></path></svg></button></div>
-</div></header>
-<nav class="oa-sitenav" aria-label="全站导航"><div class="oa-sitenav-in"><a href="/">Go首页</a><a href="/guides/">生活指南</a><a href="/places/" class="on" aria-current="page">中文地名</a><a href="/travel/">旅游攻略</a><a href="/nav/shop.html">常用导航</a></div></nav>
+<div data-go-header data-label="美国中文地名大全" data-href="/places/"></div>
+
 <div class="wrap"><nav class="subnav" aria-label="地名栏目导航">
 <a href="/places/" class="${nav === 'home' ? 'on' : ''}">首页</a>
 <a href="/places/states/" class="${nav === 'states' ? 'on' : ''}">美国州名</a>
@@ -100,11 +90,7 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
 <a href="/places/search/" class="${nav === 'search' ? 'on' : ''}">搜索</a>
 </nav></div>
 <main class="wrap">${body}</main>
-<footer class="uft">
-<nav class="uft-row" aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button></nav>
-<nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a class="uft-self-link" href="https://go.openaa.com/" aria-current="page">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://box.openaa.com/" target="_blank" rel="noopener">Box百宝箱</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav>
-<p class="uft-copy">© 2026 OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达</p>
-</footer>
+<div data-go-footer></div>
 
 <div id="share-toast" class="share-toast" role="status" aria-live="polite"></div>
 <script>

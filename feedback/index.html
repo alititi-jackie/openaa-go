@@ -1,6 +1,4 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
+<!DOCTYPE html><html lang="zh-CN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>联系与反馈｜OpenAA 各站统一反馈入口</title>
@@ -18,22 +16,9 @@
 :root{--ink:#1c1e21;--muted:#6b7280;--line:#e8e2d6;--bg:#f6f3ec;--card:#ffffff;--accent:#1a73e8;--accent-deep:#0d47a1;--accent-soft:#e8effe;--danger:#b91c1c}
 body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16.5px;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
-.topbar{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.topbar .in{max-width:1040px;margin:0 auto;padding:8px 16px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .site-logo{width:34px;height:34px;border-radius:50%;flex:none;display:block}
-.brand-tx{display:flex;align-items:center;gap:7px}
-.brand-tx .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}
-.brand-tx b{font-size:19px;color:#111;font-weight:800;letter-spacing:-.5px;line-height:1}
-.brand-tx b em{font-style:normal;color:#1a73e8}
-.brand-tx small{font-size:13px;color:var(--muted);font-weight:400}
-.header-actions{display:flex;align-items:center;gap:6px;flex:none}
-.icon-action{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;flex:none;padding:0;border:1px solid transparent;border-radius:10px;background:transparent;color:#52525b;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .15s,border-color .15s}
-.icon-action svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.icon-action:hover{color:#1a73e8;border-color:#e5e7eb}
-.icon-action:focus{outline:none}
-.icon-action:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}
-@media(max-width:640px){.topbar .in{padding:8px 12px}.brand{gap:8px}.brand-tx{gap:6px}.brand-tx b{font-size:18px}.brand-tx small{font-size:12px}.site-logo{width:32px;height:32px}.header-actions{gap:2px}}
+@media(max-width:640px){.brand{gap:8px}.site-logo{width:32px;height:32px}}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px 60px}
 .crumb{margin:22px 0 14px;font-size:13px;color:var(--muted)}
 .crumb a{color:var(--muted);text-decoration:none}.crumb a:hover{color:var(--accent)}
@@ -74,13 +59,10 @@ footer a{color:var(--muted)}
 </style>
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/footer.css">
-<link rel="stylesheet" href="/assets/openaa-ui/install.css"><script defer src="/assets/openaa-ui/install.js"></script><link rel="stylesheet" href="/assets/openaa-ui/floating-navigation.css"><script defer src="/assets/openaa-ui/floating-navigation.js"></script><link rel="stylesheet" href="/assets/openaa-ui/progress.css"><script defer src="/assets/openaa-ui/progress.js"></script><script defer src="/assets/openaa-ui/toast.js"></script><link rel="stylesheet" href="/assets/openaa-ui/install.css"><script defer src="/assets/openaa-ui/install.js"></script></head>
+</head>
 <body>
-<header class="topbar"><div class="in">
-<a class="brand" href="https://go.openaa.com/" aria-label="OpenAA Go 首页"><img class="site-logo" src="/logo.png" width="34" height="34" alt="OpenAA"><span class="brand-tx"><b><em>Open</em>AA</b><i class="brand-dot" aria-hidden="true"></i><small>反馈页</small></span></a>
-<div class="header-actions"><div class="sites-wrap"><button class="icon-action" type="button" data-sites-btn aria-label="OpenAA 家族站点" title="OpenAA 家族站点" aria-expanded="false" aria-controls="sitesMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></button><nav class="sites-menu" id="sitesMenu" aria-label="OpenAA 家族站点" hidden><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a class="sites-self" href="https://go.openaa.com/" aria-current="page">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://box.openaa.com/" target="_blank" rel="noopener">Box百宝箱</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav></div><button class="icon-action" type="button" id="share-page" aria-label="分享当前页面" title="分享当前页面"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4"></path><path d="m8.7 13.3 6.6 4.4"></path></svg></button></div>
-</div></header>
-<nav class="sitenav" aria-label="全站导航"><div class="sitenav-in"><a href="/">Go首页</a><a href="/guides/">生活指南</a><a href="/places/">美国中文地名</a><a href="/travel/">美国旅游攻略</a><a href="/nav/shop.html">购物导航</a><a href="/nav/ai.html">AI工具</a><a href="/nav/bank.html">银行金融</a><a href="/nav/dmv.html">DMV官网</a></div></nav>
+<div data-go-header="" data-label="反馈页" data-href="https://go.openaa.com/"></div>
+
 <div class="wrap">
 <div class="crumb"><a href="https://go.openaa.com/">Go 首页</a> &nbsp;›&nbsp; 联系与反馈</div>
 <article class="article">
@@ -115,11 +97,7 @@ footer a{color:var(--muted)}
 <div class="mail-row"><span class="mail-addr">323748@gmail.com</span><button type="button" class="copy-btn" id="copyMail">复制邮箱</button></div>
 </div>
 </article>
-<footer class="uft">
-<nav class="uft-row" aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button></nav>
-<nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a class="uft-self-link" href="https://go.openaa.com/" aria-current="page">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://box.openaa.com/" target="_blank" rel="noopener">Box百宝箱</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav>
-<p class="uft-copy">© 2026 OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达</p>
-</footer>
+<div data-go-footer=""></div>
 </div>
 <div id="toast" class="share-toast" role="status" aria-live="polite"></div>
 <script>
@@ -167,9 +145,10 @@ var f=document.createElement("textarea");f.value=EMAIL;f.setAttribute("readonly"
 });
 })();
 </script>
-<script src="/install.js" defer></script>
+<script src="/install.js" defer=""></script>
 <script>
 (function(){var button=document.getElementById("share-page");if(!button)return;var toast=document.querySelector(".share-toast");if(!toast){toast=document.createElement("div");toast.className="share-toast";document.body.appendChild(toast);}var timer;function show(m){toast.textContent=m;toast.classList.add("is-visible");clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove("is-visible")},2200)}button.addEventListener("click",async function(){var url=window.location.href;if(typeof navigator.share==="function"){try{await navigator.share({title:document.title,url:url});return}catch(e){if(e&&e.name==="AbortError")return}}try{await navigator.clipboard.writeText(url);show("页面链接已复制")}catch(e){show("请复制浏览器地址栏中的链接")}});})();
 </script>
-</body>
-</html>
+
+
+</body></html>
