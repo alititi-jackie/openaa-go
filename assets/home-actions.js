@@ -44,6 +44,6 @@
   navMenu.addEventListener("click",e=>e.stopPropagation());
   document.addEventListener("click",closeNav);
   document.addEventListener("keydown",e=>{if(e.key==="Escape")closeNav()});
-  shareButton.addEventListener("click",()=>window.OpenAAUI.share({title:"OpenAA · 美国华人生活入口",text:"搜索网络，也搜索华人生活",url:location.href},ok=>alert(ok?"链接已复制":"当前浏览器不支持分享，请手动复制地址栏链接。")));
+  shareButton.addEventListener("click",()=>window.OpenAAUI.share({title:"OpenAA · 美国华人生活入口",text:"搜索网络，也搜索华人生活",url:location.href},ok=>{const m=ok?"链接已复制":"当前浏览器不支持分享，请手动复制地址栏链接。";if(window.OpenAAUI&&OpenAAUI.toast)OpenAAUI.toast(m);else alert(m)}));
 
 })();

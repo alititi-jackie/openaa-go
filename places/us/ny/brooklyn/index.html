@@ -25,7 +25,6 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .brand img{width:34px;height:34px;border-radius:50%;flex:none;display:block}.brand-name{display:flex;align-items:center;gap:7px}.brand-name b{font-size:19px;color:#111;font-weight:800;letter-spacing:-.5px}.brand-name b em{font-style:normal;color:#2563eb}.brand-name .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}.brand-name small{font-size:13px;color:#6b7280;font-weight:400}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:8px 0;margin:0 auto 2px}
 .subnav a{white-space:nowrap;padding:6px 12px;border-radius:999px;text-decoration:none;color:#4b5563;font-size:14px}
-.sitenav{top:57px}@media(max-width:640px){.sitenav{top:57px}}
 .subnav a:hover,.subnav a.on{background:#eff6ff;color:#1d4ed8}
 
 .header-actions{display:flex;align-items:center;gap:6px;flex:none}
@@ -48,7 +47,7 @@ a{color:#2563eb}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 @media(max-width:640px){.cards{grid-template-columns:repeat(2,1fr);gap:10px}.card{padding:10px 12px}}
 .card .tag{display:inline-block;font-size:12px;background:#eff6ff;color:#1d4ed8;border-radius:6px;padding:1px 8px;margin-top:6px}
 h2.sec{font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:2px solid #eff6ff}
-.breadcrumb{font-size:13px;color:#6b7280;margin:12px 0}.breadcrumb a{color:#6b7280;text-decoration:none}
+
 .info{display:grid;grid-template-columns:120px 1fr;gap:8px 12px;background:#f8fafc;border-radius:12px;padding:16px;margin:16px 0;font-size:15px}
 .info dt{color:#6b7280}.info dd{margin:0}
 .btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
@@ -68,14 +67,14 @@ h2.sec{font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:2px so
 <div class="header-actions"><div class="sites-wrap"><button class="icon-action" type="button" data-sites-btn aria-label="OpenAA 家族站点" title="OpenAA 家族站点" aria-expanded="false" aria-controls="sitesMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></button><nav class="sites-menu" id="sitesMenu" aria-label="OpenAA 家族站点" hidden><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a class="sites-self" href="https://go.openaa.com/" aria-current="page">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://box.openaa.com/" target="_blank" rel="noopener">Box百宝箱</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a><a href="https://domains.openaa.com/" target="_blank" rel="noopener">Domains域名馆</a></nav></div><button class="icon-action" id="share-page" type="button" aria-label="分享当前页面" title="分享当前页面"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4"></path><path d="m8.7 13.3 6.6 4.4"></path></svg></button></div>
 </div>
 </div></header>
-<nav class="sitenav" aria-label="全站导航"><div class="sitenav-in"><a href="/">Go首页</a><a href="/guides/">生活指南</a><a href="/places/" class="on" aria-current="page">美国中文地名</a><a href="/travel/">美国旅游攻略</a><a href="/nav/shop.html">购物导航</a><a href="/nav/ai.html">AI工具</a><a href="/nav/bank.html">银行金融</a><a href="/nav/dmv.html">DMV官网</a></div></nav>
+<nav class="oa-sitenav" aria-label="全站导航"><div class="oa-sitenav-in"><a href="/">Go首页</a><a href="/guides/">生活指南</a><a href="/places/" class="on" aria-current="page">美国中文地名</a><a href="/travel/">美国旅游攻略</a><a href="/nav/shop.html">购物导航</a><a href="/nav/ai.html">AI工具</a><a href="/nav/bank.html">银行金融</a><a href="/nav/dmv.html">DMV官网</a></div></nav>
 <div class="wrap"><nav class="subnav" aria-label="地名栏目导航">
 <a href="/places/" class="">首页</a>
 <a href="/places/states/" class="">美国州名</a>
 <a href="/places/chinese-names/" class="">华人常用地名</a>
 <a href="/places/search/" class="">搜索</a>
 </nav></div>
-<main class="wrap"><nav class="breadcrumb" aria-label="面包屑"><a href="/places/">地名首页</a> &gt; <a href="/places/states/new-york/">纽约州</a> &gt; 布鲁克林</nav>
+<main class="wrap"><nav class="oa-crumbs" aria-label="面包屑"><a href="/places/">地名首页</a><a href="/places/states/new-york/">纽约州</a><span aria-current="page">布鲁克林</span></nav>
 <h1>布鲁克林 Brooklyn</h1>
 <dl class="info">
 <dt>中文名称</dt><dd>布鲁克林</dd>
@@ -91,7 +90,7 @@ h2.sec{font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:2px so
 <script>
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
-    navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () { alert('已复制'); });
+    navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () { if (window.OpenAAUI && OpenAAUI.toast) OpenAAUI.toast('已复制'); });
   });
 });
 </script>
