@@ -40,6 +40,7 @@ function build(sync){
   }
   const $=load(html);
   if(!$('body [data-go-header]').length&&$('meta[http-equiv="refresh" i]').length)continue;
+  $('html').addClass('oa-layout');
   assert.equal($('[data-go-header]').length,1,p);
   const brand=$('[data-go-header]'),label=brand.attr('data-label')||s.label;
   assert.equal($('[data-go-footer]').length,1,p);

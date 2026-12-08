@@ -1,6 +1,5 @@
 /* OpenAA Nav — shared visual system for all /nav/ pages */
 :root {
-  --nav-page-bg: #f4f4f7;
   --nav-card-bg: #fff;
   --nav-border: #e8e8ed;
   --nav-text: #18181b;
@@ -10,11 +9,10 @@
 }
 html { scroll-behavior: smooth; }
 body {
-  background: var(--nav-page-bg);
   color: var(--nav-text);
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
 }
-.shell { max-width: 1040px; min-height: 100vh; margin: 0 auto; }
+.shell { max-width: var(--oa-page); min-height: 100vh; margin: 0 auto; }
 .main { padding: 14px 12px 28px; }
 .hero,
 .section {
