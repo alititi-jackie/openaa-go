@@ -18,8 +18,8 @@ function build(sync){
  }
  process.chdir('dist');
  const node=p=>run(process.execPath,[p],{stdio:'inherit'});
- if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','openaa-ui-inner.css','index.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
- else for(const p of ['assets/openaa-ui','tools/sites.json','openaa-ui-inner.css','index.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
+ if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.html','tools/footer.html','openaa-ui-inner.css','index.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
+ else for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.html','tools/footer.html','openaa-ui-inner.css','index.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
  node('guides/tools/unify-header.mjs');
  for(const s of sections)if(s.build)node(s.build);
  node('travel/tools/validate.mjs');
@@ -38,17 +38,23 @@ function build(sync){
   if(!$('body .topbar').length&&$('meta[http-equiv="refresh" i]').length)continue;
   assert.equal($('.topbar').length,1,p);
   const brand=$('.topbar a.brand'),label=brand.find('small').text()||s.label;
-  const header=load('<header class="oa-header"><div class="oa-header-inner"><a class="oa-brand"><img src="/logo.png" width="34" height="34" alt="OpenAA"><span class="oa-brand-word"><b><em>Open</em>AA</b><i class="oa-dot"></i><small></small></span></a><div class="oa-actions"><div class="oa-sites"><button type="button" class="oa-icon" data-sites-btn aria-controls="sitesMenu" aria-expanded="false" aria-label="OpenAA 家族站点"></button><nav class="oa-menu" id="sitesMenu" hidden></nav></div><button type="button" class="oa-icon" id="share-page" aria-label="分享当前页面"></button></div></header>',null,false);
+  const header=load(read('tools/header.html'),null,false);
   header('a').attr('href',brand.attr('href')||s.href);header('small').text(label);
-  header('#sitesMenu').html(menu);header('[data-sites-btn]').html(home('#sitesButton').html());header('#share-page').html(home('#shareButton').html());
+  header('#sitesMenu').html(menu);header('[data-sites-btn]').html(read('assets/openaa-ui/grid.svg'));header('#share-page').html(read('assets/openaa-ui/share.svg'));
   $('.topbar').replaceWith(header.html());
   $('nav[aria-label="全站导航"],nav.oa-sitenav:not(.nav-categories):first').first().remove();
   $('.oa-header').after('<nav class="oa-sitenav" aria-label="全站导航"><div class="oa-sitenav-in">'+links(nav.map(x=>[x.label,x.href,x.id]),s.id)+'</div></nav>');
   if(s.children)$('nav.nav-categories').html('<div class="sitenav-in">'+links(s.children.map(([l,u])=>[l,u,u]),'/'+p)+'</div>');
-  $('footer.uft').replaceWith('<footer class="oa-footer"><nav class="oa-footer-row" aria-label="页脚导航"><a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button></nav><nav class="oa-footer-row" aria-label="OpenAA 家族站点">'+family+'</nav><p class="oa-footer-copy">© 2026 OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达</p></footer>');
+  const footer=load(read('tools/footer.html'),null,false);
+  footer('nav').first().html('<a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button>');
+  footer('nav').last().html(family);
+  footer('p').text('© '+new Date().getUTCFullYear()+' OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达');
+  $('footer.uft').replaceWith(footer.html());
   $('.crumbs,.breadcrumb,nav[aria-label="面包屑"]').addClass('oa-crumbs');
   $('link[href*="openaa-ui-inner.css"],link[href^="/assets/openaa-ui/"],script[src^="/assets/openaa-ui/"]:not([src$="actions.js"])').remove();
   $('head').append('<link rel="stylesheet" href="/openaa-ui-inner.css">');
+  if(process.env.OA_PREVIEW==='1')$('html').attr('data-oa-preview','');
+  $('head').append('<link rel="stylesheet" href="/assets/openaa-ui/theme.css"><script src="/assets/openaa-ui/config.js"></script><script src="/assets/openaa-ui/theme.js"></script>');
   for(const name of ['install','floating-navigation','toast',...(['guides','travel'].includes(s.id)?['progress']:[])]){
    const base='/assets/openaa-ui/'+name;
    if(name!=='toast')$('head').append('<link rel="stylesheet" href="'+base+'.css">');
