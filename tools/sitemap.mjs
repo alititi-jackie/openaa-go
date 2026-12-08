@@ -28,8 +28,8 @@ function xmlEscape(value) {
 }
 
 function gitLastModified(relativePath) {
-  const value = execFileSync("git", ["log", "-1", "--format=%cs", "--", relativePath], {
-    cwd: repoRoot, encoding: "utf8"
+  const value = execFileSync("git", ["log", "-1", "--format=%cs", "--", ...(/^(places|travel)\//.test(relativePath) ? [relativePath.split("/")[0]+"/data",relativePath] : [relativePath])], {
+    cwd: path.dirname(repoRoot), encoding: "utf8"
   }).trim();
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) {
     throw new Error("Missing Git last-modified date for " + relativePath + ".");
@@ -50,7 +50,7 @@ function readPublicPages() {
     if (excludedFiles.has(relativePath)) continue;
 
     const html = fs.readFileSync(file, "utf8");
-    if (isNoIndex(html)) continue;
+    if (!JSON.parse(fs.readFileSync("tools/sections.json")).find(s=>s.id===(relativePath==="index.html"?"home":relativePath.split("/")[0]))?.sitemap || isNoIndex(html)) continue;
 
     const matches = [...html.matchAll(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/gi)];
     if (matches.length !== 1) {
