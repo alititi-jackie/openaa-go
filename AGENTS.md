@@ -36,3 +36,6 @@
 
 ## 6. 首页公共 UI 特殊模式
 首页必须通过 tools/sync-home-ui.mjs 在构建时同步固定版本 openaa-ui 品牌、家族名单、四方格和分享图标及行为。保留现有首页布局、按钮尺寸位置、搜索和独立 PWA。禁止套用普通内页外框。页脚现有显示保持不变，后续公共样式迁移须通过截图回归。
+
+## 7. 统一发布
+新增栏目在 tools/sections.json 登记。只发布 dist。执行 node tools/build.mjs 两次生成校验，浏览器回归使用 tools/browser-test.mjs。普通页外壳由构建器生成，禁止新增独立模板。保留首页冻结区及全部 URL。不要提交 dist、screens、node_modules 或 .go-cache。

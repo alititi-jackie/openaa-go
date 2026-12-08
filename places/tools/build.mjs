@@ -51,7 +51,7 @@ a{color:#1a73e8}.wrap{max-width:960px;margin:0 auto;padding:0 16px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:16px 0}
 .card{border:1px solid #e5e7eb;border-radius:12px;padding:14px;text-decoration:none;color:inherit;display:block}
 .card:hover{border-color:#1a73e8}.card .zh{font-weight:700;font-size:16px}.card .en{color:#6b7280;font-size:13px}
-@media(max-width:640px){.cards{grid-template-columns:repeat(2,1fr);gap:10px}.card{padding:10px 12px}}
+@media(max-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{min-width:0;overflow-wrap:anywhere;padding:10px 12px}}
 .card .tag{display:inline-block;font-size:12px;background:#eff6ff;color:#1765cc;border-radius:6px;padding:1px 8px;margin-top:6px}
 h2.sec{font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:2px solid #eff6ff}
 
@@ -84,7 +84,7 @@ function layout({ title, desc, canon, nav, body, jsonld }) {
 <link rel="icon" href="/favicon.ico">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/footer.css">
-<style>${CSS}</style>
+<style>${CSS}@media(max-width:380px){.oa-header .oa-brand-word small{white-space:normal;line-height:1.15}.oa-header .oa-brand{min-width:0}.oa-header .oa-brand-word{min-width:0}input[type=search],input[type=text]{min-width:0;max-width:100%}}</style>
 ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body>
@@ -436,18 +436,4 @@ D('faq');
   console.log(`search-index: ${idx.length} 条`);
 }
 
-/* ---------------- sitemap：只写根目录 ---------------- */
-{
-  const today = new Date().toISOString().slice(0, 10);
-  const mainSmPath = join(root, '..', 'sitemap.xml');
-  try {
-    let mainSm = readFileSync(mainSmPath, 'utf-8');
-    // 移除旧的 places 条目
-    mainSm = mainSm.replace(/  <url>\n    <loc>https:\/\/go\.openaa\.com\/places\/[^<]*<\/loc>\n    <lastmod>[^<]*<\/lastmod>\n  <\/url>\n?/g, '');
-    const entries = sitemapUrls.map((u) => `  <url>\n    <loc>${u}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`).join('\n');
-    mainSm = mainSm.replace('</urlset>', entries + '\n</urlset>');
-    writeFileSync(mainSmPath, mainSm);
-    console.log(`根 sitemap 已同步，共 ${sitemapUrls.length} 个 places URL`);
-  } catch (e) { console.warn('根 sitemap 同步跳过:', e.message); }
-}
 console.log('构建完成');

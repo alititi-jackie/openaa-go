@@ -239,15 +239,4 @@ for (const a of articles) {
   sitemapUrls.push(`https://go.openaa.com/travel/new-york/${a.slug}/`);
 }
 
-// sitemap（只写根目录）
-{
-  const today = new Date().toISOString().slice(0, 10);
-  const mainSmPath = join(root, '..', 'sitemap.xml');
-  let mainSm = readFileSync(mainSmPath, 'utf-8');
-  mainSm = mainSm.replace(/  <url>\n    <loc>https:\/\/go\.openaa\.com\/travel\/[^<]*<\/loc>\n    <lastmod>[^<]*<\/lastmod>\n  <\/url>\n?/g, '');
-  const entries = sitemapUrls.map((u) => `  <url>\n    <loc>${u}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`).join('\n');
-  mainSm = mainSm.replace('</urlset>', entries + '\n</urlset>');
-  writeFileSync(mainSmPath, mainSm);
-  console.log(`根 sitemap 已同步，共 ${sitemapUrls.length} 个 travel URL`);
-}
 console.log('构建完成');

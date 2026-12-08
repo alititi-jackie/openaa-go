@@ -19,28 +19,12 @@ for(const [id,name] of [['sitesButton','grid'],['shareButton','share']]){
 await fs.writeFile('index.html',html);
 console.log('Go home shared UI synced: '+revision);
 
-// Keep the legacy inner-page adapter scoped away from the homepage.
-const scope='html:has(body .topbar .brand)';
-const mapping={'.oa-header-inner':':is(.topbar > .in,.topbar > .topbar-in,.topbar > .wrap > .topbar-in)','.oa-header':'.topbar','.oa-brand-word':':is(.brand-word,.brand-name,.brand-tx)','.oa-brand':'.topbar .brand','.oa-dot':'.brand-dot','.oa-actions':'.topbar .header-actions','.oa-icon':'.topbar .icon-action','.oa-sites':'.topbar .sites-wrap','.oa-menu':'.topbar .sites-menu','.oa-footer-row':'.uft-row','.oa-footer-copy':'.uft-copy','.oa-footer':'.uft','.oa-wrap':'.shell'};
-let inner='/* Shared UI '+revision+'; inner pages only. */\n';
-for(const file of ['tokens.css','layout.css','header.css','footer.css','navigation.css','controls.css','content.css','feedback.css']){
- let css=(await get(file)).toString();
- css=css.replace(/([^{}]+)\{/g,(all,selector)=>{if(selector.trim().startsWith('@'))return all;return selector.split(',').map(s=>{s=s.trim();if(s===':root')return scope;if(s.startsWith('html.oa-layout'))return s.replace('html.oa-layout',scope);s=s.replace(/\.oa-[\w-]+/g,k=>mapping[k]||k);return scope+' '+s;}).join(',')+'{';});
- inner+=css+'\n';
-}
-await fs.writeFile('openaa-ui-inner.css',inner);
-
+await fs.writeFile('tools/sites.json',JSON.stringify(sites));
+let css='';
+for(const file of ['tokens.css','layout.css','header.css','footer.css','navigation.css','controls.css','content.css','feedback.css']) css+=(await get(file)).toString()+'\n';
+await fs.writeFile('openaa-ui-inner.css',css);
 let install=(await get('scripts/install.js')).toString();
 install=install.replace('b.hidden=standalone()','b.hidden=standalone()&&!b.hasAttribute("data-install-keep-visible")').replace('b.hidden=true','b.hidden=!b.hasAttribute("data-install-keep-visible")');
 await fs.writeFile('assets/openaa-ui/install.js',install);
 await fs.writeFile('assets/openaa-ui/install.css',await get('install.css'));
-async function walk(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await walk(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('data-install'))continue;s=s.replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/install.css"><script defer src="/assets/openaa-ui/install.js"></script></head>');await fs.writeFile(p,s);}}}await walk('.');
-
-for(const name of ['floating-navigation.css','floating-navigation.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
-async function addFloating(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await addFloating(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('</head>')||s.includes('/assets/openaa-ui/floating-navigation.js'))continue;s=s.replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/floating-navigation.css"><script defer src="/assets/openaa-ui/floating-navigation.js"></script></head>');await fs.writeFile(p,s);}}}await addFloating('.');
-
-for(const name of ['progress.css','progress.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
-async function addProgress(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await addProgress(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('</head>')||s.includes('/assets/openaa-ui/progress.js'))continue;s=s.replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/progress.css"><script defer src="/assets/openaa-ui/progress.js"></script></head>');await fs.writeFile(p,s);}}}await addProgress('.');
-
-await fs.writeFile('assets/openaa-ui/toast.js',await get('toast.js'));
-async function addToast(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=dir+'/'+entry.name;if(entry.isDirectory())await addToast(p);else if(entry.name.endsWith('.html')){let s=await fs.readFile(p,'utf8');if(!s.includes('</head>')||s.includes('/assets/openaa-ui/toast.js'))continue;s=s.replace('</head>','<script defer src="/assets/openaa-ui/toast.js"></script></head>');await fs.writeFile(p,s);}}}await addToast('.');
+for(const name of ['floating-navigation.css','floating-navigation.js','progress.css','progress.js','toast.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));

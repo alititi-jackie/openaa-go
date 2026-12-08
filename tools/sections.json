@@ -1,0 +1,104 @@
+[
+  {
+    "id": "home",
+    "label": "Go首页",
+    "href": "/",
+    "order": 1,
+    "sitemap": true,
+    "search": false,
+    "build": null
+  },
+  {
+    "id": "guides",
+    "label": "生活指南",
+    "href": "/guides/",
+    "order": 2,
+    "sitemap": true,
+    "search": true,
+    "build": null
+  },
+  {
+    "id": "places",
+    "label": "中文地名",
+    "href": "/places/",
+    "order": 3,
+    "sitemap": true,
+    "search": true,
+    "build": "places/tools/build.mjs"
+  },
+  {
+    "id": "travel",
+    "label": "旅游攻略",
+    "href": "/travel/",
+    "order": 4,
+    "sitemap": true,
+    "search": true,
+    "build": "travel/tools/build.mjs"
+  },
+  {
+    "id": "nav",
+    "label": "常用导航",
+    "href": "/nav/shop.html",
+    "order": 5,
+    "sitemap": true,
+    "search": true,
+    "build": null,
+    "children": [
+      [
+        "购物导航",
+        "/nav/shop.html"
+      ],
+      [
+        "常用APP",
+        "/nav/apps.html"
+      ],
+      [
+        "AI工具",
+        "/nav/ai.html"
+      ],
+      [
+        "银行金融",
+        "/nav/bank.html"
+      ],
+      [
+        "DMV官网",
+        "/nav/dmv.html"
+      ],
+      [
+        "纽约地址",
+        "https://tools.openaa.com/usa/nyc-attractions/"
+      ],
+      [
+        "OpenAA导航",
+        "https://openaa.com/navigation"
+      ]
+    ]
+  },
+  {
+    "id": "about",
+    "label": "关于本站",
+    "href": "/about/",
+    "order": null,
+    "sitemap": true,
+    "search": false,
+    "build": null
+  },
+  {
+    "id": "feedback",
+    "label": "意见反馈",
+    "href": "/feedback/",
+    "order": null,
+    "sitemap": true,
+    "search": false,
+    "build": null
+  },
+  {
+    "id": "privacy",
+    "label": "隐私政策",
+    "href": "/privacy/",
+    "order": null,
+    "sitemap": true,
+    "search": false,
+    "build": null
+  }
+]
