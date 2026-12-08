@@ -44,6 +44,8 @@ try{
  if(width===390)await page.screenshot({path:'screens/'+mode+'-'+festival+'.png'});
  }
  }
+ // Hold the randomized wordmark font and slogan constant across navigations.
+ await page.addInitScript(()=>{localStorage.clear();sessionStorage.clear();Math.random=()=>0.25});
  await page.goto('http://127.0.0.1:8095/?theme=dark&festival=spring');
  assert.equal(await page.getAttribute('html','data-oa-theme'),'classic');
  const geometry=()=>page.evaluate(()=>Array.from(document.querySelectorAll('.top-action,.brand-logo,.search-box,.engine-tab,.shortcut-icon'),el=>{
