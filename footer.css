@@ -10,12 +10,6 @@
 .uft-install{font:inherit;font-size:14px;line-height:1.75;color:#374151;background:none;border:0;padding:0;cursor:pointer}
 .uft-install:hover{color:#1a73e8;text-decoration:underline}
 .uft-copy{margin:0;font-size:12px;color:#6b7280}
-.install-hint{position:fixed;inset:0;z-index:200;background:rgba(17,24,39,.45);display:flex;align-items:center;justify-content:center;padding:20px}
-.install-hint[hidden]{display:none}
-.install-hint-card{background:#fff;border-radius:14px;max-width:340px;width:100%;padding:22px 20px;box-shadow:0 12px 40px rgba(0,0,0,.25);text-align:left}
-.install-hint-text{margin:0 0 16px;font-size:15px;line-height:1.7;color:#1f2937}
-.install-hint-close{display:block;width:100%;padding:11px;border:0;border-radius:10px;background:#1a73e8;color:#fff;font-size:15px;font-weight:700;cursor:pointer}
-
 .sitenav{position:sticky;z-index:99;background:#fff;border-bottom:1px solid #e5e7eb}
 .sitenav-in{max-width:1040px;margin:0 auto;padding:0 16px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .sitenav-in::-webkit-scrollbar{display:none}
