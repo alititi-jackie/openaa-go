@@ -39,7 +39,7 @@ for(const p of files){
 assert(count>110);assert(share);write('guides/share.js',share);
 for(const id of ['travel','places']){
  const a=id+'/tools/';
- write(a+'build.mjs',read(a+'next.mjs').replace(/<style>([\s\S]*?)<\/style>/g,(_,s)=>'<style>'+clean(s)+'</style>'));
+ write(a+'build.mjs',read(a+'next.mjs').replace(/const CSS = `([\s\S]*?)`/,(_,s)=>'const CSS = `'+clean(s)+'`'));
  fs.unlinkSync(a+'next.mjs');
 }
 fs.renameSync('tools/next-build.mjs','tools/build.mjs');
