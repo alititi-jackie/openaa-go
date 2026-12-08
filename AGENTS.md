@@ -39,3 +39,5 @@
 
 ## 7. 统一发布
 新增栏目在 tools/sections.json 登记。只发布 dist。执行 node tools/build.mjs 两次生成校验，浏览器回归使用 tools/browser-test.mjs。普通页外壳由构建器生成，禁止新增独立模板。保留首页冻结区及全部 URL。不要提交 dist、screens、node_modules 或 .go-cache。
+
+首页冻结布局、尺寸和交互，颜色、装饰和节日标语随 openaa-ui 同步。预览仅在 home-preview.html，禁止首页手写日期表。

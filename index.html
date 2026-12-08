@@ -172,13 +172,14 @@
           tagline.addEventListener("click",()=>applyTagline(currentTagline+1));
           tagline.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();applyTagline(currentTagline+1)}});
           applyTagline(currentTagline);
-          const now=new Date(),h=now.getHours(),md=(now.getMonth()+1)+"-"+now.getDate();
-          const festivals={"1-1":["🎉","新年快乐，开启新的发现"],"7-4":["🇺🇸","美国独立日快乐"],"10-31":["🎃","万圣节快乐"],"12-24":["🎄","平安夜快乐"],"12-25":["🎄","圣诞快乐"],"2026-2-17":["🧧","新春快乐，万事如意"],"2026-3-3":["🏮","元宵快乐，团团圆圆"],"2026-4-5":["🌿","清明时节，慎终追远"],"2026-6-19":["🐲","端午安康"],"2026-8-19":["💫","七夕快乐"],"2026-9-25":["🌕","中秋快乐，天涯共此时"],"2026-10-18":["🍂","重阳安康，记得陪陪爸妈"],"2026-11-26":["🦃","感恩节快乐"],"2026-12-21":["🥟","冬至快乐，记得吃饺子"],"2027-2-6":["🧧","新春快乐，万事如意"],"2027-2-20":["🏮","元宵快乐，团团圆圆"],"2027-4-5":["🌿","清明时节，慎终追远"],"2027-6-9":["🐲","端午安康"],"2027-8-8":["💫","七夕快乐"],"2027-9-15":["🌕","中秋快乐，天涯共此时"],"2027-10-8":["🍂","重阳安康，记得陪陪爸妈"],"2027-11-25":["🦃","感恩节快乐"],"2027-12-22":["🥟","冬至快乐，记得吃饺子"],"2028-1-26":["🧧","新春快乐，万事如意"],"2028-2-9":["🏮","元宵快乐，团团圆圆"],"2028-4-4":["🌿","清明时节，慎终追远"],"2028-5-28":["🐲","端午安康"],"2028-8-26":["💫","七夕快乐"],"2028-10-3":["🌕","中秋快乐，天涯共此时"],"2028-10-26":["🍂","重阳安康，记得陪陪爸妈"],"2028-11-23":["🦃","感恩节快乐"],"2028-12-21":["🥟","冬至快乐，记得吃饺子"]};
-          const previews={"2026-2-16":"除夕快乐，中国的年夜饭已经开席啦 🧧","2026-4-4":"明天清明，记得给家里打个电话","2026-6-18":"明天端午，记得给家里打个电话拜节","2026-9-24":"明天中秋，今晚就能给家里打个电话拜节了 🌕","2026-10-17":"明天重阳，记得给爸妈打个电话","2027-2-5":"除夕快乐，中国的年夜饭已经开席啦 🧧","2027-4-4":"明天清明，记得给家里打个电话","2027-6-8":"明天端午，记得给家里打个电话拜节","2027-9-14":"明天中秋，今晚就能给家里打个电话拜节了 🌕","2027-10-7":"明天重阳，记得给爸妈打个电话","2028-1-25":"除夕快乐，中国的年夜饭已经开席啦 🧧","2028-4-3":"明天清明，记得给家里打个电话","2028-5-27":"明天端午，记得给家里打个电话拜节","2028-10-2":"明天中秋，今晚就能给家里打个电话拜节了 🌕","2028-10-25":"明天重阳，记得给爸妈打个电话"};
-          const festival=festivals[now.getFullYear()+"-"+md]||festivals[md];
-          const preview=previews[now.getFullYear()+"-"+md];
-          if(festival){document.getElementById("brandFestive").textContent=festival[0];tagline.textContent=festival[1];}
-          else if(preview){tagline.textContent=preview;}
+          const h=new Date().getHours();
+          function updateGreeting(){
+            const [mark,line]=window.OpenAAHomeGreeting||[];
+            document.getElementById('brandFestive').textContent=mark||'';
+            tagline.textContent=line||'探索更多，让生活更简单。';
+          }
+          window.addEventListener('oa-greeting',updateGreeting);
+          if(window.OpenAAHomeGreeting?.[1])updateGreeting();
           else if(Math.random()<.5)tagline.textContent=h<6?"夜深了，愿你今晚有个好梦":h<12?"早上好，美好的一天从这里开始":h<18?"下午好，今天想发现些什么？":"晚上好，探索更多生活可能";
         }
         const explore=document.getElementById("brandExplore"),dialog=document.getElementById("brandDiscovery");

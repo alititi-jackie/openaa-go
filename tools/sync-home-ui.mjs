@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-const revision='c18414db51dd8e76711d9b57c1e583977c9992d9';
+const revision='3497c3d7fd9f89ac51ffe7586dd643575f7b1dfb';
 async function get(path){const r=await fetch('https://raw.githubusercontent.com/alititi-jackie/openaa-ui/'+revision+'/'+path);if(!r.ok)throw Error(path+': '+r.status);return Buffer.from(await r.arrayBuffer());}
 await fs.mkdir('assets/openaa-ui',{recursive:true});
 for(const name of ['logo.png','favicon.ico']){const bytes=await get('assets/brand/'+name);const old=await fs.readFile(name);if(!old.equals(bytes))throw Error('Brand mismatch: '+name);await fs.writeFile(name,bytes);}
@@ -30,7 +30,7 @@ await fs.writeFile('assets/openaa-ui/install.js',install);
 await fs.writeFile('assets/openaa-ui/install.css',await get('install.css'));
 for(const name of ['floating-navigation.css','floating-navigation.js','progress.css','progress.js','toast.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
 
-for(const path of ['templates/header.html','templates/footer.html','themes/theme.css','themes/theme.js','themes/config.json']){
+for(const path of ['templates/header.html','templates/footer.html','themes/go-home.css','themes/theme.css','themes/theme.js','themes/config.json']){
  const dest=path.startsWith('templates/')?'tools/'+path.split('/')[1].replace('.html','.tpl'):'assets/openaa-ui/'+path.split('/')[1];
  await fs.writeFile(dest,await get(path));
 }

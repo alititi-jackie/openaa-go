@@ -33,7 +33,11 @@ function build(sync){
   let html=read(p);
   const seen=new Set();
   html=html.replace(/<link\b[^>]*href="(\/assets\/openaa-ui\/[^"]+)"[^>]*>|<script\b[^>]*src="(\/assets\/openaa-ui\/[^"]+)"[^>]*><\/script>/gi,(tag,a,b)=>{const k=a||b;if(seen.has(k))return '';seen.add(k);return tag});
-  if(s.id==='home'){write(p,html);continue}
+  if(s.id==='home'){
+   html=html.replace('<html lang="zh-CN">','<html lang="zh-CN" data-oa-home>').replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/go-home.css"><script src="/assets/openaa-ui/config.js"></script><script src="/assets/openaa-ui/theme.js"></script></head>');
+   assert(html.includes('data-oa-home')&&!html.includes('const festivals='));
+   write(p,html);continue
+  }
   const $=load(html);
   if(!$('body .topbar').length&&$('meta[http-equiv="refresh" i]').length)continue;
   assert.equal($('.topbar').length,1,p);
@@ -74,6 +78,11 @@ function build(sync){
  for(const x of index)assert(read('sitemap.xml').includes('<loc>'+x.url+'</loc>'),x.url);
  for(const dir of ['tools',...sections.map(s=>s.id+'/tools')])fs.rmSync(dir,{recursive:true,force:true});
  for(const [p,t] of targets)assert(fs.existsSync(t||'index.html'),p+' missing '+t);
+ const preview=load(read('index.html'));
+ preview('html').attr('data-oa-preview','');
+ preview('meta[name=robots],script[src*="analytics"],link[rel=manifest],script[src="/install.js"]').remove();
+ preview('head').prepend('<meta name="robots" content="noindex,nofollow">');
+ write('home-preview.html',preview.html().replace('if("serviceWorker" in navigator','if(false && "serviceWorker" in navigator'));
  const hash=createHash('sha256');
  for(const p of fs.readdirSync('.',{recursive:true}).sort())if(fs.statSync(p).isFile())hash.update(p).update(fs.readFileSync(p));
  console.log(pages.length+' pages, '+index.length+' search entries');return hash.digest('hex');
