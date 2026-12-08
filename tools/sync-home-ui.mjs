@@ -31,7 +31,7 @@ await fs.writeFile('assets/openaa-ui/install.css',await get('install.css'));
 for(const name of ['floating-navigation.css','floating-navigation.js','progress.css','progress.js','toast.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
 
 for(const path of ['templates/header.html','templates/footer.html','themes/theme.css','themes/theme.js','themes/config.json']){
- const dest=path.startsWith('templates/')?'tools/'+path.split('/')[1]:'assets/openaa-ui/'+path.split('/')[1];
+ const dest=path.startsWith('templates/')?'tools/'+path.split('/')[1].replace('.html','.tpl'):'assets/openaa-ui/'+path.split('/')[1];
  await fs.writeFile(dest,await get(path));
 }
 await fs.writeFile('assets/openaa-ui/config.js','window.OpenAAThemeConfig='+JSON.stringify(JSON.parse(await fs.readFile('assets/openaa-ui/config.json','utf8')))+';');

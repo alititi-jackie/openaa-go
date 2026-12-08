@@ -18,8 +18,8 @@ function build(sync){
  }
  process.chdir('dist');
  const node=p=>run(process.execPath,[p],{stdio:'inherit'});
- if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.html','tools/footer.html','openaa-ui-inner.css','index.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
- else for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.html','tools/footer.html','openaa-ui-inner.css','index.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
+ if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','openaa-ui-inner.css','index.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
+ else for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','openaa-ui-inner.css','index.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
  node('guides/tools/unify-header.mjs');
  for(const s of sections)if(s.build)node(s.build);
  node('travel/tools/validate.mjs');
@@ -38,14 +38,14 @@ function build(sync){
   if(!$('body .topbar').length&&$('meta[http-equiv="refresh" i]').length)continue;
   assert.equal($('.topbar').length,1,p);
   const brand=$('.topbar a.brand'),label=brand.find('small').text()||s.label;
-  const header=load(read('tools/header.html'),null,false);
+  const header=load(read('tools/header.tpl'),null,false);
   header('a').attr('href',brand.attr('href')||s.href);header('small').text(label);
   header('#sitesMenu').html(menu);header('[data-sites-btn]').html(read('assets/openaa-ui/grid.svg'));header('#share-page').html(read('assets/openaa-ui/share.svg'));
   $('.topbar').replaceWith(header.html());
   $('nav[aria-label="全站导航"],nav.oa-sitenav:not(.nav-categories):first').first().remove();
   $('.oa-header').after('<nav class="oa-sitenav" aria-label="全站导航"><div class="oa-sitenav-in">'+links(nav.map(x=>[x.label,x.href,x.id]),s.id)+'</div></nav>');
   if(s.children)$('nav.nav-categories').html('<div class="sitenav-in">'+links(s.children.map(([l,u])=>[l,u,u]),'/'+p)+'</div>');
-  const footer=load(read('tools/footer.html'),null,false);
+  const footer=load(read('tools/footer.tpl'),null,false);
   footer('nav').first().html('<a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button>');
   footer('nav').last().html(family);
   footer('p').text('© '+new Date().getUTCFullYear()+' OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达');
