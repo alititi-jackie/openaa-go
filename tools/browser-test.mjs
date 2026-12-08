@@ -11,13 +11,26 @@ try{
  for(const path of ['/','/feedback/','/nav/apps.html','/guides/','/travel/','/places/']){
  const response=await page.goto('http://127.0.0.1:8095'+path);
  assert(response.ok(),path);
+ if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)) console.log(await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).map(e=>e.tagName+'.'+e.className+' '+e.getBoundingClientRect().right).slice(0,30)));
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path+' overflow '+width);
- if(path==='/')assert.equal(await page.locator('#sitesButton,#shareButton').count(),2);
+ if(path==='/')assert.equal(await page.locator('#sitesButton,#shareButton,#navButton,#installButton').count(),4);
  else {
  assert.equal(await page.locator('.oa-header + .oa-sitenav a').count(),5);
  await page.locator('[data-sites-btn]').click({timeout:3000});
  assert(await page.locator('#sitesMenu').isVisible(),path+' menu');
- await page.keyboard.press('Escape');
+ await page.locator('[data-sites-btn]').click();
+ if(path==='/nav/apps.html'){
+ for(const store of ['google','apple']){
+ await page.locator('[data-store='+store+']').click({timeout:3000});
+ for(const q of ['Amazon','zzzz000xyz']){
+ await page.fill('#search',q);
+ await page.locator('#store-search-link').waitFor({state:'visible',timeout:3000});
+ const url=new URL(await page.getAttribute('#store-search-link','href'));
+ assert.equal(url.hostname,store==='google'?'play.google.com':'apps.apple.com');
+ assert.equal(url.searchParams.get(store==='google'?'q':'term'),q);
+ }
+ }
+ }
  }
  if(width===390||width===1440){await page.screenshot({path:'screens/'+width+'-'+path.replaceAll('/','_')+'.png'});}
  }
