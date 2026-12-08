@@ -1,7 +1,7 @@
 import {chromium} from 'playwright';
 import {spawn} from 'node:child_process';
 import assert from 'node:assert/strict';
-const server=spawn('python3',['-m','http.server','8095','--bind','127.0.0.1','--directory','dist']);
+const server=spawn('python3',['-m','http.server','8095','--bind','127.0.0.1','--directory','dist'],{stdio:'inherit'});
 try{
  const browser=await chromium.launch({channel:'chrome'});
  try{
@@ -33,6 +33,16 @@ try{
  }
  }
  if(width===390||width===1440){await page.screenshot({path:'screens/'+width+'-'+path.replaceAll('/','_')+'.png'});}
+ }
+ if(await page.locator('html[data-oa-preview]').count()) for(const mode of ['classic','minimal','dark']){
+ for(const festival of ['none','spring','newyear','christmas']){
+ await page.goto('http://127.0.0.1:8095/feedback/?theme='+mode+'&festival='+festival);
+ assert.equal(await page.getAttribute('html','data-oa-theme'),mode);
+ assert.equal(await page.getAttribute('html','data-oa-festival'),festival==='none'?null:festival);
+ const icons=await page.locator('.oa-icon svg').evaluateAll(nodes=>nodes.map(n=>[getComputedStyle(n).fill,getComputedStyle(n).stroke!=='none',n.getAttribute('stroke-width'),n.getBoundingClientRect().width]));
+ assert.deepEqual(icons,Array(2).fill(['none',true,'1.8',21]));
+ if(width===390)await page.screenshot({path:'screens/'+mode+'-'+festival+'.png'});
+ }
  }
  await page.close();
  }

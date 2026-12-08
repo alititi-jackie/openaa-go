@@ -15,7 +15,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: "pages-${{ github.ref }}"
   cancel-in-progress: false
 
 jobs:
@@ -35,12 +35,20 @@ jobs:
           node-version: '22'
       - run: npm install --ignore-scripts --no-save --no-package-lock cheerio@1.0.0 pinyin-pro@3.26.0 playwright@1.51.1
       - run: node tools/build.mjs
+        env:
+          OA_PREVIEW: ${{ github.event_name == 'pull_request' && '1' || '0' }}
       - run: mkdir -p screens && node tools/browser-test.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: go-screens
           path: screens/
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request'
+        with:
+          name: go-v2-preview
+          path: dist/
+          retention-days: 14
       - name: Upload artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
