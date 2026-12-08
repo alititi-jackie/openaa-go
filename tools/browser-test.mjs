@@ -44,6 +44,20 @@ try{
  if(width===390)await page.screenshot({path:'screens/'+mode+'-'+festival+'.png'});
  }
  }
+ // Hold the randomized wordmark font and slogan constant across navigations.
+ await page.addInitScript(()=>{localStorage.clear();sessionStorage.clear();Math.random=()=>0.25});
+ await page.goto('http://127.0.0.1:8095/?theme=dark&festival=spring');
+ assert.equal(await page.getAttribute('html','data-oa-theme'),'classic');
+ const geometry=()=>page.evaluate(()=>Array.from(document.querySelectorAll('.top-action,.brand-logo,.search-box,.engine-tab,.shortcut-icon'),el=>{
+ const {x,y,width,height}=el.getBoundingClientRect();return [x,y,width,height].map(Math.round)}));
+ const baseline=await geometry();
+ assert(baseline.length>10);
+ for(const query of ['theme=minimal&festival=none','theme=dark&festival=none','theme=classic&festival=spring','theme=dark&festival=christmas','theme=minimal&festival=newyear','date=2027-02-06']){
+ await page.goto('http://127.0.0.1:8095/home-preview.html?'+query);
+ assert.deepEqual(await geometry(),baseline,width+' '+query);
+ if(query.includes('spring')||query.includes('date='))assert.match(await page.innerText('#brandTagline'),/新春/);
+ if(width===390||width===1440)await page.screenshot({path:'screens/home-'+width+'-'+query+'.png'});
+ }
  await page.close();
  }
  }finally{await browser.close()}
