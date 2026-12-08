@@ -10,13 +10,13 @@ const nav=sections.filter(s=>s.order).sort((a,b)=>a.order-b.order);
 const origin='https://go.openaa.com';
 const links=(items,key)=>items.map(([label,url,id])=>'<a href="'+url+'"'+(id===key?' class="on" aria-current="page"':url.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'>'+label+'</a>').join('');
 function build(sync){
- fs.chdir(root);fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');
+ process.chdir(root);fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');
  for(const p of files){
   if(/^(\.github\/|dist\/|node_modules\/)|\.md$/i.test(p))continue;
   if(sections.some(s=>s.build&&p.startsWith(s.id+'/')&&p.endsWith('.html')))continue;
   fs.cpSync(p,'dist/'+p);
  }
- fs.chdir('dist');
+ process.chdir('dist');
  const node=p=>run(process.execPath,[p],{stdio:'inherit'});
  if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','openaa-ui-inner.css','index.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
  else for(const p of ['assets/openaa-ui','tools/sites.json','openaa-ui-inner.css','index.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
@@ -72,4 +72,4 @@ function build(sync){
  for(const p of fs.readdirSync('.',{recursive:true}).sort())if(fs.statSync(p).isFile())hash.update(p).update(fs.readFileSync(p));
  console.log(pages.length+' pages, '+index.length+' search entries');return hash.digest('hex');
 }
-try{assert.equal(build(true),build(false),'Non-deterministic site')}finally{fs.chdir(root);fs.rmSync('.go-cache',{recursive:true,force:true})}
+try{assert.equal(build(true),build(false),'Non-deterministic site')}finally{process.chdir(root);fs.rmSync('.go-cache',{recursive:true,force:true})}
