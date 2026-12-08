@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -35,7 +35,6 @@ jobs:
           node-version: '22'
       - run: npm install --ignore-scripts --no-save --no-package-lock cheerio@1.0.0 pinyin-pro@3.26.0 playwright@1.51.1
       - run: node tools/build.mjs
-      - run: npx playwright install chromium
       - run: mkdir -p screens && node tools/browser-test.mjs
       - uses: actions/upload-artifact@v4
         if: always()
@@ -52,7 +51,7 @@ jobs:
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
