@@ -1,7 +1,7 @@
 import {chromium} from 'playwright';
 import {spawn} from 'node:child_process';
 import assert from 'node:assert/strict';
-const server=spawn('python3',['-m','http.server','8095','--bind','127.0.0.1','--directory','dist']);
+const server=spawn('python3',['-m','http.server','8095','--bind','127.0.0.1','--directory','dist'],{stdio:'inherit'});
 try{
  const browser=await chromium.launch({channel:'chrome'});
  try{
