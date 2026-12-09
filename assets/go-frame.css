@@ -1,13 +1,13 @@
 /* Go-owned inner-page frame override (loaded after openaa-ui-inner.css).
    Trial per site owner 2026-12-08: classic-blue theme — ONE base color for
    the whole page on the bottom layer: near-white with a whisper of blue
-   #fbfdff; the middle pillar is transparent (no fill of its own) so the
+   #fdfefe; the middle pillar is transparent (no fill of its own) so the
    base shows through; header and footer take the previous, one-step-deeper
    base color #f2f7fe as solid bands; the pillar is separated only by
    brand-blue hairlines, no box-shadow. Scoped to html.oa-layout so the home
    page (no oa-layout) is unaffected. Pure-white base belongs to the minimal
    theme only. If the trial is approved, this moves into openaa-ui and this
    file goes away. */
-html.oa-layout{--oa-surround:#fbfdff;--oa-header-bg:#f2f7fe}
+html.oa-layout{--oa-surround:#fdfefe;--oa-header-bg:#f2f7fe}
 html.oa-layout body{background:transparent;border-left:1px solid #1976d2;border-right:1px solid #1976d2;box-shadow:none}
 html.oa-layout .oa-footer{background:#f2f7fe}
