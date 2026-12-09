@@ -1,44 +1,31 @@
-# OpenAA Go 全站开发规范（必须遵守）
+# OpenAA Go 开发规范（必须遵守）
 
-适用范围：go.openaa.com（本仓库），包括所有现有和未来新增页面。除非项目负责人明确批准，不得偏离以下规范。
+适用范围：go.openaa.com（本仓库）。全站 UI 以共享仓库 openaa-ui 为唯一标准；本站不自带与 ui 重复的样式或组件实现，ui 里没有的先收编进 ui 再接入。
 
-## 1. 公共页面框架
-- 除根目录首页 index.html 外，所有栏目首页、列表、详情、文章、工具及其他内页必须采用统一布局，以 /places/ 和 /travel/ 为视觉基准。
-- 必须复用 /site-layout.css 和 /footer.css，不得复制整套公共样式到各页面或另建相互冲突的布局。
-- 当前公共布局通过 .topbar .brand 识别内页；新增内页必须使用兼容的标准页头并加载 /footer.css（其已导入 /site-layout.css）。
-- 桌面端：页面居中，白色背景，最大宽度 1040px；浏览器两侧背景 #e2e8f0，阴影 0 0 40px rgba(15,23,42,.12)。
-- 页头、全站导航、正文及页脚均位于统一页面边界内；页头及主导航内部最大宽度 960px，左右留白 16px，正文原则上对齐同一内容边界。
-- 手机端自适应全宽，取消外围阴影，禁止页面横向溢出。分类导航可独立横向滚动。
-- 首页保留独立布局及四个悬浮操作按钮，不得因内页公共样式调整而改变首页。
+## 1. 框架与主题
 
-## 2. 统一页首
-- 复用现有标准 OpenAA 双 A Logo、品牌文字、栏目名称、四方格家族站点入口和分享按钮；保持图标、大小、顺序、间距和交互一致。
-- 复用标准吸顶页头及全站导航；栏目高亮与当前页面一致。导航名称、链接及顺序以现行公共导航为准，不得自行增加或改名。
-- 四方格菜单使用公共 .sites-menu 样式，Go导航加粗；分享使用标准三圆点连接图标。优先复用现有公共脚本，避免重复绑定。
+- 构建时由 tools/sync-home-ui.mjs 按固定 revision 同步 openaa-ui，禁止运行时跨站加载。改样式只改 ui，改完升 ui 版本、本站升钉版才生效。
+- 内页走 ui 的 .oa-layout：响应式版心 560 / 768 起 760 / 1024 起 960 / 1280 起 1040，主体透明（底色透出），左右柱线 #1976d2，线条色统一 --oa-border（#d5dce6），品牌蓝 #1a73e8。普通页面使用 data-go-header、data-go-footer 占位，公共外壳只由 tools/build.mjs 套用 openaa-ui 模板，禁止新增独立模板。
+- 主题三层：底色层 = ui 令牌平色（--oa-surround）；装饰层 = 节日效果，只在 ui 的 themes/theme.css 一处实现（固定淡晕层 + 左右挂饰），全站含首页共用；内容层 = 白卡片 + --oa-border。
+- 主题与节日开关由 ui 的 themes/config.json 管理，本站不得自改；节日试开试关都改 ui 配置。
+- 页首、页脚、导航用 ui 组件（oa-header / oa-sitenav / oa-subnav / oa-footer）；页脚由构建注入且必须挂在柱子层（不得落在 .wrap 窄柱内），页脚文案改动须同步 guides、places、travel 三处构建模板。
 
-## 3. 统一页脚
-- 复用 /footer.css 中的 .uft、.uft-row 等标准页脚样式和现有公共页脚结构。
-- 关于本站、隐私政策、联系与反馈、安装入口（适用时）、OpenAA 家族站点及版权信息与现行标准保持一致。
-- 不得自行设计另一套页脚或使用不同的品牌图标。
+## 2. 首页
 
-## 4. 内容与维护
-- 统一外层框架、字体体系、品牌色及公共组件；各栏目保留适合自身功能的内容布局、卡片、搜索、筛选及文章样式。
-- 优先修改公共组件或生成模板；不得用逐页复制 CSS、无必要的 !important 或临时覆盖代替公共组件。
-- 若页面由构建脚本生成，必须同步维护生成模板，确保重新构建不会恢复旧样式。
-- 保留原 URL、SEO 元数据、canonical、结构化数据及现有功能；新增可索引页面按现有规则维护 sitemap。
+- 首页保留独立布局与冻结区：顶部首屏（图标行、Logo 与标语、搜索框、引擎切换、快捷圆钮、OpenAA.com 链接）样式与结构无明确指令不动；保留独立 PWA 与 home-preview.html。
+- 首页布局归本站 index 样式，绘制归 ui（theme.css + go-home.css）；首页加载 theme.css（tools/build.mjs 注入，排在 go-home.css 前）。go-home.css 只保留首页绘制接口变量（--bg / --brand / --soft / --accent 等），不得再自建节日实现。
 
-## 5. 新增或修改页面的验收要求
-- 检查公共 CSS、页头、页脚及导航是否正确接入。
-- 对照 /places/ 和 /travel/ 检查桌面页宽、左右背景、阴影、内容边界及手机显示。
-- 验证吸顶、菜单、分享、搜索、分类导航等适用功能，无横向溢出。
-- 确认根目录首页未受影响，且构建、部署通过；未验证的项目必须明确说明。
-- 任何例外必须事先获得项目负责人批准。不得将提交成功等同于部署或线上验收成功。
+## 3. 链接与页面
 
-## 6. 首页公共 UI 特殊模式
-首页必须通过 tools/sync-home-ui.mjs 在构建时同步固定版本 openaa-ui 品牌、家族名单、四方格和分享图标及行为。保留现有首页布局、按钮尺寸位置、搜索和独立 PWA。禁止套用普通内页外框。页脚现有显示保持不变，后续公共样式迁移须通过截图回归。
+- 家族链接名单以 ui 的 sites.json 为准（7 条：OpenAA / Go导航 / EN英语 / DMV题库 / Tools工具 / Box百宝箱 / Number手机靓号），菜单与页脚不得自行增减。
+- 404 用 ui templates/404.html 的无壳独立版，样式内联进页面。
+- 保留原 URL、SEO 元数据与 canonical；新增栏目在 tools/sections.json 登记；指南分享使用 /guides/share.js。
+- 根 sitemap.xml 是生成器输入，只放非指南条目，不得把生成后的全量 sitemap 推回仓库。禁止重新提交地名及旅游的生成 HTML、生成索引与同步的公共资源。
+- CI 顺序坑：链接校验在同步共享资源之前跑，凡引用 /assets/openaa-ui/* 的页面，那批生成文件必须提交进仓库，否则校验报缺失、部署卡死。
 
-## 7. 统一发布
-新增栏目在 tools/sections.json 登记。只发布 dist。执行 node tools/build.mjs 两次生成校验，浏览器回归使用 tools/browser-test.mjs。普通页外壳由构建器生成，禁止新增独立模板。保留首页冻结区及全部 URL。不要提交 dist、screens、node_modules 或 .go-cache。
+## 4. 发布与验收
 
-## 正式站维护
-仅发布 go.openaa.com。无需备用域名。普通页面使用 data-go-header、data-go-footer 占位，栏目由 tools/sections.json 登记。公共外壳只由 tools/build.mjs 套用 openaa-ui 模板。禁止重新提交地名及旅游生成 HTML、生成索引、sitemap 或同步的公共资源。指南分享使用 /guides/share.js。保留首页主题与站内 home-preview.html。发布前必须检查构建、URL、内容和手机显示。
+- 仅发布 go.openaa.com，无备用域名；只发布 dist，不提交 dist、screens、node_modules 或 .go-cache。
+- 发布前执行 node tools/build.mjs 两次生成校验，浏览器回归使用 tools/browser-test.mjs。
+- 改动后必须渲染实测（量实际尺寸与颜色），不得只比 CSS 文本；提交成功不等于部署成功，未验证的项目必须明确说明。
+- 推送后把 GitHub Actions 部署链接发给站长。任何例外必须事先获得项目负责人批准。
