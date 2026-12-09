@@ -61,6 +61,7 @@ function build(sync){
   footer('nav').last().html(family);
   footer('p').text('© '+new Date().getUTCFullYear()+' OpenAA · Go导航 · 美国华人生活入口，网址导航与生活指南一站直达');
   $('[data-go-footer]').replaceWith(footer.html());
+  const gf=$('footer.oa-footer');const gw=gf.closest('.wrap');if(gw.length)gf.insertAfter(gw);
   $('.crumbs,.breadcrumb,nav[aria-label="面包屑"]').addClass('oa-crumbs');
   $('link[href*="openaa-ui-inner.css"],link[href^="/assets/openaa-ui/"],script[src^="/assets/openaa-ui/"]:not([src$="actions.js"])').remove();
   /* Go-owned shell leftovers: inner pages take their frame/footer styles from
