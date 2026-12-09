@@ -1,6 +1,3 @@
-@import url("/openaa-ui-inner.css");
-@import url("/site-layout.css");
-
 /* OpenAA family unified footer — go.openaa.com */
 .uft{margin-top:48px;border-top:1px solid #d5dce6;padding:24px 16px 28px;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;color:#6b7280}
 .uft-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 20px;margin:0 0 12px;font-size:14px}
@@ -10,12 +7,6 @@
 .uft-install{font:inherit;font-size:14px;line-height:1.75;color:#374151;background:none;border:0;padding:0;cursor:pointer}
 .uft-install:hover{color:#1a73e8;text-decoration:underline}
 .uft-copy{margin:0;font-size:12px;color:#6b7280}
-.sitenav{position:sticky;z-index:99;background:#fff;border-bottom:1px solid #d5dce6}
-.sitenav-in{max-width:1040px;margin:0 auto;padding:0 16px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-.sitenav-in::-webkit-scrollbar{display:none}
-.sitenav a{white-space:nowrap;padding:10px 11px;font-size:14px;font-weight:400;line-height:1.4;color:#4b5563;text-decoration:none;border-bottom:2px solid transparent}
-.sitenav a:hover{color:#1765cc}
-.sitenav a.on{color:#1765cc;font-weight:700;border-bottom-color:#1a73e8}
 
 /* 家族站点下拉菜单（与各站统一）+ 页脚本站链接 */
 .uft-row a.uft-self-link{font-weight:700;color:#111827}

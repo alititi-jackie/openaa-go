@@ -64,11 +64,6 @@ function build(sync){
   const gf=$('footer.oa-footer');const gw=gf.closest('.wrap');if(gw.length)gf.insertAfter(gw);
   $('.crumbs,.breadcrumb,nav[aria-label="面包屑"]').addClass('oa-crumbs');
   $('link[href*="openaa-ui-inner.css"],link[href^="/assets/openaa-ui/"],script[src^="/assets/openaa-ui/"]:not([src$="actions.js"])').remove();
-  /* Go-owned shell leftovers: inner pages take their frame/footer styles from
-     openaa-ui-inner.css, so the legacy /footer.css link (whose @import would
-     load inner.css a second time) is dropped here; the home page keeps it.
-     /install.js is retired in favour of assets/go-shell.js below. */
-  $('link[href="/footer.css"],script[src="/install.js"]').remove();
   $('head').append('<link rel="stylesheet" href="/openaa-ui-inner.css">');
   if(process.env.OA_PREVIEW==='1')$('html').attr('data-oa-preview','');
   $('head').append('<link rel="stylesheet" href="/assets/openaa-ui/theme.css"><script src="/assets/openaa-ui/config.js"></script><script src="/assets/openaa-ui/theme.js"></script>');
