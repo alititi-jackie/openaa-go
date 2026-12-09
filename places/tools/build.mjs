@@ -37,11 +37,11 @@ a{color:#1a73e8}.wrap{max-width:var(--oa-content);margin:0 auto;padding:0 16px}
 .hero{text-align:center;padding:36px 0 24px}
 .hero h1{font-size:28px;margin:0 0 8px}.hero p{color:#4b5563;margin:0}
 .searchbox{max-width:640px;margin:20px auto;display:flex;gap:8px}
-.searchbox input{flex:1;padding:12px 16px;font-size:16px;border:2px solid #e5e7eb;border-radius:12px}
+.searchbox input{flex:1;padding:12px 16px;font-size:16px;border:2px solid #d5dce6;border-radius:12px}
 .searchbox input:focus{outline:none;border-color:#1a73e8}
 .searchbox button{padding:12px 24px;font-size:16px;background:#1a73e8;color:#fff;border:none;border-radius:12px;cursor:pointer}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:16px 0}
-.card{border:1px solid #e5e7eb;border-radius:12px;padding:14px;text-decoration:none;color:inherit;display:block}
+.card{border:1px solid #d5dce6;border-radius:12px;padding:14px;text-decoration:none;color:inherit;display:block}
 .card:hover{border-color:#1a73e8}.card .zh{font-weight:700;font-size:16px}.card .en{color:#6b7280;font-size:13px}
 @media(max-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{min-width:0;overflow-wrap:anywhere;padding:10px 12px}}
 .card .tag{display:inline-block;font-size:12px;background:#eff6ff;color:#1765cc;border-radius:6px;padding:1px 8px;margin-top:6px}
@@ -50,9 +50,9 @@ h2.sec{font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:2px so
 .info{display:grid;grid-template-columns:120px 1fr;gap:8px 12px;background:#f8fafc;border-radius:12px;padding:16px;margin:16px 0;font-size:15px}
 .info dt{color:#6b7280}.info dd{margin:0}
 .btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-.btn{display:inline-block;padding:8px 16px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;color:#111827;text-decoration:none;font-size:14px;cursor:pointer}
+.btn{display:inline-block;padding:8px 16px;border:1px solid #d5dce6;border-radius:8px;background:#fff;color:#111827;text-decoration:none;font-size:14px;cursor:pointer}
 .btn:hover{border-color:#1a73e8;color:#1765cc}.btn.primary{background:#1a73e8;border-color:#1a73e8;color:#fff}
-.faq{margin:16px 0}.faq details{border:1px solid #e5e7eb;border-radius:8px;margin-bottom:8px;padding:12px 16px}
+.faq{margin:16px 0}.faq details{border:1px solid #d5dce6;border-radius:8px;margin-bottom:8px;padding:12px 16px}
 .faq summary{font-weight:700;cursor:pointer}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(max-width:640px){.hero h1{font-size:22px}.info{grid-template-columns:100px 1fr}.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}}

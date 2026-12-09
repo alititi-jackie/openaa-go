@@ -1,7 +1,7 @@
 /* OpenAA Nav — shared visual system for all /nav/ pages */
 :root {
   --nav-card-bg: #fff;
-  --nav-border: #e8e8ed;
+  --nav-border: #d5dce6;
   --nav-text: #18181b;
   --nav-muted: #71717a;
   --nav-blue: #1a73e8;
