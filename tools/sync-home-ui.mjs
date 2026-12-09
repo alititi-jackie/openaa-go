@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-const revision='ed7773dad9a3fe3ad6d6e38d9781f78ec8da3e61';
+const revision='6ab21736d9b94aff843a036ce32d9f25e8adf11a';
 async function get(path){const r=await fetch('https://raw.githubusercontent.com/alititi-jackie/openaa-ui/'+revision+'/'+path);if(!r.ok)throw Error(path+': '+r.status);return Buffer.from(await r.arrayBuffer());}
 await fs.mkdir('assets/openaa-ui',{recursive:true});
 for(const name of ['logo.png','favicon.ico']){const bytes=await get('assets/brand/'+name);const old=await fs.readFile(name);if(!old.equals(bytes))throw Error('Brand mismatch: '+name);await fs.writeFile(name,bytes);}
