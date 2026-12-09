@@ -1,0 +1,187 @@
+{
+  "title": "在美国当房东怎么筛选租客？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "华人房东最怕遇到租霸和欠租。本文讲合法筛选租客的完整流程：信用报告、收入证明（40倍月租规则）、背景调查，以及公平住房法红线：哪些问题绝对不能问。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国当房东怎么筛选租客？"
+    },
+    {
+      "property": "og:description",
+      "content": "华人房东最怕遇到租霸和欠租。本文讲合法筛选租客的完整流程：信用报告、收入证明（40倍月租规则）、背景调查，以及公平住房法红线：哪些问题绝对不能问。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/housing/housing-fangdong-shaixuan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/housing/housing-fangdong-shaixuan.html",
+  "category": {
+    "id": "housing",
+    "label": "房屋指南",
+    "section": "纽约租房房屋信息"
+  },
+  "tag": "🏠 房屋",
+  "accent": "#16a34a",
+  "heading": "在美国当房东怎么筛选租客？",
+  "description": "华人房东最怕遇到租霸和欠租。本文讲合法筛选租客的完整流程：信用报告、收入证明（40倍月租规则）、背景调查，以及公平住房法红线：哪些问题绝对不能问。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "房屋指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/housing?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=housing-fangdong-shaixuan",
+    "ariaLabel": "进入纽约租房房屋信息",
+    "emoji": "🏠",
+    "title": "纽约租房房屋信息",
+    "sub": "点击即可进入查看OpenAA房屋信息"
+  },
+  "lead": "筛选租客是房东最重要的工作，选错一个人，后面半年都别想安生。但筛选必须合法：联邦公平住房法和纽约州法律划了很多红线，问错一句话就可能被告歧视。下面是合规又实用的筛选流程。（本文仅供参考，具体请咨询律师。）",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "三件套：信用、收入、背景"
+    },
+    {
+      "t": "p",
+      "html": "<strong>信用报告</strong>：在租客书面授权后查询，重点看有没有欠租、被驱逐记录和严重逾期。<strong>收入证明</strong>：纽约惯例要求年收入达到<strong>40倍月租</strong>（月租2000美元对应年收入8万美元），看工资单、税表或银行对账单。<strong>背景调查</strong>：可查驱逐记录和犯罪记录，但纽约对应聘类审查有限制，具体咨询律师。材料要全，但别收超过<strong>20美元</strong>的申请费。查信用必须拿到租客书面授权，否则违法。纽约州对犯罪记录询问也有限制，具体操作前建议咨询律师，别踩线。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "面谈和前房东推荐信"
+    },
+    {
+      "t": "p",
+      "html": "材料过关后建议面谈一次，聊聊工作稳定性、入住人数、养宠计划，直觉也很重要。最有价值的是<strong>前房东推荐信</strong>：直接打电话问前房东三个问题——是否按时交租、有没有损坏纠纷、为什么搬走。前房东的一句话，顶十页银行对账单。华人房东之间也可以在靠谱的房东群里打听口碑。面谈别问私人问题，聊工作、入住时间、养宠计划就行。观察对方是否守时、谈吐是否靠谱，直觉常常很准。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "公平住房法红线：这些绝对不能问"
+    },
+    {
+      "t": "p",
+      "html": "联邦公平住房法禁止因<strong>种族、肤色、国籍、宗教、性别、家庭状况、残疾</strong>区别对待租客；纽约州和纽约市还额外保护<strong>收入来源</strong>（比如拿Section 8补贴的不能拒）、性取向、移民身份等。实操红线：不能问\"你哪国人\"\"有没有小孩\"\"是不是单身\"，广告里也不能写\"只租单身\"\"不要小孩\"。统一标准、留好记录，是房东最好的护身符。所有租客用同一套标准，面谈记录留档。标准统一，是应对歧视投诉最有力的证据，千万别因人设限。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "押金、决定与留档"
+    },
+    {
+      "t": "p",
+      "html": "押金上限为<strong>一个月租金</strong>，多收违法。做决定后<strong>书面通知</strong>租客结果，拒绝的建议写明合法理由（如信用分数不达标、收入不足）并留档，以防歧视投诉。签约时用规范lease，把租金、租期、维修责任、宠物、转租条款写清楚。华人房东常图省事用口头约定，出纠纷时吃亏的总是没证据的一方。签约后把lease、ID复印件、收入证明装订存档，电子版云端备份。好习惯能省掉未来无数麻烦。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "可以要求租客提供社安号吗？",
+          "a": "可以，用于信用和背景调查是合法且常见的，但必须事先告知用途并妥善保密，不得挪作他用。没有社安号的租客可用ITIN或其他方式验证。"
+        },
+        {
+          "q": "租客没信用记录怎么办？",
+          "a": "刚来美国的华人常没信用记录，可要求提供银行存款证明、预付几个月租金，或找有信用的担保人共同签字。标准要统一，不能只对某类租客加码。"
+        },
+        {
+          "q": "拒绝租客需要给理由吗？",
+          "a": "法律没强制，但强烈建议书面说明合法理由并留档。万一被投诉歧视，你的筛选标准和记录就是最重要的证据。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.hud.gov/",
+          "label": "美国住房和城市发展部（公平住房）"
+        },
+        {
+          "href": "https://it.hcr.ny.gov/chinese-fact-sheet-9",
+          "label": "HCR中文情况说明书"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🏠 房屋板块更多指南",
+    "links": [
+      {
+        "href": "housing-niuyue-zufang-qudao.html",
+        "label": "纽约租房去哪找？4个靠谱渠道"
+      },
+      {
+        "href": "housing-zufang-fangpian.html",
+        "label": "纽约租房防骗：6种常见套路"
+      },
+      {
+        "href": "housing-yajin-tuikuan.html",
+        "label": "美国租房押金能退吗？退押金攻略"
+      },
+      {
+        "href": "housing-lease-hetong.html",
+        "label": "美国lease签约前必看的10条"
+      },
+      {
+        "href": "housing-falasheng-zufang.html",
+        "label": "法拉盛租房多少钱？2026行情"
+      },
+      {
+        "href": "housing-hezu-zhuyi.html",
+        "label": "在美国跟人合租要注意什么？"
+      },
+      {
+        "href": "housing-zuba-chuli.html",
+        "label": "遇到租霸怎么办？房东应对指南"
+      },
+      {
+        "href": "housing-maifang-shoufu.html",
+        "label": "在美国买房首付要准备多少？"
+      },
+      {
+        "href": "housing-huaren-zhinan.html",
+        "label": "在美华人租房全指南（2026版）"
+      }
+    ]
+  }
+}

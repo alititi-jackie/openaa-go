@@ -87,6 +87,782 @@
       ],
       "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
       "screenshot": false
+    },
+    "guides/asylum/asylum-30tian-qixian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-fangpian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-gongka-yingxiang.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-meiyou-jianmian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-nianfei-zhinan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-shangsu-bia.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-shei-xuyao-jiao.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-wangshang-chaxun-jiaofei.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-yijia-yifen.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/asylum/asylum-yimin-fating.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-duanzu-fenzu.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-falasheng-chuzu-fabu.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-falasheng-zufang.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-fangdong-fabu-qudao.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-fangdong-shaixuan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-hezu-zhuyi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-huaren-zhinan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-lease-hetong.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-maifang-shoufu.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-niuyue-zufang-qudao.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-yajin-tuikuan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-zuba-chuli.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/housing/housing-zufang-fangpian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-canguan-zhaogong-fabu.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-fabu-zhaopin-qudao.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-h1b-sponsor.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-huaren-zhaogong-qudao.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-huaren-zhinan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-jianli-moban.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-jianzhi-xianjie.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-liuxuesheng-qiuzhi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-mianshi-yingwen.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-naichadian-zhaogong.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-qiuzhi-pianju.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-yuesao-shouru.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-zhongcanguan-zhaogong.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-banqian-chuli.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-bie-zhi-fa-weixinqun.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-biyeji-chu-jiaju.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-chuangshi-jiancha.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-ershou-che.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-ershou-dianqi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-ershou-jiaju.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-ershou-pingguo.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-ershouqun-zenme-jin.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-facebook-jiaocheng.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-huaren-zhinan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-mai-xianzhi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/marketplace/marketplace-wechat-fangpian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-changyong-wangzhan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-ditu-app.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-huaren-gouwu.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-huaren-zhinan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-jipiao-pianyi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-kanbing-guahao.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-kuaidi-zhuanyun.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-shouji-ka.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-yinhang-kaihu.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-zhengfu-wangzhan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-fangjia-zoushi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-huaren-pianju-yujing.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-huaren-xinwen-nalikan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-huaren-zhinan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-liuxue-zhengce.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-niuyue-shequ.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-shuiwu-xinzheng.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-tianqi-yujing.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-xiaofei-tousu.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/news/news-yimin-zhengce-guanfang.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-2026-shangwang-rukou.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-anzhuo-fangdao-zhuomian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-baidu-meiguo-zenmban.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-baidu-vs-google.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-bing-vs-google.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-dakai-jiuneng-sou.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-diannao-zhuomian-kuaijie.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-huaren-changyong-wangzhan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-iphone-tianjia-zhumian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/search/search-yige-sousuokuang.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-baojie-ayi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-baoxian-daili.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-dianhua-huizong.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-fanyi-gongzheng.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-huaren-lvshi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-huaren-zhinan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-jiaxiao-peilian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-kuaiji-baoshui.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-shuigong-diangong-jiedan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-xuanchuan-huoke.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-yimin-lvshi.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-yuesao-jiage.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/services/services-zhuangxiu-fangpian.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/openaa/openaa-app-guide.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/openaa/openaa-brand-and-services.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/openaa/what-is-openaa.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/openaa/openaa-official-domains.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/openaa/openaa-site-navigation.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
     }
   },
   "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed."

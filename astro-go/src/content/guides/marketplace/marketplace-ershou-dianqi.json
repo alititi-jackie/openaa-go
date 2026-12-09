@@ -1,0 +1,200 @@
+{
+  "title": "在美国买二手电器靠谱吗？检查清单｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "二手冰箱洗衣机能省一半钱，但买错就是麻烦。这篇给你一份验货检查清单：通电实测、看电压插头、查召回记录，教你哪些电器值得买二手、哪些必须买新。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国买二手电器靠谱吗？检查清单"
+    },
+    {
+      "property": "og:description",
+      "content": "二手冰箱洗衣机能省一半钱，但买错就是麻烦。这篇给你一份验货检查清单：通电实测、看电压插头、查召回记录，教你哪些电器值得买二手、哪些必须买新。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/marketplace/marketplace-ershou-dianqi.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/marketplace/marketplace-ershou-dianqi.html",
+  "category": {
+    "id": "marketplace",
+    "label": "二手市场指南",
+    "section": "纽约华人二手市场"
+  },
+  "tag": "🛒 二手",
+  "accent": "#ea580c",
+  "heading": "在美国买二手电器靠谱吗？检查清单",
+  "description": "二手冰箱洗衣机能省一半钱，但买错就是麻烦。这篇给你一份验货检查清单：通电实测、看电压插头、查召回记录，教你哪些电器值得买二手、哪些必须买新。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "二手市场指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/marketplace?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=marketplace-ershou-dianqi",
+    "ariaLabel": "进入纽约华人二手市场",
+    "emoji": "🛒",
+    "title": "纽约华人二手市场",
+    "sub": "点击即可进入查看OpenAA二手信息"
+  },
+  "lead": "冰箱、洗衣机、烘干机这些大家电，新的动辄上千美元，二手常常半价甚至更低。但电器不像家具，坏了修起来贵还麻烦。这篇给你一份实用的验货清单，讲清哪些电器闭眼入二手、哪些打死也要买新，帮你省钱不踩坑。这篇清单帮你把风险挡在门外。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "值得买二手的 vs 必须买新的"
+    },
+    {
+      "t": "p",
+      "html": "<strong>值得买二手</strong>：冰箱、洗衣机、烘干机、微波炉——结构简单耐用，二手性价比极高。<strong>建议买新</strong>：空调（安装+制冷剂问题多）、电热水器（水垢隐患看不见）、小家电里的电吹风卷发棒（卫生+安全）。简单原则：<strong>越简单、越耐用的越适合二手</strong>。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "验货清单：通电实测是底线"
+    },
+    {
+      "t": "p",
+      "html": "面交时<strong>一定要求通电测试</strong>：冰箱听压缩机声音、看制冷；洗衣机空转一圈听有无异响；微波炉加热一杯水。检查电源线有无破损、插头是否原装。问清使用年限和转手原因——\"搬家急出\"比\"修过两次\"可信得多。<strong>拒绝一切\"没法通电试\"的交易</strong>。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "电压和插头：华人特别注意"
+    },
+    {
+      "t": "p",
+      "html": "美国民用电压是<strong>110V</strong>，国内带来的220V电器直接插会烧。买二手时确认是美版110V；从华人手里接的\"国内带来的\"电器，要问清配没配变压器。<strong>大功率电器（电磁炉、电暖气）更要确认功率匹配</strong>，烧坏事小，引发火灾事大。不确定就买个功率余量足的变压器，安全第一，别拿房子开玩笑。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "查召回记录，避开问题型号"
+    },
+    {
+      "t": "p",
+      "html": "下单前去<strong>美国消费品安全委员会（CPSC）官网查一下型号有无召回</strong>，三星、LG某些批次的洗衣机、干衣机出过召回事件。让卖家提供型号铭牌照片，官网一查只要一分钟。这个习惯能帮你避开真正的\"定时炸弹\"。二手商家一般不会主动告诉你召回史，这个功课只能自己做，一分钟就够。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "价格和搬运：别忘了隐藏成本"
+    },
+    {
+      "t": "p",
+      "html": "二手大家电标价看着便宜，<strong>搬运费才是大头</strong>：没皮卡的话租U-Haul或请人搬，一趟50-150美元。砍价时把搬运成本算进去跟卖家谈。洗衣机烘干机还要确认你家水管和220V插座（烘干机多用220V）配不配得上，买回去装不上就尴尬了。跟卖家砍价时直接说\"我还得花钱请人搬\"，对方多半愿意再让一点。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "二手冰箱一般多少钱？",
+          "a": "看成色，200-400美元是常见区间，新的要800美元以上。5年内的品牌货（Whirlpool、GE、LG）最划算。"
+        },
+        {
+          "q": "卖家说\"刚修过\"能买吗？",
+          "a": "谨慎。要问清修的什么、有没有维修单。压缩机、主板这种核心部件修过的，建议直接放弃。"
+        },
+        {
+          "q": "CPSC召回怎么查？",
+          "a": "上cpsc.gov搜品牌+型号，或打他们的热线。花一分钟，能避开有起火、爆炸记录的问题批次。"
+        },
+        {
+          "q": "二手电器有保修吗？",
+          "a": "私人交易一般没有。Best Buy等商家的open-box（开箱）货通常带短期保修，想要保障可以优先考虑这种渠道。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.cpsc.gov",
+          "label": "CPSC消费品召回查询（官方）"
+        },
+        {
+          "href": "https://www.epa.gov",
+          "label": "EPA: 家电回收指南"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛒 二手板块更多指南",
+    "links": [
+      {
+        "href": "marketplace-ershou-jiaju.html",
+        "label": "在美国买二手家具去哪？5个渠道"
+      },
+      {
+        "href": "marketplace-facebook-jiaocheng.html",
+        "label": "Facebook Marketplace怎么用？华人教程"
+      },
+      {
+        "href": "marketplace-wechat-fangpian.html",
+        "label": "微信群二手交易怎么防骗？"
+      },
+      {
+        "href": "marketplace-ershou-che.html",
+        "label": "在美国买二手车注意事项（华人版）"
+      },
+      {
+        "href": "marketplace-banqian-chuli.html",
+        "label": "搬家旧家具怎么处理？5个办法"
+      },
+      {
+        "href": "marketplace-mai-xianzhi.html",
+        "label": "在美国卖闲置去哪卖最快？"
+      },
+      {
+        "href": "marketplace-chuangshi-jiancha.html",
+        "label": "二手床垫沙发怎么检查床虱？"
+      },
+      {
+        "href": "marketplace-ershou-pingguo.html",
+        "label": "二手苹果产品在哪买靠谱？"
+      },
+      {
+        "href": "marketplace-huaren-zhinan.html",
+        "label": "在美华人二手买卖全指南（2026版）"
+      }
+    ]
+  }
+}

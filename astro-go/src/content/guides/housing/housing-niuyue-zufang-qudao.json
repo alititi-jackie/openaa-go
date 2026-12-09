@@ -1,0 +1,191 @@
+{
+  "title": "纽约租房去哪找？4个靠谱渠道｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "刚来纽约不知道去哪找房？本文整理4个华人常用的靠谱租房渠道：StreetEasy、Zillow、华人论坛、微信群和OpenAA房屋板块，附2026年纽约中介费新规解读。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约租房去哪找？4个靠谱渠道"
+    },
+    {
+      "property": "og:description",
+      "content": "刚来纽约不知道去哪找房？本文整理4个华人常用的靠谱租房渠道：StreetEasy、Zillow、华人论坛、微信群和OpenAA房屋板块，附2026年纽约中介费新规解读。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/housing/housing-niuyue-zufang-qudao.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/housing/housing-niuyue-zufang-qudao.html",
+  "category": {
+    "id": "housing",
+    "label": "房屋指南",
+    "section": "纽约租房房屋信息"
+  },
+  "tag": "🏠 房屋",
+  "accent": "#16a34a",
+  "heading": "纽约租房去哪找？4个靠谱渠道",
+  "description": "刚来纽约不知道去哪找房？本文整理4个华人常用的靠谱租房渠道：StreetEasy、Zillow、华人论坛、微信群和OpenAA房屋板块，附2026年纽约中介费新规解读。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "房屋指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/housing?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=housing-niuyue-zufang-qudao",
+    "ariaLabel": "进入纽约租房房屋信息",
+    "emoji": "🏠",
+    "title": "纽约租房房屋信息",
+    "sub": "点击即可进入查看OpenAA房屋信息"
+  },
+  "lead": "在纽约找房，渠道选对就成功了一半。华人常用的靠谱渠道有五个：StreetEasy（纽约本地最全）、Zillow（全美通用）、华人论坛和微信群（法拉盛房源多）、Facebook Marketplace，以及OpenAA房屋板块。另外有个好消息：FARE法案生效后，房东请的中介不能再向租客收中介费了，租房成本直接降一大截。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "StreetEasy：纽约本地房源最全"
+    },
+    {
+      "t": "p",
+      "html": "<strong>StreetEasy</strong>是纽约租房的标配网站，五大区的房源覆盖最全，支持按地铁线、价格、户型筛选，还能看房源历史调价记录。很多纽约本地中介和房东都会第一时间在这里发房源。缺点是热门房源抢得快，看到合适的要尽快约看房。建议每天刷一到两次，并开启价格提醒。另外StreetEasy上的房源大多带经纪人联系方式，直接打电话比发邮件回复快；周末开放看房多，适合一次看多套，效率最高。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "Zillow和Apartments.com：全美通用"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Zillow</strong>是全美最大的找房平台之一，除了纽约，去其他城市也用得上，部分房源带3D看房。但要注意，Zillow上的房源更新有时滞，显示可租的房子可能已经租出去了，约看房前最好先电话或邮件确认。另外有些房源是中介批量发布的，实地看房时注意核对地址和房东身份。找房时把筛选条件存成搜索，降价或新房源会邮件提醒；跨州搬家的话，Zillow的租金估算可做参考，但别全信，实地为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "华人论坛和微信群：法拉盛房源集中地"
+    },
+    {
+      "t": "p",
+      "html": "法拉盛、Elmhurst一带的华人房源，很多只发在<strong>华人论坛、微信群和中文社区</strong>，英文平台上根本看不到。优点是可以用中文沟通，不少华人房东对没信用记录的新移民更宽容。缺点是二房东多、口头约定多，<strong>一定要看到原lease、确认对方有转租权再交钱</strong>，钱只转给lease上的人。进群先潜水看几天，观察房源发布频率和群友评价；私聊房东时要对方发房产证明或lease照片，拒绝提供的直接pass。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "2026年新规：中介费到底谁出"
+    },
+    {
+      "t": "p",
+      "html": "2025年6月11日生效的<strong>FARE法案</strong>改变了纽约租房规则：<strong>谁请中介谁付钱</strong>。房东雇的中介（包括发房源的经纪人）不能再向租客收中介费，只有你自己雇的中介才需要你付钱。另外纽约州规定租房申请费上限为<strong>20美元</strong>，房源和合同里必须披露租客要付的所有费用。遇到违规收费，可以向纽约市消费者和劳工保护局投诉。签约前把费用清单截图留存；如果已经交了不该交的中介费，保留收据向市消费者和劳工保护局投诉，有机会追回。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "刚来美国没有信用记录，能租到房吗？",
+          "a": "可以。华人房东和二房东对信用记录要求相对宽松；也可以提供银行存款证明、预付几个月租金，或找有信用的担保人。注意纽约州押金上限为一个月租金，房东不能以没信用为由多收押金。"
+        },
+        {
+          "q": "中介带看房要收费吗？",
+          "a": "FARE法案生效后，房东的中介不能向租客收费。只有你自己主动雇佣的中介，才按你们书面约定的标准付费，而且必须先签书面协议。"
+        },
+        {
+          "q": "网上看到远低于市场价的房源可信吗？",
+          "a": "基本不可信。低于市场价三成以上的笋盘多为钓鱼诈骗，骗子常用手段是要求先汇款、声称人在外地不能带看。记住：没实地看房就让你交钱的，一律别信。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.streeteasy.com/",
+          "label": "StreetEasy纽约租房平台"
+        },
+        {
+          "href": "https://www.zillow.com/",
+          "label": "Zillow找房平台"
+        },
+        {
+          "href": "https://brooklynrenters.com/rights/broker-fees",
+          "label": "FARE法案中介费解读"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🏠 房屋板块更多指南",
+    "links": [
+      {
+        "href": "housing-zufang-fangpian.html",
+        "label": "纽约租房防骗：6种常见套路"
+      },
+      {
+        "href": "housing-yajin-tuikuan.html",
+        "label": "美国租房押金能退吗？退押金攻略"
+      },
+      {
+        "href": "housing-lease-hetong.html",
+        "label": "美国lease签约前必看的10条"
+      },
+      {
+        "href": "housing-falasheng-zufang.html",
+        "label": "法拉盛租房多少钱？2026行情"
+      },
+      {
+        "href": "housing-hezu-zhuyi.html",
+        "label": "在美国跟人合租要注意什么？"
+      },
+      {
+        "href": "housing-fangdong-shaixuan.html",
+        "label": "在美国当房东怎么筛选租客？"
+      },
+      {
+        "href": "housing-zuba-chuli.html",
+        "label": "遇到租霸怎么办？房东应对指南"
+      },
+      {
+        "href": "housing-maifang-shoufu.html",
+        "label": "在美国买房首付要准备多少？"
+      },
+      {
+        "href": "housing-huaren-zhinan.html",
+        "label": "在美华人租房全指南（2026版）"
+      }
+    ]
+  }
+}

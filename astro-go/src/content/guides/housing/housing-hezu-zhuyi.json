@@ -1,0 +1,187 @@
+{
+  "title": "在美国跟人合租要注意什么？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国合租能省一半房租，但室友纠纷也是华人租房投诉重灾区。本文讲透合租6大注意事项：lease署名、二房东风险、账单分摊、押金、室友协议怎么写。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国跟人合租要注意什么？"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国合租能省一半房租，但室友纠纷也是华人租房投诉重灾区。本文讲透合租6大注意事项：lease署名、二房东风险、账单分摊、押金、室友协议怎么写。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/housing/housing-hezu-zhuyi.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/housing/housing-hezu-zhuyi.html",
+  "category": {
+    "id": "housing",
+    "label": "房屋指南",
+    "section": "纽约租房房屋信息"
+  },
+  "tag": "🏠 房屋",
+  "accent": "#16a34a",
+  "heading": "在美国跟人合租要注意什么？",
+  "description": "在美国合租能省一半房租，但室友纠纷也是华人租房投诉重灾区。本文讲透合租6大注意事项：lease署名、二房东风险、账单分摊、押金、室友协议怎么写。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "房屋指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/housing?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=housing-hezu-zhuyi",
+    "ariaLabel": "进入纽约租房房屋信息",
+    "emoji": "🏠",
+    "title": "纽约租房房屋信息",
+    "sub": "点击即可进入查看OpenAA房屋信息"
+  },
+  "lead": "在纽约，一个人租一室一厅要两千多美元，合租能把月支出压到一千出头。但省钱的代价是风险：室友跑了、押金被扣、二房东卷钱跑路，桩桩都是华人论坛里的血泪帖。合租前把这几件事搞清楚，能避开九成纠纷。从lease署名、室友协议到账单分摊，一篇讲透合租所有关键事项。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "lease上一定要有你的名字"
+    },
+    {
+      "t": "p",
+      "html": "这是合租第一铁律：<strong>lease上没你的名字，你就没有租客权利</strong>。房东赶人、退押金都只认lease上的人。跟二房东合租的，务必确认他有原房东的<strong>书面转租同意</strong>，并签分租协议，写清房间、租期、金额。钱只转给lease或分租协议上的人，别转给来路不明的中间人。已经住进去才发现没署名？尽快找房东补签或签分租协议。房东不同意的，长痛不如短痛，赶紧找下家搬走。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "室友协议：丑话说在前面"
+    },
+    {
+      "t": "p",
+      "html": "再熟的朋友合租也要签<strong>室友协议</strong>，写清：房租、水电网怎么分摊；公共区域打扫轮值；访客过夜规则；有人提前搬走要提前多久通知、押金怎么处理。不用很正式，微信文字确认+双方认可也算证据。很多纠纷都是当初不好意思谈、后来撕破脸，一纸协议能保住朋友关系。协议模板网上很多，搜英文室友协议模板改改就能用。关键条款：分摊比例、通知期、押金处理，三方签字各留一份。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "押金和账单怎么分才公平"
+    },
+    {
+      "t": "p",
+      "html": "押金<strong>各自交给房东</strong>，别经室友的手，避免退房时扯皮。账单分摊建议按房间大小和使用情况谈：主卧带独卫的多付一点；水电网均摊最省事，但有人长期不在家可协商。推荐用Splitwise这类记账App，每笔支出拍照留存，月底一结，谁也不吃亏。水电网建议用一个人名义开户、其他人转账分摊，每月截图账单发群里。别轮流开户，搬家销户麻烦，还容易影响信用。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "室友突然搬走怎么办"
+    },
+    {
+      "t": "p",
+      "html": "如果lease是联名的，<strong>房东会找剩下的人要全额房租</strong>，室友跑了不等于你的责任少了。所以室友协议里要写：提前搬走需提前30天通知，并负责找到接替人或付清剩余租期分摊。真遇到跑路的，先跟房东沟通争取时间，同时赶紧找接替室友，押金部分按协议从跑路室友那扣除。预防办法：找室友时看工作稳定性，学生找同校的、上班族找同事内推。收室友时也做一轮面试，别只看顺眼。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "二房东让我直接把钱转给他，安全吗？",
+          "a": "先验证再转钱：看原lease确认他是合法租客且有转租权，签分租协议，双方留ID复印件。满足这三条再转账，并备注房租月份。缺任何一条都别转。"
+        },
+        {
+          "q": "室友不交房租连累我怎么办？",
+          "a": "联名lease下房东有权向任何一人追讨全额房租。你先垫付避免影响信用，再凭室友协议向跑路室友追偿。所以室友协议和留对方ID复印件很关键。"
+        },
+        {
+          "q": "可以跟房东要求分开签lease吗？",
+          "a": "有些大楼提供按房间签的lease（by-bedroom lease），各人只对自己的房间负责，问房东有没有这个选项。没有的话，就用室友协议把责任划分写清楚。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://ru.ag.ny.gov/sites/default/files/publications/tenantrights-chinese.pdf",
+          "label": "纽约州检察长租客权利指南（中文）"
+        },
+        {
+          "href": "https://www.NYC.gov/assets/hpd/downloads/pdfs/services/tenant-bill-of-rights-simplified-chinese.pdf",
+          "label": "纽约市租户权利法案（中文）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🏠 房屋板块更多指南",
+    "links": [
+      {
+        "href": "housing-niuyue-zufang-qudao.html",
+        "label": "纽约租房去哪找？4个靠谱渠道"
+      },
+      {
+        "href": "housing-zufang-fangpian.html",
+        "label": "纽约租房防骗：6种常见套路"
+      },
+      {
+        "href": "housing-yajin-tuikuan.html",
+        "label": "美国租房押金能退吗？退押金攻略"
+      },
+      {
+        "href": "housing-lease-hetong.html",
+        "label": "美国lease签约前必看的10条"
+      },
+      {
+        "href": "housing-falasheng-zufang.html",
+        "label": "法拉盛租房多少钱？2026行情"
+      },
+      {
+        "href": "housing-fangdong-shaixuan.html",
+        "label": "在美国当房东怎么筛选租客？"
+      },
+      {
+        "href": "housing-zuba-chuli.html",
+        "label": "遇到租霸怎么办？房东应对指南"
+      },
+      {
+        "href": "housing-maifang-shoufu.html",
+        "label": "在美国买房首付要准备多少？"
+      },
+      {
+        "href": "housing-huaren-zhinan.html",
+        "label": "在美华人租房全指南（2026版）"
+      }
+    ]
+  }
+}

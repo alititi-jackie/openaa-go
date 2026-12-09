@@ -1,0 +1,285 @@
+{
+  "title": "庇护年费谁要交、谁不用交？I-589 pending满一年判定标准｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "庇护年费谁要交？I-589 pending满一年的判定标准：满一年怎么算、USCIS/法庭/BIA三种情形、附属申请人、自查清单。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "庇护年费谁要交、谁不用交？I-589 pending满一年判定标准"
+    },
+    {
+      "property": "og:description",
+      "content": "庇护年费谁要交？I-589 pending满一年的判定标准：满一年怎么算、USCIS/法庭/BIA三种情形、附属申请人、自查清单。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/asylum/asylum-shei-xuyao-jiao.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/asylum/asylum-shei-xuyao-jiao.html",
+  "category": {
+    "id": "asylum",
+    "label": "移民与庇护指南",
+    "section": "庇护年费"
+  },
+  "tag": "🛂 庇护年费",
+  "accent": "#0d9488",
+  "heading": "庇护年费谁要交、谁不用交？I-589 pending满一年判定标准",
+  "description": "庇护年费谁要交？I-589 pending满一年的判定标准：满一年怎么算、USCIS/法庭/BIA三种情形、附属申请人、自查清单。",
+  "publishedAt": "2026-10-17",
+  "updatedAt": "2026-10-17",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "移民与庇护指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=asylum-shei-xuyao-jiao",
+    "ariaLabel": "庇护年费查询缴费教程",
+    "emoji": "🛂",
+    "title": "庇护年费查询缴费",
+    "sub": "查看OpenAA中文教程"
+  },
+  "lead": "<p>“我到底要不要交这$105？”这是庇护年费话题里被问得最多的问题。答案其实只有一条标准：<strong>I-589 pending超过一年</strong>。但“满一年怎么算”“案子在法庭算不算”“上诉了还要交吗”这些细节，决定了你是现在就要交，还是再等等。</p><p>这篇把判定标准掰开揉碎：起算点、三种案件位置、五种特殊情形，最后给一份5步自查清单，走完就知道自己在不在缴费人群里。</p>",
+  "blocks": [
+    {
+      "t": "note",
+      "html": "📢 <strong>费用更新（2026年10月）：</strong>FY2027 庇护年费已调整为 <strong>$105</strong>（FY2026 为 $102）。<strong>生效日：</strong>EOIR（法庭）侧自 2026年10月1日起适用；USCIS 侧适用于 2026年10月16日及之后邮戳的付款。本文金额均按现行 $105 表述。缴费时请以付款当日门户显示金额为准。"
+    },
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "一、核心标准：一句话"
+    },
+    {
+      "t": "p",
+      "html": "判定标准只有一条：<strong>I-589庇护申请pending（等待处理）超过一年</strong>，就触发了年费义务。"
+    },
+    {
+      "t": "p",
+      "html": "不看你是什么身份进来的，不看你等了三年还是五年，不看案子为什么没排到你——只要申请还开着（active），这一条就够了。反过来，pending没满一年的，现在不用交。"
+    },
+    {
+      "t": "p",
+      "html": "可操作建议：先找到你的I-589 receipt date，也就是I-797收据上的收据日期，这是全部计算的起算点。收据找不到了？问律师要一份复印件，一般当天就能拿到。"
+    },
+    {
+      "t": "p",
+      "html": "为什么是一年，而不是半年或两年？这是国会在H.R.1里划的线，逻辑是：pending超过一年的案子，审理资源占用已经实质发生，申请人应当分担成本。这条线是法律定的，不由USCIS或法官说了算，所以别指望“通融”能绕过去。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "二、“满一年”到底怎么算"
+    },
+    {
+      "t": "p",
+      "html": "从USCIS或EOIR收到你I-589的那天（receipt date）起算，<strong>满365天</strong>即触发。举例：2024年3月1日递交，2025年3月1日满一年，从这一天起你就进入了“要缴费的人群”。"
+    },
+    {
+      "t": "p",
+      "html": "两个容易踩的坑："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>按自然年算，不是按财年</strong>：看的是你自己的递交周年，不是政府的财年。别看到“FY2026”就以为跟自己的缴费时间有关系，那只是定价用的财年",
+        "<strong>每年都要交</strong>：满一年交第一笔，案子继续pending，第二年、第三年接着交，直到案件终结为止"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "举两个具体例子：① 2023年6月15日递交，2024年6月15日满一年、2025年6月15日满两年——如果案子一直没结，这两年每年都要交；② 递交后第10个月案子批了——没满一年，一分钱年费都不用交。"
+    },
+    {
+      "t": "p",
+      "html": "可操作建议：拿出I-797，用递交日期加一年，标在日历上。USCIS一般会在满一年前后发缴费通知，但通知寄丢、地址没更新都可能收不到——<strong>别把“没收到通知”当成“不用交”</strong>，可以自己上USCIS在线系统查。"
+    },
+    {
+      "t": "p",
+      "html": "算不准的天数，宁可往早了算——早查早安心，真到了期限那30天，拖一天都是风险。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "三、三种位置：USCIS、法庭、BIA都要交"
+    },
+    {
+      "t": "p",
+      "html": "不管你的案子现在卡在哪一个环节，只要I-589 pending满一年，年费都适用："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>USCIS庇护办公室</strong>（affirmative asylum）：最常见的情形。USCIS发缴费通知，30天内在线缴纳。2025年10月发过第一批，2026年2月2日恢复收取",
+        "<strong>移民法庭EOIR</strong>（defensive）：法官下令缴费。2026年1月EOIR出PM 26-01，<strong>2026年2月1日</strong>起法庭正式开收。法官定的期限可能比30天更短，以法官命令为准",
+        "<strong>BIA上诉阶段</strong>：上诉pending期间I-589依然算pending，年费继续产生。BIA可能就缴费发书面命令"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "可操作建议：先搞清楚案子现在在哪——问律师一句话的事。位置不同，缴费通知的来源和期限规则略有不同，但“要交”这个结论是一样的。"
+    },
+    {
+      "t": "p",
+      "html": "👉 法庭版详细流程见分篇<a href=\"asylum-yimin-fating.html\">《移民法庭庇护年费指南（EOIR版）》</a>；上诉阶段见<a href=\"asylum-shangsu-bia.html\">《上诉/BIA阶段也要交年费？》</a>。"
+    },
+    {
+      "t": "p",
+      "html": "位置会变，义务不变。案子从USCIS转到法庭（比如面谈后被refer），pending的天数是连续算的，不会清零重来——这点很多人误解，以为换了地方就重新计时。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "四、特殊情形：这些情况怎么算"
+    },
+    {
+      "t": "p",
+      "html": "<strong>附属申请人（配偶、子女）</strong>：如果家人在同一份I-589上作为附属申请人，<strong>不用单独交</strong>。年费按申请收，一份申请只交一份$105。只有家庭成员各自递交了独立I-589的，才分别缴费。怎么判断？看当初的I-589表格：主申请人的配偶和21岁以下未婚子女可以列在同一份I-589上；如果当初是分开递交的（比如孩子超龄后单独递交），那就是独立申请，要分别缴费。👉 详细见<a href=\"asylum-yijia-yifen.html\">《庇护年费一家只交一份：计费规则》</a>"
+    },
+    {
+      "t": "p",
+      "html": "<strong>刚满一年 vs pending多年</strong>：都要交。pending多年的，每年一交；欠了几年、要不要补，以USCIS的缴费通知为准，不要自己猜。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>pending不满一年</strong>：现在不用交。但满一年后会自动进入缴费人群，建议提前把A Number和收据号准备好。外加一件事：确认USCIS有你最新的收件地址——通知寄丢是最常见的“被动欠缴”原因，搬家后记得及时更新地址。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>案件已终结</strong>（批准、拒绝、上诉走完）：I-589不再pending，新的年费不再产生。之前已产生的欠费是否要补，以官方通知为准。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>只有withholding／CAT的案子</strong>：BIA在Matter of L-F-R-案中确认，年费不交的后果<strong>不延伸到</strong>暂缓递解和反酷刑保护。但这不等于这类申请人自动免年费，具体以官方通知和律师意见为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "五、自查清单：5步确认你要不要交"
+    },
+    {
+      "t": "ol",
+      "items": [
+        "找出I-797，看I-589的<strong>receipt date</strong>（收据日期）",
+        "算一下：到今天是否<strong>满365天</strong>？满了→进入候选；没满→暂时不用，把满一年的日期标好",
+        "确认案子位置：<strong>USCIS／移民法庭／BIA上诉</strong>（问律师）",
+        "查是否收到过缴费通知：信箱、USCIS在线账户都查一遍",
+        "数一下家里有几份独立的I-589：<strong>一份申请＝一份$105</strong>"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "走完这5步，你基本就能确定自己在不在缴费人群里。拿不准的，带着收据去问律师，别自己硬判——$105事小，判错了影响案子事大。"
+    },
+    {
+      "t": "p",
+      "html": "查完清单，对号入座：① 在候选人群里→马上去USCIS在线系统查是否已有缴费要求，别干等通知；② 暂时不用→把满一年的日期设个手机提醒；③ 完全拿不准→带上I-797问律师，5分钟的事，别在网上到处问，个案情况网友判断不了。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "案子在移民法庭，也要交年费吗？",
+          "a": "要。2026年2月1日起，移民法庭（EOIR）已正式开收年费，法官会在案件中下令缴费。法庭的期限可能比USCIS的30天更短，一切以法官命令上的日期为准。"
+        },
+        {
+          "q": "上诉到BIA了，还要交吗？",
+          "a": "要。BIA上诉阶段I-589依然算pending，年费继续按年产生。BIA可能会就缴费发出书面命令，收到后按上面的期限缴纳。"
+        },
+        {
+          "q": "配偶和孩子要单独交一份吗？",
+          "a": "不用，只要他们在同一份I-589上作为附属申请人。年费按申请收，一份申请全家只交一份$105。只有各自递交了独立I-589的家庭成员，才需要分别缴费。"
+        },
+        {
+          "q": "案子已经批准了，还要交吗？",
+          "a": "案件终结后，新的年费不再产生。但如果在案件终结前已经产生了欠费（比如pending期间没交的年份），是否需要补缴以USCIS的通知为准，有疑问请咨询律师。"
+        },
+        {
+          "q": "不确定自己满没满一年，怎么办？",
+          "a": "三个办法：①看I-797收据上的receipt date，自己加365天；②登录USCIS在线年费系统，用A Number和收据号直接查；③问你的律师。别靠猜，查一下只要几分钟。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://LawOfficeImmigration.com/blog/asylum-application-fee-102-dollars.html",
+          "label": "Modern Law Group：2026 Annual Asylum Fee详解（$105/谁交/期限）"
+        },
+        {
+          "href": "https://www.visaverge.com/news/us-adds-100-yearly-fee-to-form-i-589-asylum-filers-in-removal-proceedings/",
+          "label": "VisaVerge：移民法庭年费开收（EOIR PM 26-01）"
+        },
+        {
+          "href": "https://immigrationlawyersusa.com/matter-of-lfr-bia-asylum-fee-rules/",
+          "label": "ImmigrationLawyersUSA：Matter of L-F-R-解读"
+        },
+        {
+          "href": "https://my.uscis.gov/accounts/annual-asylum-fee/questionnaire",
+          "label": "USCIS：Annual Asylum Fee在线查询缴费系统"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛂 庇护年费板块更多指南",
+    "links": [
+      {
+        "href": "asylum-nianfei-zhinan.html",
+        "label": "2026美国庇护年费全指南：$105、谁要交、怎么交一次讲清"
+      },
+      {
+        "href": "asylum-30tian-qixian.html",
+        "label": "庇护年费30天期限：错过会怎样？"
+      },
+      {
+        "href": "asylum-yijia-yifen.html",
+        "label": "庇护年费一家只交一份：计费规则"
+      },
+      {
+        "href": "asylum-yimin-fating.html",
+        "label": "移民法庭庇护年费指南（EOIR版）"
+      },
+      {
+        "href": "asylum-shangsu-bia.html",
+        "label": "上诉/BIA阶段也要交年费？"
+      }
+    ]
+  }
+}

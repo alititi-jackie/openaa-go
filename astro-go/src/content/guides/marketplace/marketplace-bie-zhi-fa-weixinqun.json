@@ -1,0 +1,214 @@
+{
+  "title": "别只发微信群：在美国卖二手的新思路｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "二手东西只发微信群，半天就沉了。在美国卖闲置，除了微信群还有这些办法：信息长期展示、能被搜索到。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "别只发微信群：在美国卖二手的新思路"
+    },
+    {
+      "property": "og:description",
+      "content": "二手东西只发微信群，半天就沉了。在美国卖闲置，除了微信群还有这些办法：信息长期展示、能被搜索到。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/marketplace/marketplace-bie-zhi-fa-weixinqun.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/marketplace/marketplace-bie-zhi-fa-weixinqun.html",
+  "category": {
+    "id": "marketplace",
+    "label": "二手市场指南",
+    "section": "二手市场"
+  },
+  "tag": "🛒 二手市场",
+  "accent": "#1a73e8",
+  "heading": "别只发微信群：在美国卖二手的新思路",
+  "description": "二手东西只发微信群，半天就沉了。在美国卖闲置，除了微信群还有这些办法：信息长期展示、能被搜索到。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "二手市场指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/marketplace/publish?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=post-guides&utm_content=marketplace-bie-zhi-fa-weixinqun",
+    "ariaLabel": "免费发布闲置物品",
+    "emoji": "📢",
+    "title": "免费发布闲置物品",
+    "sub": "注册即发，宝贝展示给在美华人看"
+  },
+  "lead": "<p>在美华人卖二手，第一反应几乎都是：发个微信群。但你有没有发现，群里发出去的东西，<strong>半天就被聊天记录淹没了</strong>，问的人不少、真买的没几个，价格还被一压再压？</p><p>其实除了微信群，还有更适合卖闲置的办法。这篇不跟你谈大道理，就讲清楚：微信群卖二手到底卡在哪，以及换个思路怎么卖得更快。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "微信群卖二手的三个痛点"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第一，沉得太快。</strong>一个几百人的二手群，一天几百条消息，你上午发的沙发，下午就得翻半天才找得到。买家一般只看最新的几条，错过那个时间窗口，东西就等于没发过。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第二，问的人杂，成交率低。</strong>群里\"在吗\"\"最低多少\"\"包邮吗\"问一圈，最后真正约面交的没几个。你花一下午回消息，成交为零，这种体验卖过二手的人都懂。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第三，价格被压得厉害。</strong>群里大家默认\"群友价\"，上来就砍一半。不是说不能砍价，而是缺少一个正经展示的页面，你的东西连\"值多少钱\"都没机会好好讲。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "网站发帖的三个好处"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第一，信息长期展示，不会被淹没。</strong>在网站上发一条闲置，它有自己固定的页面，一个月后搜还能找到。不像群消息，发完三天就找不着了。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第二，能被搜索到。</strong>有人在Google或百度上搜\"纽约二手沙发\"，网站上的帖子是有机会被搜到的，微信群里的消息搜索引擎根本看不见。这意味着你的东西能触达到群之外的人。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第三，展示更完整。</strong>标题、照片、价格、联系方式、新旧程度，一条帖子讲得清清楚楚。买家看完帖子再联系你，意向一般比群里随口一问要实在。<a href=\"https://openaa.com/marketplace/publish?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=post-guides&amp;utm_content=marketplace-bie-zhi-fa-weixinqun\" target=\"_blank\" rel=\"noopener\">在OpenAA发闲置是免费的</a>，注册个账号就能发，浏览的人不用注册也能看到。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "拍照定价小贴士"
+    },
+    {
+      "t": "p",
+      "html": "不管发哪，<strong>照片决定一半成交</strong>。把东西擦干净、白天靠窗拍、拍3到5张（整体加细节），有瑕疵的地方如实拍出来，反而更让人放心。模糊昏暗的照片，价格再低也没人问。"
+    },
+    {
+      "t": "p",
+      "html": "定价上，<strong>一般按原价的三到五折起步比较实在</strong>，热门品类（苹果产品、戴森、名牌包）可以稍高，普通家具家电就别恋战了。写价格时留一点议价空间，但别标虚高——标200最后50卖掉，不如直接标80痛快成交。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "多发几个渠道，别吊死一棵树"
+    },
+    {
+      "t": "p",
+      "html": "最实在的策略是<strong>组合拳</strong>：微信群发一条（赚个即时曝光），再在网站上发一条长期展示的帖子（赚搜索和沉淀）。两个渠道互相不冲突，哪个先来买家算哪个。"
+    },
+    {
+      "t": "p",
+      "html": "发的时候注意：<strong>信息必须真实</strong>，照片是实物、价格写清楚、联系方式留对的。目前OpenAA没有预先审核机制，发完直接展示，但虚假或违规的信息会被下架，所以别抱侥幸心理。<a href=\"https://openaa.com/marketplace/publish?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=post-guides&amp;utm_content=marketplace-bie-zhi-fa-weixinqun\" target=\"_blank\" rel=\"noopener\">现在就去免费发布你的闲置</a>，早发早上架。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "在OpenAA发闲置要钱吗？",
+          "a": "不要钱，发布免费。需要注册一个账号才能发帖，浏览帖子不需要注册。"
+        },
+        {
+          "q": "发帖需要审核吗？多久能显示？",
+          "a": "目前没有预先审核机制，发完直接展示。但虚假或违规的信息会被下架，所以一定要发真实信息。"
+        },
+        {
+          "q": "微信群和网站可以一起发吗？",
+          "a": "可以，而且建议一起发。微信群赚即时曝光，网站帖子长期展示、还能被搜索引擎搜到，两个渠道互补。"
+        },
+        {
+          "q": "信息会被下架吗？",
+          "a": "会的。如果信息虚假、违规，会被下架。拍照用实物图、价格写清楚、留对的联系方式，就不用担心。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛒 二手市场更多指南",
+    "links": [
+      {
+        "href": "../jobs/jobs-fabu-zhaopin-qudao.html",
+        "label": "在美国哪里发招聘信息？华人老板招工渠道对比"
+      },
+      {
+        "href": "../jobs/jobs-canguan-zhaogong-fabu.html",
+        "label": "纽约中餐馆招工去哪发？老板3天招到人的实操"
+      },
+      {
+        "href": "../jobs/jobs-naichadian-zhaogong.html",
+        "label": "纽约奶茶店/华人超市招工信息去哪看？"
+      },
+      {
+        "href": "../housing/housing-fangdong-fabu-qudao.html",
+        "label": "美国房东去哪里发布租房信息？招租渠道对比"
+      },
+      {
+        "href": "../housing/housing-falasheng-chuzu-fabu.html",
+        "label": "法拉盛单房出租去哪发？房东直租全流程"
+      },
+      {
+        "href": "../housing/housing-duanzu-fenzu.html",
+        "label": "纽约短租分租信息去哪找？留学生版"
+      },
+      {
+        "href": "marketplace-biyeji-chu-jiaju.html",
+        "label": "毕业季出家具去哪发？留学生搬家清仓攻略"
+      },
+      {
+        "href": "marketplace-ershouqun-zenme-jin.html",
+        "label": "纽约华人二手群怎么进？汇总+防坑指南"
+      },
+      {
+        "href": "../services/services-xuanchuan-huoke.html",
+        "label": "华人在美国怎么宣传自己的服务？装修/月嫂/保洁获客渠道对比"
+      },
+      {
+        "href": "../services/services-shuigong-diangong-jiedan.html",
+        "label": "华人水管工电工怎么在美国找客户？老师傅接单攻略"
+      },
+      {
+        "href": "../services/services-dianhua-huizong.html",
+        "label": "纽约华人服务电话汇总：装修月嫂保洁驾校"
+      }
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "title": "美国简历怎么写？华人模板+避坑｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "美国简历怎么写才对？本文给华人求职者一份超实用指南：一页纸原则、不放照片和生日、用动词开头加数字量化成果，并逐一列出华人最常踩的8个简历大坑。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国简历怎么写？华人模板+避坑"
+    },
+    {
+      "property": "og:description",
+      "content": "美国简历怎么写才对？本文给华人求职者一份超实用指南：一页纸原则、不放照片和生日、用动词开头加数字量化成果，并逐一列出华人最常踩的8个简历大坑。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/jobs/jobs-jianli-moban.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/jobs/jobs-jianli-moban.html",
+  "category": {
+    "id": "jobs",
+    "label": "招聘指南",
+    "section": "纽约华人招聘"
+  },
+  "tag": "🔍 招聘",
+  "accent": "#1a73e8",
+  "heading": "美国简历怎么写？华人模板+避坑",
+  "description": "美国简历怎么写才对？本文给华人求职者一份超实用指南：一页纸原则、不放照片和生日、用动词开头加数字量化成果，并逐一列出华人最常踩的8个简历大坑。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "招聘指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-jianli-moban",
+    "ariaLabel": "进入纽约华人招聘",
+    "emoji": "🔍",
+    "title": "纽约华人招聘",
+    "sub": "点击即可进入查看OpenAA招聘信息"
+  },
+  "lead": "<p>把中文简历直译成英文投出去，基本等于石沉大海。<strong>美国简历有一套完全不同的游戏规则</strong>：一页纸、倒序、动词开头、数字说话。这篇按招聘官的阅读习惯，教你写出能过筛选的英文简历，并列出华人最常踩的坑。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "结构：一页纸，倒序，四个板块"
+    },
+    {
+      "t": "p",
+      "html": "标准美国简历（Resume）只有<strong>一页</strong>（10年以上经验者可两页），从上到下四个板块：<strong>1）联系方式</strong>：姓名、电话、邮箱、LinkedIn链接、所在城市（精确到城市即可，不用写完整地址）；<strong>2）Summary</strong>（2-3行）：一句话概括你是谁、几年经验、强项是什么；<strong>3）工作经历</strong>（倒序，最近的在最上面）；<strong>4）教育背景</strong>。技能（Skills）可单独列一块放底部。记住：<strong>招聘官平均只花6-10秒扫一份简历</strong>，信息密度和排版清晰度决定生死。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "写法：动词开头，数字说话"
+    },
+    {
+      "t": "p",
+      "html": "每条经历用<strong>强动词开头＋量化结果</strong>，这是美式简历的铁律。反面例子：“Responsible for restaurant daily operation”（空话）；正面例子：“Managed a 12-person team serving 300+ customers daily; reduced food waste by 15%”。常用动词：led, built, improved, increased, reduced, trained。哪怕是餐馆、仓库的经历，<strong>只要能量化（服务人数、出餐速度、差错率），就是有效经历</strong>。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "华人最常踩的8个坑"
+    },
+    {
+      "t": "p",
+      "html": "<strong>1）放照片</strong>：美式简历不放照片；<strong>2）写生日婚否政治面貌</strong>：一律不写；<strong>3）QQ/163邮箱</strong>：换Gmail；<strong>4）中式英语</strong>：四六级式表达删掉；<strong>5）简历上写期望薪资</strong>：不写；<strong>6）一张简历海投</strong>：每岗微调关键词；<strong>7）拼写错误</strong>：一个错就可能出局；<strong>8）“References available upon request”</strong>：废话，删。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "没经验的新人怎么写"
+    },
+    {
+      "t": "p",
+      "html": "刚毕业、转行、家庭主妇重返职场，工作经历单薄怎么办？<strong>把“经历”的外延放大</strong>：课程项目（course project）写进经历栏，注明用了什么技能、做出什么成果；志愿者、教会/社区活动中的组织工作也算；家里开餐馆帮忙管账？写成“Assisted in managing daily finance for a family restaurant”。关键是<strong>用雇主的语言翻译你的经历</strong>：带过娃＝multitasking和patience；摆过地摊＝sales和customer service。经历本身不分贵贱，分的是你会不会讲。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "简历和CV有什么区别？",
+          "a": "美国求职用Resume（一页，讲经历和成果）；CV是学术界用的（多页，列论文、项目）。投公司岗位交Resume，申学校、研究岗才用CV，别搞混。"
+        },
+        {
+          "q": "英文不好，简历找人代写靠谱吗？",
+          "a": "可以找人润色语言，但内容必须真实，面试会被追问简历上的每一条。淘宝代写的模板化痕迹很重，建议找在美国工作过的朋友帮忙改。"
+        },
+        {
+          "q": "要不要附求职信（Cover Letter）？",
+          "a": "网申时如果有“optional”的Cover Letter栏，建议写一封简短的：三段话——你是谁、为什么适合、为什么选这家公司。认真写的求职信能让你从海投大军里冒出来。"
+        },
+        {
+          "q": "简历上要写SSN吗？",
+          "a": "绝对不要。SSN只在入职填税表时给HR，简历上出现SSN是重大安全隐患。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.1point3acres.com/bbs/thread-1100995-1-1.html",
+          "label": "一亩三分地：留学生求职社区"
+        },
+        {
+          "href": "https://www.1point3acres.com/bbs/thread-1100995-1-1.html",
+          "label": "一亩三分地：留学生求职社区"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 招聘板块更多指南",
+    "links": [
+      {
+        "href": "jobs-huaren-zhaogong-qudao.html",
+        "label": "在美国华人找工作去哪找？5个靠谱渠道"
+      },
+      {
+        "href": "jobs-liuxuesheng-qiuzhi.html",
+        "label": "美国留学生怎么找工作？OPT全流程"
+      },
+      {
+        "href": "jobs-zhongcanguan-zhaogong.html",
+        "label": "纽约中餐馆招工信息去哪看？"
+      },
+      {
+        "href": "jobs-h1b-sponsor.html",
+        "label": "sponsor H1B的公司怎么找？3招"
+      },
+      {
+        "href": "jobs-jianzhi-xianjie.html",
+        "label": "在美国打现金工靠谱吗？风险必看"
+      },
+      {
+        "href": "jobs-mianshi-yingwen.html",
+        "label": "英文不好在美国怎么面试？技巧"
+      },
+      {
+        "href": "jobs-qiuzhi-pianju.html",
+        "label": "华人找工作防骗：8种求职骗局"
+      },
+      {
+        "href": "jobs-yuesao-shouru.html",
+        "label": "在美国做月嫂保姆收入多少？"
+      },
+      {
+        "href": "jobs-huaren-zhinan.html",
+        "label": "在美华人找工作全指南（2026版）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "title": "二手苹果产品在哪买靠谱？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "二手iPhone、MacBook哪里买最靠谱？对比Apple官翻、Best Buy开箱、Swappa和面交4个渠道，教你验机必查：iCloud锁、电池健康、序列号，避开翻新机陷阱。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "二手苹果产品在哪买靠谱？"
+    },
+    {
+      "property": "og:description",
+      "content": "二手iPhone、MacBook哪里买最靠谱？对比Apple官翻、Best Buy开箱、Swappa和面交4个渠道，教你验机必查：iCloud锁、电池健康、序列号，避开翻新机陷阱。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/marketplace/marketplace-ershou-pingguo.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/marketplace/marketplace-ershou-pingguo.html",
+  "category": {
+    "id": "marketplace",
+    "label": "二手市场指南",
+    "section": "纽约华人二手市场"
+  },
+  "tag": "🛒 二手",
+  "accent": "#ea580c",
+  "heading": "二手苹果产品在哪买靠谱？",
+  "description": "二手iPhone、MacBook哪里买最靠谱？对比Apple官翻、Best Buy开箱、Swappa和面交4个渠道，教你验机必查：iCloud锁、电池健康、序列号，避开翻新机陷阱。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "二手市场指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/marketplace?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=marketplace-ershou-pingguo",
+    "ariaLabel": "进入纽约华人二手市场",
+    "emoji": "🛒",
+    "title": "纽约华人二手市场",
+    "sub": "点击即可进入查看OpenAA二手信息"
+  },
+  "lead": "iPhone、MacBook、iPad在美国华人里硬通货属性拉满，二手市场常年活跃。但苹果产品水也深：iCloud锁变砖、有锁机当无锁卖、组装翻新机层出不穷。这篇对比4个靠谱渠道，再给你一份面交验机清单，照着查就不会被坑。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "最稳：Apple官翻（Refurbished）"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Apple官网的官翻机是二手天花板</strong>：官方检测、换全新外壳和电池、享一年保修，价格比全新低15%左右。缺点是型号不全、需要蹲。买MacBook、iPad优先看官翻，省心程度远超其他渠道，华人里口碑最好。官翻库存不稳定，看中了就下手，好型号经常上架几天就没了。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "次稳：Best Buy开箱和Swappa"
+    },
+    {
+      "t": "p",
+      "html": "Best Buy的<strong>open-box（开箱货）</strong>多是7天无理由退回的，成色接近全新，带短期保修，门店能当场验。<strong>Swappa</strong>是专门做二手数码的平台，强制要求卖家验证IMEI无锁、无欠费，比eBay的数码坑少得多，适合买iPhone。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "面交：在Facebook和微信群淘货"
+    },
+    {
+      "t": "p",
+      "html": "面交价格最低，但全靠自己验。<strong>只约白天公共场所</strong>，带朋友。iPhone重点查：设置里看\"电池健康\"（85%以上可接受）、登录自己的Apple ID确认无iCloud锁、打电话确认无锁版（问卖家要IMEI提前查）。<strong>价格低得离谱的（iPhone 15卖300美元）100%是骗局</strong>，直接pass。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "验机清单：6项必查"
+    },
+    {
+      "t": "p",
+      "html": "1）<strong>序列号</strong>：官网查保修状态；2）<strong>iCloud锁</strong>：抹掉后重新激活一遍；3）<strong>电池健康</strong>（iPhone）/循环次数（MacBook）；4）<strong>面容/指纹</strong>是否灵敏；5）<strong>屏幕</strong>：纯白纯黑图看坏点；6）<strong>摄像头、麦克风、扬声器</strong>逐个试。MacBook还要查键盘每个键和转轴松紧。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "这些坑千万别踩"
+    },
+    {
+      "t": "p",
+      "html": "<strong>ID贷机</strong>：用你的Apple ID分期买机再低价收走，机子被锁、贷款在你名下——天上不会掉馅饼。<strong>有锁机</strong>（carrier locked）只能用特定运营商，买前问清。<strong>远离\"先款后货\"</strong>，数码产品面交是铁律。微信群里的\"批发全新iPhone\"广告，基本都是骗局或走私货。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "官翻机和全新差很多吗？",
+          "a": "不大。官翻换全新外壳电池，经过完整检测，保修和全新一样一年。唯一区别是包装是牛皮纸盒，性价比很高。"
+        },
+        {
+          "q": "iCloud有锁的机器能买吗？",
+          "a": "不能。有iCloud锁=砖头，解不开。面交时一定当场抹掉设备、用自己的ID激活验证一遍再付款。"
+        },
+        {
+          "q": "二手iPhone电池健康多少算好？",
+          "a": "90%以上算优秀，85-90%正常可用，85%以下建议砍价或放弃（换电池官方要几十到上百美元）。"
+        },
+        {
+          "q": "Swappa手续费多少？",
+          "a": "卖家付手续费，买家一般不额外付。具体费率以Swappa官网为准，下单前看清总价。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.apple.com/shop/refurbished",
+          "label": "Apple Certified Refurbished（官方）"
+        },
+        {
+          "href": "https://www.ftc.gov/",
+          "label": "FTC: 防范网购诈骗（官方）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛒 二手板块更多指南",
+    "links": [
+      {
+        "href": "marketplace-ershou-jiaju.html",
+        "label": "在美国买二手家具去哪？5个渠道"
+      },
+      {
+        "href": "marketplace-facebook-jiaocheng.html",
+        "label": "Facebook Marketplace怎么用？华人教程"
+      },
+      {
+        "href": "marketplace-wechat-fangpian.html",
+        "label": "微信群二手交易怎么防骗？"
+      },
+      {
+        "href": "marketplace-ershou-che.html",
+        "label": "在美国买二手车注意事项（华人版）"
+      },
+      {
+        "href": "marketplace-banqian-chuli.html",
+        "label": "搬家旧家具怎么处理？5个办法"
+      },
+      {
+        "href": "marketplace-ershou-dianqi.html",
+        "label": "在美国买二手电器靠谱吗？检查清单"
+      },
+      {
+        "href": "marketplace-mai-xianzhi.html",
+        "label": "在美国卖闲置去哪卖最快？"
+      },
+      {
+        "href": "marketplace-chuangshi-jiancha.html",
+        "label": "二手床垫沙发怎么检查床虱？"
+      },
+      {
+        "href": "marketplace-huaren-zhinan.html",
+        "label": "在美华人二手买卖全指南（2026版）"
+      }
+    ]
+  }
+}

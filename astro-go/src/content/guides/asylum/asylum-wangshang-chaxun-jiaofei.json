@@ -1,0 +1,414 @@
+{
+  "title": "庇护年费网上查询+付款实操：A Number和收据号填写中文图解｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "庇护年费怎么在网上查、怎么交？手把手教程：A Number和I-589收据号在哪找、USCIS官方查询页面填写步骤、银行账户和信用卡两种付款方式、付款成功后保存清单。2026年费$105中文实操指南。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "庇护年费网上查询+付款实操：A Number和收据号填写中文图解"
+    },
+    {
+      "property": "og:description",
+      "content": "庇护年费怎么在网上查、怎么交？手把手教程：A Number和I-589收据号在哪找、USCIS官方查询页面填写步骤、银行账户和信用卡两种付款方式、付款成功后保存清单。2026年费$105中文实操指南。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/asylum/asylum-wangshang-chaxun-jiaofei.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/asylum/asylum-wangshang-chaxun-jiaofei.html",
+  "category": {
+    "id": "asylum",
+    "label": "移民与庇护指南",
+    "section": "庇护年费"
+  },
+  "tag": "🛂 庇护年费",
+  "accent": "#0d9488",
+  "heading": "庇护年费网上查询+付款实操：A Number和收据号填写中文图解",
+  "description": "庇护年费怎么在网上查、怎么交？手把手教程：A Number和I-589收据号在哪找、USCIS官方查询页面填写步骤、银行账户和信用卡两种付款方式、付款成功后保存清单。2026年费$105中文实操指南。",
+  "publishedAt": "2026-10-17",
+  "updatedAt": "2026-10-17",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "移民与庇护指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=asylum-wangshang-chaxun-jiaofei",
+    "ariaLabel": "庇护年费查询缴费教程",
+    "emoji": "🛂",
+    "title": "庇护年费查询缴费",
+    "sub": "查看OpenAA中文教程"
+  },
+  "lead": "<p>2026年2月2日USCIS恢复收取庇护年费（Annual Asylum Fee）后，很多华人朋友最关心的问题就是：<strong>我到底要不要交？去哪查？怎么交？</strong>好消息是，现在不用干等律师通知，你自己就能上网查、自己就能付款。</p><p>这篇是手把手实操教程：从准备A Number和收据号，到进入USCIS官方页面一步步填写，再到两种付款方式和付款后的保存清单，每一步都讲清楚。照着做，十几分钟就能搞定。</p>",
+  "blocks": [
+    {
+      "t": "note",
+      "html": "📢 <strong>费用更新（2026年10月）：</strong>FY2027 庇护年费已调整为 <strong>$105</strong>（FY2026 为 $102）。<strong>生效日：</strong>EOIR（法庭）侧自 2026年10月1日起适用；USCIS 侧适用于 2026年10月16日及之后邮戳的付款。本文金额均按现行 $105 表述。缴费时请以付款当日门户显示金额为准。"
+    },
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "动手前，先准备这两样东西"
+    },
+    {
+      "t": "p",
+      "html": "USCIS的查询页面只认两样信息，缺一不可："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>A Number（A号码）</strong>：格式是字母A加9位数字，例如A123456789。这是移民局给你的终身编号，一个人只有一个。",
+        "<strong>I-589收据号（Receipt Number）</strong>：格式是3个英文字母加10位数字，例如IOE0912345678。注意：这里要的是<strong>庇护申请I-589的收据号</strong>，不是工卡（I-765）或其他申请的。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "这两样东西一般能在以下地方找到："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "I-797收据通知（递交I-589后USCIS寄给你的那张）；",
+        "律师楼发给你的案件文件或邮件；",
+        "USCIS online account里的案件列表；",
+        "以前的缴费记录或通知截图。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>实操建议</strong>：把A Number和收据号抄在一张纸上放手边，填写时对照着输。A Number里的字母O和数字0、字母I和数字1最容易看错，输错一次就得重来。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "认准USCIS官方页面，别走错门"
+    },
+    {
+      "t": "p",
+      "html": "USCIS官方的年费查询和缴费页面是："
+    },
+    {
+      "t": "p",
+      "html": "⚠️ <strong>先确认你的案子在哪：</strong>本篇讲的是 <strong>USCIS 庇护办公室</strong>的案子，走 USCIS 在线缴费系统。如果你的案子在<strong>移民法庭（EOIR）</strong>，缴费走 <a href=\"https://epay.eoir.justice.gov/\" target=\"_blank\" rel=\"noopener\">EOIR 付款门户</a>，以法官命令和法庭通知为准，不要用 USCIS 的问卷页面。"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "p",
+      "html": "<a href=\"https://my.uscis.gov/accounts/annual-asylum-fee/questionnaire\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0d9488;color:#fff!important;font-weight:800;font-size:17px;padding:14px 34px;border-radius:12px;text-decoration:none;box-shadow:0 4px 14px rgba(13,148,136,.35);\">🖱️ 点击进入 USCIS 官方缴费入口 →</a>"
+    },
+    {
+      "t": "p",
+      "html": "认准 my.uscis.gov 官方域名，不要点陌生短信里的链接"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "p",
+      "html": "几点必须注意："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "直接在浏览器地址栏输入网址，或从USCIS官网（uscis.gov）导航进去；",
+        "<strong>不要点短信、微信、邮件里的陌生链接</strong>——已经出现冒充USCIS催缴年费的诈骗，点进去填了A Number等于把身份信息送人；",
+        "页面是英文的，别慌，下面每一步都有中文说明；",
+        "建议用电脑操作，手机小屏幕容易填错行。"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "第一步：填写A Number和收据号"
+    },
+    {
+      "t": "p",
+      "html": "进入页面后，系统会先让你回答几个问题、填写身份信息，核心就是两项："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>A-Number</strong>：照抄你的A号码，字母A大写，后面9位数字，不要加空格或横线；",
+        "<strong>Receipt Number</strong>：填I-589的收据号，3个字母加10位数字，同样不要加空格。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "填完点继续（Continue/Submit）。系统会去后台核对你的案件："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "信息对上了 → 进入下一步，显示你的缴费状态；",
+        "信息对不上 → 提示错误，一般是号码抄错了，回去逐字核对；",
+        "反复报错 → 先别硬试，把I-797原件找出来重新核对，或问律师确认收据号。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>实操建议</strong>：如果手头有好几个收据号（比如I-589和I-765的），先确认哪个是I-589的。看I-797上写的申请类型是不是\"I-589\"，别填错。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "怎么看查询结果：要交，还是不用交"
+    },
+    {
+      "t": "p",
+      "html": "验证通过后，页面会告诉你当前状态，一般是两种："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>显示需要缴费</strong>：会列出金额（FY2026是<strong>$105</strong>）和付款按钮，点进去就是付款流程；",
+        "<strong>显示暂不需要付款</strong>：说明系统里你的案子还没到缴费节点——可能是pending还不满一年，或者本年度已经交过。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "注意两点："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "这次查到\"不需要\"，不代表以后都不用交。年费是<strong>每年</strong>收一次，案子pending满一年、进入新的年度周期就可能产生新的缴费要求，建议每隔几个月查一次；",
+        "USCIS也会寄纸质缴费通知，但地址搬家没更新的话可能收不到。自己定期上网查是最保险的。"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "付款方式一：银行账户（ACH转账）"
+    },
+    {
+      "t": "p",
+      "html": "如果页面显示需要缴费，点付款后一般有两个选项。第一种是用美国银行账户直接扣款："
+    },
+    {
+      "t": "p",
+      "html": "需要填写："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>Routing Number</strong>（银行路由号，9位数字，在支票左下角或网银里查）；",
+        "<strong>Account Number</strong>（银行账号）；",
+        "<strong>账户姓名</strong>（和银行开户名一致）；",
+        "账户类型：Checking（支票账户）或Savings（储蓄账户）。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "优点是不收手续费。注意："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "确保账户余额足够。$105虽不多，但余额不足导致扣款失败可能产生银行罚金，还耽误30天期限；",
+        "填完核对一遍再提交，路由号错一位钱就可能扣错账户。"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s6",
+      "text": "付款方式二：借记卡/信用卡"
+    },
+    {
+      "t": "p",
+      "html": "第二种是直接刷卡，Visa、Mastercard等一般都支持："
+    },
+    {
+      "t": "p",
+      "html": "需要填写："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>卡号</strong>；",
+        "<strong>有效期</strong>（月/年）；",
+        "<strong>安全码</strong>（卡背面签名条旁3位数字）；",
+        "<strong>账单地址</strong>（Billing Address，必须和银行预留地址一致，否则可能被拒）。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "注意事项："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "用<strong>自己的卡</strong>最稳妥；借用别人的卡要确保卡主知情，避免银行风控拦截；",
+        "提交前勾选确认框（一般是声明信息真实），然后点提交。"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s7",
+      "text": "付款成功后：这几样一定要保存"
+    },
+    {
+      "t": "p",
+      "html": "付款成功页面一般会显示类似 <strong>\"You successfully submitted your Annual Asylum Fee\"</strong> 的确认信息。别急着关页面，先做这几件事："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>立即截图</strong>：把确认页面完整截下来，包括确认号（Confirmation Number）；",
+        "<strong>保存确认邮件</strong>：USCIS一般会发邮件，存档别删；",
+        "<strong>记下交易时间</strong>：万一30天期限有争议，付款时间是证据；",
+        "<strong>发给律师一份</strong>：截图发给律师楼，让他们在案卷里备注已缴，避免重复催缴；",
+        "<strong>自己建个文件夹</strong>：每年一张截图存好，年费是每年交的，别和明年的搞混。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "如果页面没跳转成功、但钱已经扣了：先查银行账单确认扣款，保留扣款记录，然后联系USCIS客服或让律师跟进，<strong>不要重复付款</strong>。"
+    },
+    {
+      "t": "h2",
+      "id": "s8",
+      "text": "查不到结果/页面报错怎么办"
+    },
+    {
+      "t": "p",
+      "html": "常见问题和解决办法："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>\"信息不匹配\"报错</strong>：99%是号码抄错。对照I-797原件逐字核对，注意字母O/数字0、字母I/数字1；",
+        "<strong>用的收据号不对</strong>：确认是I-589的收据号，不是I-765（工卡）或其他申请的；",
+        "<strong>页面打不开或加载慢</strong>：换个浏览器（Chrome/Safari）试试，清缓存；USCIS网站偶尔维护，换个时间再试；",
+        "<strong>刚满一年，系统还没更新</strong>：缴费节点按USCIS系统里的记录来，pending刚满一年可能还没生成缴费要求，过几周再查；",
+        "<strong>实在搞不定</strong>：把A Number和收据号准备好，打USCIS客服电话或找律师协助——至少你已经知道要查什么，不会被动等待。"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s9",
+      "text": "最后提醒：只走官网，谨防诈骗"
+    },
+    {
+      "t": "p",
+      "html": "年费一出来，骗子就跟上了。记住三条铁律："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>USCIS不会用短信或微信催你交年费</strong>，更不会发链接让你点；",
+        "缴费只在 <strong>my.uscis.gov</strong> 官方域名下操作，看到其他域名一律关掉；",
+        "A Number和收据号是你的核心身份信息，不要发给陌生人、不要填在来路不明的网站上。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "政策、金额、页面都可能变，最终以USCIS官方通知和你的律师意见为准。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "没有A Number怎么办？",
+          "a": "只要递交过I-589，USCIS就会给你一个A Number，印在I-797收据上。如果实在找不到，打USCIS客服电话（准备好身份信息验证）或问你的律师，律师楼案卷里一定有。"
+        },
+        {
+          "q": "收据号找不到了怎么办？",
+          "a": "先翻I-797原件、律师邮件和USCIS online account。如果都没有，让律师从系统里查。注意别把I-765（工卡）或其他申请的收据号当成I-589的填进去，填错查不出结果。"
+        },
+        {
+          "q": "这次查到\"不需要缴费\"，是不是以后都不用交了？",
+          "a": "不是。年费是每年收一次的，只要I-589还pending、满一年的条件触发，就可能产生新的缴费要求。建议每隔几个月自己查一次，别只等通知，地址搬家更要及时更新。"
+        },
+        {
+          "q": "可以用别人的银行卡或信用卡付款吗？",
+          "a": "技术上可以，但建议用自己的。借用他人卡片要确保卡主知情同意，账单地址必须和银行预留一致，否则付款可能被拒。用自己的卡也方便日后对账和留证据。"
+        },
+        {
+          "q": "付款时页面卡住了，不确定钱扣了没有，怎么办？",
+          "a": "先查银行或信用卡账单确认是否扣款，保留扣款记录。扣了就别重复付，截图保存并联系USCIS客服或让律师跟进确认；没扣就重新走一遍流程。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://my.uscis.gov/accounts/annual-asylum-fee/questionnaire",
+          "label": "USCIS官方年费查询与缴费页面"
+        },
+        {
+          "href": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide",
+          "label": "OpenAA：USCIS庇护年费查询缴费中文教程"
+        },
+        {
+          "href": "https://www.visaverge.com/immigration/uscis-announces-fy-2026-inflation-adjusted-hr-1-immigration-fees/",
+          "label": "VisaVerge：FY2026通胀调整后的H.R.1移民费用"
+        },
+        {
+          "href": "https://LawOfficeImmigration.com/blog/asylum-application-fee-102-dollars.html",
+          "label": "Modern Law Group：2026庇护年费$102详解"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛂 庇护年费板块更多指南",
+    "links": [
+      {
+        "href": "asylum-nianfei-zhinan.html",
+        "label": "2026美国庇护年费全指南"
+      },
+      {
+        "href": "asylum-30tian-qixian.html",
+        "label": "庇护年费30天期限：错过会怎样？"
+      },
+      {
+        "href": "asylum-fangpian.html",
+        "label": "庇护年费防骗指南"
+      },
+      {
+        "href": "asylum-shei-xuyao-jiao.html",
+        "label": "庇护年费谁要交、谁不用交？判定标准"
+      }
+    ]
+  }
+}

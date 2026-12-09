@@ -1,0 +1,200 @@
+{
+  "title": "在美国卖闲置去哪卖最快？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "搬家回国，闲置怎么快速变现？对比5个渠道：Facebook Marketplace、OfferUp、eBay、华人微信群、Craigslist，告诉你哪个最快、哪个价格最好，附定价拍照技巧。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国卖闲置去哪卖最快？"
+    },
+    {
+      "property": "og:description",
+      "content": "搬家回国，闲置怎么快速变现？对比5个渠道：Facebook Marketplace、OfferUp、eBay、华人微信群、Craigslist，告诉你哪个最快、哪个价格最好，附定价拍照技巧。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/marketplace/marketplace-mai-xianzhi.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/marketplace/marketplace-mai-xianzhi.html",
+  "category": {
+    "id": "marketplace",
+    "label": "二手市场指南",
+    "section": "纽约华人二手市场"
+  },
+  "tag": "🛒 二手",
+  "accent": "#ea580c",
+  "heading": "在美国卖闲置去哪卖最快？",
+  "description": "搬家回国，闲置怎么快速变现？对比5个渠道：Facebook Marketplace、OfferUp、eBay、华人微信群、Craigslist，告诉你哪个最快、哪个价格最好，附定价拍照技巧。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "二手市场指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/marketplace?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=marketplace-mai-xianzhi",
+    "ariaLabel": "进入纽约华人二手市场",
+    "emoji": "🛒",
+    "title": "纽约华人二手市场",
+    "sub": "点击即可进入查看OpenAA二手信息"
+  },
+  "lead": "毕业回国、搬家换城，家里一堆\"食之无味弃之可惜\"的闲置：家具、电器、衣服、书。扔了心疼，带走又贵。其实选对渠道，一周内清掉大半不是梦。这篇对比5个主流渠道的速度和价格，帮你又快又好地回血。看完这篇，着手清，清得又快又好。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "最快：Facebook Marketplace + 华人微信群"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Facebook Marketplace是综合最快</strong>：流量大、同城面交、当天成交很常见，家具家电挂上去一两天就有人问。<strong>华人微信群在华人区更快</strong>：中文沟通零障碍，婴儿用品、厨房电器、小家电在群里流转极快。急着清仓的人，两个渠道同步发，效果翻倍。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "价格最好：eBay（适合小件邮寄）"
+    },
+    {
+      "t": "p",
+      "html": "单价高、体积小的东西（相机镜头、游戏机、品牌包）<strong>eBay能卖出最高价</strong>，因为面向全美买家竞价。但要扣约13%的手续费，还要自己打包邮寄，<strong>只适合100美元以上的小件</strong>。记得算好运费再定价，别倒贴。拍照走自然光、多角度，eBay买家看不到实物，照片就是你的信用背书。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "老牌但慢：Craigslist和OfferUp"
+    },
+    {
+      "t": "p",
+      "html": "Craigslist免费、OfferUp体验好，但流量都不如Facebook了，适合作为<strong>补充渠道同步发布</strong>，多一份曝光。Craigslist的\"free stuff\"区反向操作也行：免费送比低价卖更快，适合最后清仓阶段。发布内容直接复制Facebook那份，改个标题就行，多花五分钟多一份成交希望。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "定价技巧：快比贵重要"
+    },
+    {
+      "t": "p",
+      "html": "定价看时间：<strong>不着急按市场价，着急就打7折，最后一周直接半价或免费送</strong>。标题加\"moving sale\"（搬家甩卖）流量明显高。捆绑卖（\"厨房用品打包50美元\"）比单件好卖得多。记住：搬不走的东西，最后都是负资产——还要花钱请人清运。降价时顺手刷新一下发布时间，listing会重新排到前面，曝光又多一轮。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "拍照和描述：决定成交速度"
+    },
+    {
+      "t": "p",
+      "html": "<strong>自然光、多角度、瑕疵单独拍</strong>，这是二手listing的铁律。描述写清品牌、尺寸、使用时长、取货方式，中英双语标题覆盖最广（\"IKEA书架 bookshelf\"）。买家问\"还在吗\"要秒回，<strong>回复速度直接决定成交率</strong>，谁先付款卖给谁，别为口头预定留货。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "多久能卖掉？",
+          "a": "定价合理的话，Facebook Marketplace上家具家电通常1-3天成交。超过一周没人问，说明定价高了或照片太差，降价10%再试。"
+        },
+        {
+          "q": "衣服旧书卖得掉吗？",
+          "a": "难。旧衣服直接捐Goodwill更快；教材书可以试试学校论坛或Amazon卖二手书。别在这些小件上耗太多时间。"
+        },
+        {
+          "q": "卖东西要报税吗？",
+          "a": "个人偶尔卖二手闲置、卖价低于买入价的，一般不算应税收入。但如果是频繁倒卖赚差价，可能被视为经营收入，具体以IRS规定为准，不确定就咨询会计师。"
+        },
+        {
+          "q": "回国前最后一周还没卖完怎么办？",
+          "a": "转免费送：Craigslist free区、微信群发\"免费自取\"，基本当天清掉。最后实在没人要的，预约bulk pickup或花钱请junk removal，别留给房东扣押金。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.facebook.com/business/help/358970040838616?locale=en_US",
+          "label": "Facebook Commerce Policies（官方）"
+        },
+        {
+          "href": "https://www.irs.gov",
+          "label": "IRS: 个人物品出售税务说明（官方）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛒 二手板块更多指南",
+    "links": [
+      {
+        "href": "marketplace-ershou-jiaju.html",
+        "label": "在美国买二手家具去哪？5个渠道"
+      },
+      {
+        "href": "marketplace-facebook-jiaocheng.html",
+        "label": "Facebook Marketplace怎么用？华人教程"
+      },
+      {
+        "href": "marketplace-wechat-fangpian.html",
+        "label": "微信群二手交易怎么防骗？"
+      },
+      {
+        "href": "marketplace-ershou-che.html",
+        "label": "在美国买二手车注意事项（华人版）"
+      },
+      {
+        "href": "marketplace-banqian-chuli.html",
+        "label": "搬家旧家具怎么处理？5个办法"
+      },
+      {
+        "href": "marketplace-ershou-dianqi.html",
+        "label": "在美国买二手电器靠谱吗？检查清单"
+      },
+      {
+        "href": "marketplace-chuangshi-jiancha.html",
+        "label": "二手床垫沙发怎么检查床虱？"
+      },
+      {
+        "href": "marketplace-ershou-pingguo.html",
+        "label": "二手苹果产品在哪买靠谱？"
+      },
+      {
+        "href": "marketplace-huaren-zhinan.html",
+        "label": "在美华人二手买卖全指南（2026版）"
+      }
+    ]
+  }
+}

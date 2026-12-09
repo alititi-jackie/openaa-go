@@ -1,0 +1,286 @@
+{
+  "title": "庇护年费防骗：假冒USCIS缴费短信和钓鱼网站识别｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "庇护年费骗局识别：假冒USCIS短信恐吓“不交就递解”、仿冒缴费网站盗刷。5个钓鱼识别硬指标+唯一正确缴费通道+被骗止损清单。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "庇护年费防骗：假冒USCIS缴费短信和钓鱼网站识别"
+    },
+    {
+      "property": "og:description",
+      "content": "庇护年费骗局识别：假冒USCIS短信恐吓“不交就递解”、仿冒缴费网站盗刷。5个钓鱼识别硬指标+唯一正确缴费通道+被骗止损清单。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/asylum/asylum-fangpian.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/asylum/asylum-fangpian.html",
+  "category": {
+    "id": "asylum",
+    "label": "移民与庇护指南",
+    "section": "庇护年费"
+  },
+  "tag": "🛂 庇护年费",
+  "accent": "#0d9488",
+  "heading": "庇护年费防骗：假冒USCIS缴费短信和钓鱼网站识别",
+  "description": "庇护年费骗局识别：假冒USCIS短信恐吓“不交就递解”、仿冒缴费网站盗刷。5个钓鱼识别硬指标+唯一正确缴费通道+被骗止损清单。",
+  "publishedAt": "2026-10-17",
+  "updatedAt": "2026-10-17",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "移民与庇护指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=asylum-fangpian",
+    "ariaLabel": "庇护年费查询缴费教程",
+    "emoji": "🛂",
+    "title": "庇护年费查询缴费",
+    "sub": "查看OpenAA中文教程"
+  },
+  "lead": "<p>年费$105刚开收，骗子比律师跑得还快。华人社区已经有人收到这样的短信：“USCIS最后通知：48小时内不缴庇护年费，案件自动作废并启动递解程序”，后面跟一个缴费链接。点进去，页面做得跟USCIS官网一模一样，银行卡信息一填，钱就没了，案子还耽误了。</p><p>这篇是救命篇，不讲虚的：骗子正在用的话术、<strong>5个一眼识破钓鱼的硬指标</strong>、唯一正确的缴费通道、收到可疑短信怎么办、真被骗了怎么止损。先记住一句话：<strong>USCIS永远不会用短信向你要银行卡密码。</strong></p>",
+  "blocks": [
+    {
+      "t": "note",
+      "html": "📢 <strong>费用更新（2026年10月）：</strong>FY2027 庇护年费已调整为 <strong>$105</strong>（FY2026 为 $102）。<strong>生效日：</strong>EOIR（法庭）侧自 2026年10月1日起适用；USCIS 侧适用于 2026年10月16日及之后邮戳的付款。本文金额均按现行 $105 表述。缴费时请以付款当日门户显示金额为准。"
+    },
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "骗子的话术：已经发生的"
+    },
+    {
+      "t": "p",
+      "html": "针对庇护年费的骗局已经不是“可能”，而是“正在发生”。骗子吃准了三点：华人英文不好、对移民局有天然恐惧、$105金额不大让人放松警惕。目前社区里出现的三套话术："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>“最后期限”恐吓：</strong>“48小时内不缴年费，案件自动作废并启动递解程序。”——注意，真正的USCIS通知给的是<strong>30天期限</strong>，从不用“48小时”这种倒计时恐吓你；",
+        "<strong>仿冒域名：</strong>my-uscis-gov-pay.com、uscis-annualfee.com之类，页面把USCIS官网抄得一模一样，连logo都不差。域名差一个字母，钱就进了骗子口袋；",
+        "<strong>中文“客服”电话：</strong>一口普通话，能报出你的名字甚至A号码（个人信息泄露后骗子买得到），让你“在电话里直接报银行卡号完成缴费”。记住：<strong>USCIS官方没有中文客服主动打电话催你缴费</strong>。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "看穿一点：<strong>恐惧是骗子唯一的工具</strong>。USCIS的真实通知是公事公办的信件，从不靠恐吓让你掏钱。越是让你害怕、越是催你“马上”，越是假的。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "5个硬指标，一眼识破钓鱼"
+    },
+    {
+      "t": "p",
+      "html": "记住这5条，任何一条中了，直接判定为骗局，不用犹豫："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>1. 看域名，一个字母都不能差。</strong>真正的缴费页面只有 <strong>my.uscis.gov</strong> 这一个域名。缴费前看浏览器地址栏，逐字母核对。多一个横杠、换一个后缀、前面加奇怪前缀的，全是假的；",
+        "<strong>2. “48小时”“立即否则递解”=骗子。</strong>USCIS正式通知的缴费期限是<strong>30天</strong>，白纸黑字写在通知上。凡是用倒计时、“最后通牒”口吻催你的，都是钓鱼；",
+        "<strong>3. 短信里带缴费链接=骗子。</strong>USCIS<strong>不会</strong>发短信带链接让你点进去缴费。凡是短信、邮件、微信群里的“缴费链接”，一律别点；",
+        "<strong>4. 索要银行卡密码/CVV/完整SSN=骗子。</strong>真官网缴费只需要 <strong>A Number + I-589收据号</strong> 来查询，付款时才填卡信息——而且只在官网填，绝不在短信或电话里报；",
+        "<strong>5. 中文电话催缴费=骗子。</strong>USCIS没有中文客服主动外呼催缴。接到自称“移民局”、说中文、让你报卡号的电话，直接挂断。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "一句话总结：<strong>真的不催，催的都是假的。</strong>"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "正确缴费只有一条路"
+    },
+    {
+      "t": "p",
+      "html": "正确缴费只有一条路，没有“快速通道”，没有“内部链接”，没有“律师专用页面”："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>网址：</strong>https://my.uscis.gov/accounts/annual-asylum-fee/questionnaire ——<strong>自己手动输入</strong>进浏览器，不要点任何短信、邮件、微信群里的链接；",
+        "<strong>查询需要：</strong>A Number（A开头的移民号码）+ I-589收据号（三个字母+10位数字）；",
+        "<strong>付款方式：</strong>银行账户（routing + account number）或借记卡/信用卡；",
+        "<strong>付款后：</strong>页面会显示成功确认，<strong>立即截图保存</strong>，发给你的律师归档，同时留好付款邮件。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "凡是有人跟你说“这个链接缴费更快”“我这有内部通道”，无论他是朋友、老乡还是“律师助理”，一律拒绝。$105走官网5分钟搞定，不值得冒任何风险。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "收到可疑短信/电话，三步处理"
+    },
+    {
+      "t": "p",
+      "html": "收到可疑短信或电话，别慌，按这三步做："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>第一步：不点、不回、不报。</strong>短信直接删除，电话直接挂断。不要回复“退订”，不要跟对方多说一句话——回复只会告诉骗子这个号码是活的；",
+        "<strong>第二步：自己上官网查。</strong>手动输入官网网址，用A Number查自己到底要不要缴费、欠不欠费。<strong>骗子说你欠费≠你真欠费</strong>，以官网查询结果为准；",
+        "<strong>第三步：告诉律师，提醒亲友。</strong>把可疑短信截图发给你的律师确认。同时提醒家人朋友——这种骗局是群发的，你收到了，身边人很可能也收到了。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "记住顺序：<strong>先断联，再核实，后扩散提醒。</strong>不要反过来先去跟骗子理论。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "真被骗了：止损清单"
+    },
+    {
+      "t": "p",
+      "html": "如果已经填了银行卡信息或转了账，按这个顺序做，越快越好，每一分钟都算数："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>1. 立刻打银行电话：</strong>要求止付/冻结账户、换卡，对已扣款申请chargeback（拒付）。告诉银行这是诈骗盗刷，银行有专门流程；",
+        "<strong>2. FTC举报：</strong>上 <strong>ReportFraud.ftc.gov</strong>（联邦贸易委员会）提交举报。这是联邦层面的诈骗举报入口，留档很重要；",
+        "<strong>3. 报警：</strong>去当地警局报案，拿到报案号（report number）。银行做chargeback、后续维权都可能要这个号；",
+        "<strong>4. 通知你的律师：</strong>确认案件状态没有受影响。骗子拿到了你的A Number和收据号，理论上可能冒用你的身份干别的，让律师帮你盯着；",
+        "<strong>5. 冻信用：</strong>如果泄露了完整SSN，去三大信用局（Equifax、Experian、TransUnion）冻结信用报告，防止骗子拿你的身份开卡贷款。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "最后说一句：<strong>被骗不丢人，拖着不处理才要命。</strong>骗子专挑怕事、不敢声张的人下手。你越快行动，钱追回来的希望越大。"
+    },
+    {
+      "t": "p",
+      "html": "补充两点：<strong>保留所有证据</strong>——假网站的截图、短信原文、通话记录、银行流水，全部存好，FTC举报和报警都要用；<strong>别自己扛</strong>，第一时间告诉家人和律师，骗子最怕的就是受害者声张，因为声张意味着更多人识破。"
+    },
+    {
+      "t": "h2",
+      "id": "s6",
+      "text": "微信群和朋友圈的骗局变体"
+    },
+    {
+      "t": "p",
+      "html": "除了短信和电话，骗子在华人微信群和朋友圈里还有三套变体，迷惑性更强："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>“律师助理”私聊：</strong>有人加你微信，自称是某律师楼的助理，说“律师太忙，我帮你代缴年费，你把A号码和卡号发我”。<strong>正规律师楼绝不会在微信里收你的银行卡号</strong>。要缴费，律师也是让你自己上官网或去办公室刷卡；",
+        "<strong>“代缴服务”收费：</strong>“代缴庇护年费，手续费$30，包成功。”——$105的官费他收你$132，钱进了他口袋，你的案子他根本没管。更黑的是，他拿你的A号码和收据号去真官网查你的案件信息，转手卖掉；",
+        "<strong>朋友圈“成功截图”：</strong>有人晒“已帮20+老乡缴完年费”的付款截图，配文“需要的私聊”。截图可以P，人数可以编，目的只有一个：钓你私聊要你的个人信息。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "三条铁律：<strong>不在微信里给任何人银行卡信息；不找“代缴”；不信朋友圈截图。</strong>缴费这件事，经手的人越少越安全——最好只有你自己和官网。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "短信里的链接点进去跟USCIS官网一模一样，是真的吗？",
+          "a": "假的。页面做得像不代表是真的，骗子整站照抄只需几分钟。只看域名：只有 my.uscis.gov 是真的。USCIS也从不用短信发缴费链接。"
+        },
+        {
+          "q": "对方能报出我的名字和A号码，难道不是移民局？",
+          "a": "不是。个人信息泄露很普遍，骗子花钱就能买到。真正的USCIS绝不会打电话让你在电话里报银行卡号，能报出你信息还要你报卡号的，100%是骗子。"
+        },
+        {
+          "q": "我已经在假网站填了银行卡信息，怎么办？",
+          "a": "立刻打银行电话止付、冻结、换卡，对已扣款申请chargeback。然后去ReportFraud.ftc.gov举报、报警拿报案号、通知你的律师。动作越快，钱追回的希望越大。"
+        },
+        {
+          "q": "微信群里有人发“内部缴费链接”，说更快更便宜，能用吗？",
+          "a": "不能。年费金额是法定的$105，不存在“更便宜”；缴费只有官网一条路，不存在“内部链接”。群里发的链接一律别点。"
+        },
+        {
+          "q": "USCIS真的会发短信通知我缴年费吗？",
+          "a": "不会。USCIS的正式通知是纸质信件或官网系统通知，期限是30天。凡是短信里催你“马上缴费、否则递解”的，都是诈骗短信，直接删除。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://my.uscis.gov/accounts/annual-asylum-fee/questionnaire",
+          "label": "USCIS年费官方缴费页面"
+        },
+        {
+          "href": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide",
+          "label": "OpenAA庇护年费查询缴费教程"
+        },
+        {
+          "href": "https://www.visaverge.com/news/dhs-links-annual-asylum-fee-to-form-i-589-rejection-and-employment-authorization-risk/",
+          "label": "DHS年费新规与欠缴后果"
+        },
+        {
+          "href": "https://brookslawfirm.com/blog/uscis-pauses-annual-asylum-fee/",
+          "label": "年费暂停与恢复时间线"
+        },
+        {
+          "href": "https://consumer.ftc.gov/articles/mystery-shopping-scams",
+          "label": "FTC防诈骗指南"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛂 庇护年费板块更多指南",
+    "links": [
+      {
+        "href": "asylum-nianfei-zhinan.html",
+        "label": "2026美国庇护年费全指南"
+      },
+      {
+        "href": "asylum-wangshang-chaxun-jiaofei.html",
+        "label": "庇护年费网上查询+付款实操图解"
+      },
+      {
+        "href": "asylum-30tian-qixian.html",
+        "label": "庇护年费30天期限：错过会怎样？"
+      }
+    ]
+  }
+}

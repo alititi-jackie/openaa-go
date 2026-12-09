@@ -1,0 +1,187 @@
+{
+  "title": "遇到租霸怎么办？房东应对指南｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "租客欠租不搬、恶意拖欠，华人房东怎么办？本文讲合法应对全流程：书面催缴、走住房法庭、千万别自行换锁断水电（违法），以及如何预防租霸。仅供参考，具体请咨询律师。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "遇到租霸怎么办？房东应对指南"
+    },
+    {
+      "property": "og:description",
+      "content": "租客欠租不搬、恶意拖欠，华人房东怎么办？本文讲合法应对全流程：书面催缴、走住房法庭、千万别自行换锁断水电（违法），以及如何预防租霸。仅供参考，具体请咨询律师。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/housing/housing-zuba-chuli.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/housing/housing-zuba-chuli.html",
+  "category": {
+    "id": "housing",
+    "label": "房屋指南",
+    "section": "纽约租房房屋信息"
+  },
+  "tag": "🏠 房屋",
+  "accent": "#16a34a",
+  "heading": "遇到租霸怎么办？房东应对指南",
+  "description": "租客欠租不搬、恶意拖欠，华人房东怎么办？本文讲合法应对全流程：书面催缴、走住房法庭、千万别自行换锁断水电（违法），以及如何预防租霸。仅供参考，具体请咨询律师。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "房屋指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/housing?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=housing-zuba-chuli",
+    "ariaLabel": "进入纽约租房房屋信息",
+    "emoji": "🏠",
+    "title": "纽约租房房屋信息",
+    "sub": "点击即可进入查看OpenAA房屋信息"
+  },
+  "lead": "\"租霸\"专挑不懂法的华人房东下手：欠几个月租金不交，还赖着不走。最要命的是，很多房东一着急就换锁、断水电——这在纽约是违法的，反而让自己从有理变没理。正确做法只有一条：走法律程序。（本文仅供参考，具体请咨询律师。）",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "第一步：书面催缴留证据"
+    },
+    {
+      "t": "p",
+      "html": "租客一欠租，立刻发<strong>书面租金催缴通知</strong>，写清欠租金额和期限，用挂号信或邮件发送并留底。从第一次欠租起，<strong>所有沟通走文字</strong>：微信、短信、邮件都行，别打电话口头说。证据链越完整，后面打官司越顺利。同时停止任何口头续约承诺，别让租霸拿到\"房东同意缓交\"的话柄。通知里写清欠租金额、应付日期、限期补缴。语气公事公办，别带情绪，更别威胁，威胁的话会成为对方的证据。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "千万别做的三件事"
+    },
+    {
+      "t": "p",
+      "html": "<strong>一、换锁</strong>：租客有权进入自己的住所，换锁不给钥匙是非法驱逐。<strong>二、断水电暖气</strong>：切断基本服务逼人搬走同样违法。<strong>三、扔东西或上门骚扰</strong>：动租客的物品、言语威胁都会让你从原告变被告。纽约对非法驱逐罚得很重，租客反诉成功的话，房东可能要赔钱。记住：<strong>再气也不能自己动手，只能走法庭</strong>。哪怕租客先动手、先生事，你也不能以暴制暴。纽约法律对租客保护很强，房东唯一合法的武器就是法庭程序。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "走住房法庭驱逐流程"
+    },
+    {
+      "t": "p",
+      "html": "正规流程是向<strong>住房法庭（Housing Court）</strong>提起欠租诉讼：提交诉状、开庭、拿到占有权判决，再由法警执行驱逐。整个流程短则数月，长则更久，要有心理准备。开庭带齐lease、催缴记录、付款记录。很多华人房东第一次打官司，建议花点钱请熟悉房东房客法的律师，省下的时间和租金远超律师费。住房法庭有免费法律咨询窗口，英语不好可要求中文翻译。开庭着正装、带齐材料，法官对准备充分的一方印象更好。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "预防胜于治疗"
+    },
+    {
+      "t": "p",
+      "html": "最好的应对是别让租霸住进来：<strong>严格筛选</strong>（信用+收入40倍月租+前房东电话）；押金收足一个月上限；考虑买<strong>租金损失保险</strong>或用担保服务。另外，租金别贪高：明显高于市场价的\"爽快租客\"，有时恰恰是租霸的伪装。合同里写清滞纳金和违约条款，丑话说在前面。另外别把房子租给太爽快的人：不看房就定、租金一口答应、材料含糊，背后可能是租霸。慢就是快。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "租客欠租多久可以启动驱逐？",
+          "a": "发出书面催缴通知后租客仍不支付，就可以走法律程序。具体通知期限和流程因情况而异，建议咨询熟悉纽约房东房客法的律师，不要自己估算时限。"
+        },
+        {
+          "q": "可以扣押租客的东西抵租金吗？",
+          "a": "不可以。扣押、丢弃租客财物都属违法，可能让你反赔一笔。所有纠纷都走法庭程序，由法官判决。"
+        },
+        {
+          "q": "驱逐官司一般要打多久？",
+          "a": "视案件复杂程度，短则几个月，长则超过半年。期间房子空置不了、租金收不到，所以前期筛选和买租金保险才是成本最低的防线。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://ru.ag.ny.gov/sites/default/files/publications/tenantrights-chinese.pdf",
+          "label": "纽约州检察长租客权利指南（中文）"
+        },
+        {
+          "href": "https://www.nycourts.gov/",
+          "label": "纽约州法院系统"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🏠 房屋板块更多指南",
+    "links": [
+      {
+        "href": "housing-niuyue-zufang-qudao.html",
+        "label": "纽约租房去哪找？4个靠谱渠道"
+      },
+      {
+        "href": "housing-zufang-fangpian.html",
+        "label": "纽约租房防骗：6种常见套路"
+      },
+      {
+        "href": "housing-yajin-tuikuan.html",
+        "label": "美国租房押金能退吗？退押金攻略"
+      },
+      {
+        "href": "housing-lease-hetong.html",
+        "label": "美国lease签约前必看的10条"
+      },
+      {
+        "href": "housing-falasheng-zufang.html",
+        "label": "法拉盛租房多少钱？2026行情"
+      },
+      {
+        "href": "housing-hezu-zhuyi.html",
+        "label": "在美国跟人合租要注意什么？"
+      },
+      {
+        "href": "housing-fangdong-shaixuan.html",
+        "label": "在美国当房东怎么筛选租客？"
+      },
+      {
+        "href": "housing-maifang-shoufu.html",
+        "label": "在美国买房首付要准备多少？"
+      },
+      {
+        "href": "housing-huaren-zhinan.html",
+        "label": "在美华人租房全指南（2026版）"
+      }
+    ]
+  }
+}
