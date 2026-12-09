@@ -1,0 +1,220 @@
+{
+  "title": "纽约5小时课程是什么？在哪上｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "纽约考驾照必须上5小时预许可课程，拿到MV-278证书才能约路考。这篇讲课程内容、在哪里上（华人驾校中文班和在线课）、费用，以及证书有效期。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约5小时课程是什么？在哪上"
+    },
+    {
+      "property": "og:description",
+      "content": "纽约考驾照必须上5小时预许可课程，拿到MV-278证书才能约路考。这篇讲课程内容、在哪里上（华人驾校中文班和在线课）、费用，以及证书有效期。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/dmv/dmv-5xiaoshi-kecheng.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/dmv/dmv-5xiaoshi-kecheng.html",
+  "category": {
+    "id": "dmv",
+    "label": "DMV 指南",
+    "section": "美国 DMV 驾照题库"
+  },
+  "tag": "🚗 DMV",
+  "accent": "#dc2626",
+  "heading": "纽约5小时课程是什么？在哪上",
+  "description": "纽约考驾照必须上5小时预许可课程，拿到MV-278证书才能约路考。这篇讲课程内容、在哪里上（华人驾校中文班和在线课）、费用，以及证书有效期。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "DMV 指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://dmv.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=dmv-5xiaoshi-kecheng",
+    "ariaLabel": "进入美国 DMV 驾照题库",
+    "emoji": "🚗",
+    "title": "美国 DMV 驾照题库",
+    "sub": "点击即可进入查看OpenAADMV信息"
+  },
+  "lead": "很多华人第一次听说“5小时课程”都是一脸懵：考个驾照还要上课？是的，<strong>纽约州强制要求</strong>，没上完这5小时、没拿到MV-278结业证书，DMV根本不让你约路考。好消息是这课一天就能上完，华人驾校还有中文班。这篇讲清楚它是什么、在哪上、花多少钱。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "5小时课程是什么"
+    },
+    {
+      "t": "p",
+      "html": "正式名称叫<strong>预许可课程（Pre-Licensing Course）</strong>，是纽约州法律规定的路考前置条件。课程内容包括：交通法规讲解、防御性驾驶技巧、酒驾和分心驾驶的危害、安全驾驶习惯。说白了就是交规理论强化班，帮你把笔试学的东西和实际开车连起来。"
+    },
+    {
+      "t": "p",
+      "html": "上完课发一张<strong>MV-278结业证书</strong>，约路考时DMV系统会查验这张证书。注意证书<strong>有效期只有1年</strong>，过期了要重上，所以别太早去上，拿到permit、准备练车了再去最划算。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "在哪上：华人驾校中文班和在线课"
+    },
+    {
+      "t": "p",
+      "html": "两个渠道：<strong>一是DMV认证的驾校面授</strong>，法拉盛、布鲁克林8大道、艾姆赫斯特的华人驾校几乎都有中文班，一般周六或周日上一天，5小时连上带休息一次搞定，还能顺便认识教练、约练车。<strong>二是DMV批准的在线课程</strong>，在家用电脑上，时间灵活，可以分几天学完，适合上班没时间的人。"
+    },
+    {
+      "t": "p",
+      "html": "不管选哪种，一定要确认机构是<strong>DMV认证的</strong>（dmv.ny.gov可查名单），野鸡机构的证书DMV不认，钱白花。报名时带上permit，驾校要登记你的permit号码。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "费用和时长"
+    },
+    {
+      "t": "p",
+      "html": "5小时课程顾名思义就是5小时，面授一般是上午9点到下午2点（含休息）。费用方面，DMV规定证书本身只收1美元工本费（由机构承担，不能转嫁给学员），<strong>你交的是培训费，目前华人驾校行情一般几十美元</strong>，在线课程价格也差不多，具体以各机构报价为准。"
+    },
+    {
+      "t": "p",
+      "html": "有个省钱技巧：很多华人驾校把“5小时课程＋几次练车＋租车考试”打包卖，<strong>打包价通常比单买便宜</strong>。如果你确定要在这家练车，直接问打包价。但别一次交太多，先上一节体验教练水平再说。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "上完课之后做什么"
+    },
+    {
+      "t": "p",
+      "html": "拿到MV-278证书后，<strong>第一时间上dmv.ny.gov约路考</strong>。纽约市考位紧张，证书到手就约，别等。约考时系统会自动验证你的5小时证书，不用带纸质版去考场，但建议把证书拍照存手机备用。"
+    },
+    {
+      "t": "p",
+      "html": "证书1年有效，路考两次机会都在permit费里含着，时间完全够用。如果一年内两次路考都没过（少见），permit还在有效期内的话，重上5小时课程再约就行。记住：5小时课解决的是“资格”，真正的功夫在练车上，课上完就专心练平行泊车和三点掉头去。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "怎么选靠谱的培训机构"
+    },
+    {
+      "t": "p",
+      "html": "选机构记住三看：<strong>一看DMV认证</strong>，上dmv.ny.gov查认证名单，没有认证的证书是废纸；<strong>二看有没有中文班</strong>，法拉盛、布鲁克林的华人驾校常年开中文班，听不懂英文术语不吃亏；<strong>三看口碑</strong>，华人论坛、微信群里问一圈，哪家教练负责、哪家乱收费，一问便知。"
+    },
+    {
+      "t": "p",
+      "html": "警惕两种坑：<strong>超低价陷阱</strong>（远低于市场价的可能证书不正规）；<strong>捆绑销售</strong>（强迫买高价练车套餐）。建议5小时课和练车分开决策：课在哪上都一样，教练一定要试过一节再定。报名时问清是否含MV-278证书、当天能不能拿证，别上完课等两周才拿到证书，耽误约路考。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "5小时课程必须上吗？",
+          "a": "必须。纽约州法律规定，没有MV-278结业证书不能预约路考。这是强制前置条件，笔试和练车都代替不了。"
+        },
+        {
+          "q": "在线5小时课程DMV认可吗？",
+          "a": "认可，但必须是DMV批准的在线课程机构。报名前上dmv.ny.gov查认证名单，野鸡机构的证书会被拒。"
+        },
+        {
+          "q": "5小时证书有效期多久？",
+          "a": "1年。建议拿到permit、准备开始练车时再去上，别太早上，免得过期重上。"
+        },
+        {
+          "q": "有中国驾照也要上5小时课程吗？",
+          "a": "要。纽约州对中国驾照没有豁免政策，5小时课程、笔试、路考一个都不能少。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://zh.dmv.ny.gov",
+          "label": "纽约州DMV中文官网"
+        },
+        {
+          "href": "https://dmv.ny.gov",
+          "label": "纽约州DMV官网"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}

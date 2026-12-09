@@ -1,0 +1,224 @@
+{
+  "title": "纽约考驾照要几步？2026华人版流程｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在纽约考驾照一共分几步？从凑齐6点身份证明、去DMV考笔试拿permit，到上5小时课程、练车、预约路考，这篇按华人视角把2026年纽约考驾照全流程讲清楚，照着做就行。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约考驾照要几步？2026华人版流程"
+    },
+    {
+      "property": "og:description",
+      "content": "在纽约考驾照一共分几步？从凑齐6点身份证明、去DMV考笔试拿permit，到上5小时课程、练车、预约路考，这篇按华人视角把2026年纽约考驾照全流程讲清楚，照着做就行。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/dmv/dmv-niuyue-kaojiazhao-liucheng.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/dmv/dmv-niuyue-kaojiazhao-liucheng.html",
+  "category": {
+    "id": "dmv",
+    "label": "DMV 指南",
+    "section": "美国 DMV 驾照题库"
+  },
+  "tag": "🚗 DMV",
+  "accent": "#dc2626",
+  "heading": "纽约考驾照要几步？2026华人版流程",
+  "description": "在纽约考驾照一共分几步？从凑齐6点身份证明、去DMV考笔试拿permit，到上5小时课程、练车、预约路考，这篇按华人视角把2026年纽约考驾照全流程讲清楚，照着做就行。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "DMV 指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://dmv.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=dmv-niuyue-kaojiazhao-liucheng",
+    "ariaLabel": "进入美国 DMV 驾照题库",
+    "emoji": "🚗",
+    "title": "美国 DMV 驾照题库",
+    "sub": "点击即可进入查看OpenAADMV信息"
+  },
+  "lead": "在纽约考驾照，流程是固定的四步：准备身份文件→去DMV考笔试拿permit→上5小时课程并练车→预约路考拿正式驾照。全程自己跑下来一般需要1到3个月，慢主要慢在约路考排队。这篇把每一步要带什么材料、花多少钱、去哪里办都列清楚，第一次考驾照的华人朋友照着走就行。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "第一步：凑齐6点身份证明"
+    },
+    {
+      "t": "p",
+      "html": "纽约DMV要求申请人出示总价值<strong>6点</strong>的身份证明（ID-44表格规则），外加出生日期证明和纽约州居住证明。对华人最常见的组合是：<strong>中国护照（4分）＋社安卡SSN（2分）</strong>，正好6分。如果有工卡（EAD，3分），可以护照4分＋工卡3分再补一张银行账单（1分）。"
+    },
+    {
+      "t": "p",
+      "html": "注意三点：<strong>必须带原件</strong>，复印件一律不收；所有文件上的名字拼音必须一致；护照不能过期。好消息是纽约有“绿灯法案”（Green Light Law），<strong>没有合法身份也可以申请标准驾照</strong>，没有SSN的话签一份宣誓书即可，具体可查dmv.ny.gov。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "第二步：去DMV考笔试拿permit"
+    },
+    {
+      "t": "p",
+      "html": "带齐文件和填好的MV-44申请表，直接去任意DMV办公室（纽约市建议工作日早上去，人少）。当天流程：交文件→视力测试→<strong>笔试（机考，有中文卷）</strong>→交费→拍照。笔试是20道选择题，<strong>至少答对14道</strong>才算过，题目来自《纽约州驾驶员手册》，DMV官网有中文版手册。"
+    },
+    {
+      "t": "p",
+      "html": "permit申请费目前约80多美元（按年龄和所在县略有浮动，以dmv.ny.gov为准），这笔费用<strong>已包含两次路考机会</strong>。笔试没过可以当天或改天重考，不用再交钱。拿到permit后就可以合法练车了，但有限制（见下）。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "第三步：上5小时课程＋练车"
+    },
+    {
+      "t": "p",
+      "html": "纽约州规定，路考之前必须完成<strong>5小时预许可课程（Pre-Licensing Course）</strong>，拿到MV-278结业证书。课程可以在DMV认证的驾校上，法拉盛、布鲁克林的华人驾校基本都有中文班，也有在线课程可选，费用一般几十美元，证书有效期1年。"
+    },
+    {
+      "t": "p",
+      "html": "练车时必须有一名<strong>21岁以上、持有有效驾照的司机</strong>坐在副驾驶陪同。注意纽约市、长岛对permit持有者的限制更严：比如在纽约市内，permit期间只能在指定区域练车，具体限制看permit背面的说明，违规会被罚。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "第四步：预约路考＋拿正式驾照"
+    },
+    {
+      "t": "p",
+      "html": "拿到permit和5小时证书后，就可以去dmv.ny.gov在线预约路考。考试当天要<strong>自备车辆</strong>：车必须注册、保险有效、年检（inspection）没过期，刹车灯、转向灯都要好使，很多华人是找教练租车考试。"
+    },
+    {
+      "t": "p",
+      "html": "路考约15到20分钟，考官坐在副驾发指令，重点考平行泊车、三点掉头、路口观察和让行。通过后当场拿一张<strong>临时驾照</strong>，正式的带照片驾照会在两周左右寄到你permit上登记的地址。如果没过，permit费用里还包含一次重考机会，隔段时间再约就行。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "时间规划：怎么安排最顺"
+    },
+    {
+      "t": "p",
+      "html": "最高效的时间线是这样的：<strong>第一周</strong>准备文件＋刷题，周末去DMV拿permit；<strong>第二周</strong>上5小时课程，同时开始练车；<strong>第三到六周</strong>集中练车，重点练平行泊车和三点掉头；<strong>一拿到5小时证书就上网约路考</strong>，纽约市考位通常要排几周，正好利用等考位的时间继续练。"
+    },
+    {
+      "t": "p",
+      "html": "有中国驾照的人可以压缩到一个月：笔试和5小时课连着两周搞定，练3到5次直接约考。完全新手建议留足两个月，别赶。记住<strong>先约考位再慢慢练</strong>，考位比车技更稀缺，约上了就有了明确目标，练车也更有劲。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "纽约驾照笔试有中文吗？",
+          "a": "有。纽约DMV的笔试（knowledge test）提供包括中文在内的多种语言版本，考试时直接选择中文即可。DMV官网（zh.dmv.ny.gov）也有中文版驾驶员手册可以下载备考。"
+        },
+        {
+          "q": "中国驾照能在纽约直接换吗？",
+          "a": "不能。纽约州不承认中国驾照直接换证，有中国驾照也得从permit考起。不过中国驾照可以作为4点身份证明文件使用（有效或过期不超过24个月），能帮你凑6点。"
+        },
+        {
+          "q": "没有SSN能在纽约考驾照吗？",
+          "a": "能。根据纽约州绿灯法案，申请标准驾照不看移民身份。没有SSN的话，在DMV签一份从未获发社安号的宣誓书，并用其他文件凑满6点身份证明即可。"
+        },
+        {
+          "q": "整个流程一般要多久？",
+          "a": "顺利的话1到3个月。笔试当天就能拿permit，5小时课程一天上完，主要时间花在练车和等路考考位上，纽约市路考排队可能要等几周，建议一拿到5小时证书就上网预约。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://dmv.ny.gov",
+          "label": "纽约州DMV官网"
+        },
+        {
+          "href": "https://zh.dmv.ny.gov",
+          "label": "纽约州DMV中文官网"
+        },
+        {
+          "href": "https://www.nyc.gov/assets/immigrants/downloads/pdf/drivers-licences-for-all-simplified-chinese.pdf",
+          "label": "纽约市绿灯法案中文说明（nyc.gov）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "dmv-5xiaoshi-kecheng.html",
+        "label": "纽约5小时课程是什么？在哪上"
+      },
+      {
+        "href": "dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}

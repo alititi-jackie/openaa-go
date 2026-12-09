@@ -1,0 +1,220 @@
+{
+  "title": "在纽约考驾照一共要花多少钱？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在纽约考驾照，官方permit费约80多美元（含两次路考），5小时课程几十美元，大头是练车和租车考试。这篇帮你算一笔总账，并分享四个省钱技巧。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在纽约考驾照一共要花多少钱？"
+    },
+    {
+      "property": "og:description",
+      "content": "在纽约考驾照，官方permit费约80多美元（含两次路考），5小时课程几十美元，大头是练车和租车考试。这篇帮你算一笔总账，并分享四个省钱技巧。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/dmv/dmv-kaojiazhao-huafei.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/dmv/dmv-kaojiazhao-huafei.html",
+  "category": {
+    "id": "dmv",
+    "label": "DMV 指南",
+    "section": "美国 DMV 驾照题库"
+  },
+  "tag": "🚗 DMV",
+  "accent": "#dc2626",
+  "heading": "在纽约考驾照一共要花多少钱？",
+  "description": "在纽约考驾照，官方permit费约80多美元（含两次路考），5小时课程几十美元，大头是练车和租车考试。这篇帮你算一笔总账，并分享四个省钱技巧。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "DMV 指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://dmv.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=dmv-kaojiazhao-huafei",
+    "ariaLabel": "进入美国 DMV 驾照题库",
+    "emoji": "🚗",
+    "title": "美国 DMV 驾照题库",
+    "sub": "点击即可进入查看OpenAADMV信息"
+  },
+  "lead": "“考个驾照到底要花多少钱？”这是华人问得最多的问题之一。先给答案：<strong>只算官方费用不到100美元</strong>，但加上练车、租车考试，大多数人实际花在几百到一两千美元之间，差距主要看你找不找教练、练多少次。这篇帮你把每一笔钱算清楚。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "官方费用：不到100美元"
+    },
+    {
+      "t": "p",
+      "html": "交给DMV的官方费用只有一笔：<strong>permit申请费，目前约80多美元</strong>（按年龄和所在县略有浮动，具体以dmv.ny.gov为准）。这笔钱很值，因为它包含了<strong>笔试（含重考）＋两次路考机会</strong>，路考单约是不另收费的。"
+    },
+    {
+      "t": "p",
+      "html": "5小时课程的证书工本费按规定由机构承担1美元，不向学员收，你交的是培训费，一般几十美元。除此之外，DMV不再收任何考试费。正式驾照下发后也没有额外的“领证费”，都在permit费里了。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "大头开销：练车和租车考试"
+    },
+    {
+      "t": "p",
+      "html": "真正的花钱大头是练车。华人教练目前行情一般是<strong>每小时几十美元</strong>（法拉盛、布鲁克林的华人教练多在这个区间，具体问价为准），完全没开过车的新手通常需要练10到20小时，光练车就是几百到上千美元。"
+    },
+    {
+      "t": "p",
+      "html": "另外路考当天如果租教练的车考试，租车费一般<strong>一两百美元一次</strong>，包含考前热身一小时和考试用车。自己有车的可以省掉这笔，但车必须注册保险年检齐全。有中国驾照、有车感的人，练3到5次就去考，总花费能控制在500美元以内。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "一笔总账：三种人的花费"
+    },
+    {
+      "t": "p",
+      "html": "<strong>有中国驾照、车感好的人：</strong>permit费80多＋5小时课几十＋练车3到5次＋租车考试一次，总计约400到600美元，一个月拿下。<strong>完全新手、找教练从零学：</strong>练车15到20小时是常态，总花费约1000到1800美元，两个月左右拿下。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>有亲友免费陪练的人：</strong>这是最省的，permit费＋5小时课＋租车考试，总计200到300美元就能搞定。但亲友必须21岁以上有有效驾照，而且纽约市对permit练车区域有限制，提前查清楚规则。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "四个省钱技巧"
+    },
+    {
+      "t": "p",
+      "html": "<strong>一是打包价。</strong>很多华人驾校卖“5小时课＋10次练车＋租车考试”套餐，比单买便宜20%左右，先试一节再决定。<strong>二是找亲友陪练</strong>，把基础练熟，只找教练纠正考试动作，能省一半练车费。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>三是一次过。</strong>路考两次机会都在permit费里，但每次重考都要重新约、重新租车，时间成本更高，考前多练两次比挂科重来划算。<strong>四是别拖。</strong>5小时证书1年有效，permit 5年有效，拖久了手生，等于多花练车钱。决定考就集中一到两个月拿下。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "各阶段费用明细表"
+    },
+    {
+      "t": "p",
+      "html": "把费用按阶段列清楚：<strong>permit阶段</strong>：申请费约80多美元（含笔试重考＋两次路考），这是唯一一笔交给DMV的考试费。<strong>5小时课程</strong>：培训费几十美元，各机构报价不同。<strong>练车阶段</strong>：华人教练每小时几十美元，新手一般10到20小时；亲友陪练免费，但要看有没有合适人选。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>路考阶段</strong>：租教练的车考试一到两百美元一次（含考前热身）；自己有车且证件齐全可省掉。<strong>杂费</strong>：文件翻译、交通、补办证件等，预留50美元。加总：有基础的400到600美元，新手1000到1800美元，有亲友陪练的200到300美元。所有官方收费以dmv.ny.gov为准，教练报价多问两家不吃亏。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "permit费里包含几次路考？",
+          "a": "两次。约80多美元的permit申请费包含了笔试（含重考）和两次路考机会，两次都不过才需要重新交费。"
+        },
+        {
+          "q": "5小时课程多少钱？",
+          "a": "培训费一般几十美元，各机构报价不同，以实际为准。DMV规定的证书工本费1美元由机构承担，不能向学员收。"
+        },
+        {
+          "q": "可以不找教练，自己练吗？",
+          "a": "可以。只要有21岁以上持照司机陪同，自己找空地练完全合法，能省掉大笔练车费。但建议至少找教练上两节课，纠正考试动作，路考通过率会高很多。"
+        },
+        {
+          "q": "纽约考驾照比国内贵吗？",
+          "a": "官方费用比国内便宜得多（不到100美元），但如果从零找教练学，总花费和国内驾校相当。最大的变量是你有没有驾驶基础和免费陪练。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://dmv.ny.gov",
+          "label": "纽约州DMV官网"
+        },
+        {
+          "href": "https://zh.dmv.ny.gov",
+          "label": "纽约州DMV中文官网"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "dmv-5xiaoshi-kecheng.html",
+        "label": "纽约5小时课程是什么？在哪上"
+      },
+      {
+        "href": "dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}

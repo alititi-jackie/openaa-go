@@ -1,1 +1,93 @@
-{"files":{"added":["assets/guide-article.css"],"removed":["assets/guide-identity.css"]},"pages":{"guides/dmv/dmv-6dian-shenfen.html":{"fields":["json","text"],"reason":"ui 0.17.0 article standard: meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added. Title, description, canonical, links, images and anchors must still match the baseline exactly.","screenshot":false}},"reason":"ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed."}
+{
+  "files": {
+    "added": [
+      "assets/guide-article.css"
+    ],
+    "removed": [
+      "assets/guide-identity.css"
+    ]
+  },
+  "pages": {
+    "guides/dmv/dmv-6dian-shenfen.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard: meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-5xiaoshi-kecheng.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-bishi-zhongwen.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-huaren-zhinan.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-kaojiazhao-huafei.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-lukao-jiqiao.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-niuyue-kaojiazhao-liucheng.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-permit-zenme-na.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-realid-buban.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    },
+    "guides/dmv/dmv-zhongguo-jiazhao.html": {
+      "fields": [
+        "json",
+        "text"
+      ],
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "screenshot": false
+    }
+  },
+  "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed."
+}

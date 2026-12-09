@@ -1,0 +1,220 @@
+{
+  "title": "纽约驾照笔试有中文吗？怎么考｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "纽约DMV笔试提供中文版本，20道题答对14道即通过。这篇讲怎么选中文卷、去哪里下载中文驾驶手册、如何刷题备考，以及考试当天的完整流程和重考规则。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约驾照笔试有中文吗？怎么考"
+    },
+    {
+      "property": "og:description",
+      "content": "纽约DMV笔试提供中文版本，20道题答对14道即通过。这篇讲怎么选中文卷、去哪里下载中文驾驶手册、如何刷题备考，以及考试当天的完整流程和重考规则。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/dmv/dmv-bishi-zhongwen.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/dmv/dmv-bishi-zhongwen.html",
+  "category": {
+    "id": "dmv",
+    "label": "DMV 指南",
+    "section": "美国 DMV 驾照题库"
+  },
+  "tag": "🚗 DMV",
+  "accent": "#dc2626",
+  "heading": "纽约驾照笔试有中文吗？怎么考",
+  "description": "纽约DMV笔试提供中文版本，20道题答对14道即通过。这篇讲怎么选中文卷、去哪里下载中文驾驶手册、如何刷题备考，以及考试当天的完整流程和重考规则。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "DMV 指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://dmv.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=dmv-bishi-zhongwen",
+    "ariaLabel": "进入美国 DMV 驾照题库",
+    "emoji": "🚗",
+    "title": "美国 DMV 驾照题库",
+    "sub": "点击即可进入查看OpenAADMV信息"
+  },
+  "lead": "先说结论：<strong>纽约驾照笔试有中文卷</strong>，考试时直接选中文就行，不用担心英文看不懂交规。这是华人在纽约考驾照最大的便利之一。笔试是20道选择题，答对14道通过，当天在DMV办公室机考。这篇把怎么备考、带什么、当天流程一次讲清。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "笔试形式：20题对14题，机考"
+    },
+    {
+      "t": "p",
+      "html": "纽约的笔试叫知识测试（knowledge test），在DMV办公室用电脑做，<strong>20道选择题，至少答对14道</strong>算通过。题目全部出自《纽约州驾驶员手册》（Driver's Manual），考的是交通标志、路权规则、限速、安全距离这些基础知识，不考倒车入库那种操作题。"
+    },
+    {
+      "t": "p",
+      "html": "考试开始前，工作人员会问你选哪种语言，<strong>直接选中文（简体）</strong>。题目是中英对照还是纯中文，各办公室显示略有不同，但中文表述是官方翻译，术语准确，放心做。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "备考：先看中文手册，再刷题"
+    },
+    {
+      "t": "p",
+      "html": "最高效的备考顺序是：<strong>先通读一遍中文驾驶员手册</strong>（zh.dmv.ny.gov可免费下载），重点看交通标志图解、路权（谁先走）、纽约市特殊规则（比如纽约市内红灯一般不能右转）这三章，手册里80%的考题都出自这里。"
+    },
+    {
+      "t": "p",
+      "html": "然后<strong>刷中文模拟题</strong>。网上有不少免费的纽约DMV中文题库，推荐在dmv.openaa.com上做几套中文模拟考试，题型和真实考试接近。刷到连续三套90分以上再去DMV，基本一次过。注意别只背答案，要理解规则，路考时考官看的是你的实际判断。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "考试当天流程"
+    },
+    {
+      "t": "p",
+      "html": "带齐6点身份证明文件、填好的MV-44表去DMV。流程是：排队交文件→<strong>视力测试</strong>（戴眼镜的记得戴上，近视不达标会被要求配镜再来）→笔试机考→交费（约80多美元）→拍照。照片会直接印在permit和以后的驾照上，想好看点当天收拾一下。"
+    },
+    {
+      "t": "p",
+      "html": "笔试是即时出分的，做完点提交马上知道过没过。<strong>没过不用慌</strong>，permit申请费里包含了重考，当天人少的话可以直接再考一次，或者改天再来，不用重新交钱。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "华人常错的几类题"
+    },
+    {
+      "t": "p",
+      "html": "根据题库统计，华人考生最容易丢分的有三类：<strong>一是纽约市红灯右转规则</strong>（纽约市内除非有标志允许，否则红灯不能右转，和州内其他地方相反）；<strong>二是路权题</strong>（无信号灯路口谁先走、行人优先的场景）；<strong>三是标志题</strong>（菱形警告标志和红色禁令标志的区分）。"
+    },
+    {
+      "t": "p",
+      "html": "这三类题在中文手册里都有图解，考前专门看一遍，笔试基本稳过。记住：笔试只是第一步，真正的难点在路考，笔试阶段把规则学扎实，后面练车会轻松很多。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "考前一周冲刺计划"
+    },
+    {
+      "t": "p",
+      "html": "考前最后一周这样安排：<strong>前三天</strong>每天刷两套中文模拟题，把错题截屏存下来；<strong>中间两天</strong>回看错题对应的手册章节，重点是标志图解和路权场景；<strong>最后一晚</strong>只看错题本，早点睡。考试当天提前半小时到DMV，带齐文件，手机调静音。"
+    },
+    {
+      "t": "p",
+      "html": "进考场前别再刷新题了，容易越看越慌。机考时遇到不确定的题先标记跳过，做完有把握的再回头想，20题里允许错6道，心态放平。记住笔试只是拿permit的门票，真正的功夫在后面的练车和路考，别在笔试上过度消耗精力。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "笔试中文是简体还是繁体？",
+          "a": "纽约DMV提供简体中文版本。DMV官网也有完整的中文版驾驶员手册（zh.dmv.ny.gov）可免费下载，备考直接看中文版就行。"
+        },
+        {
+          "q": "笔试没通过要重新交费吗？",
+          "a": "不用。permit申请费已经包含了笔试重考，当天或改天再去考即可，不用重新交钱。但建议认真准备再去，省得来回跑DMV排队。"
+        },
+        {
+          "q": "笔试需要预约吗？",
+          "a": "纽约大部分DMV办公室笔试不需要预约，直接walk-in，工作日早上人最少。少数繁忙办公室可能要求预约，出门前上dmv.ny.gov查一下你要去的办公室说明。"
+        },
+        {
+          "q": "视力测试什么标准？",
+          "a": "双眼视力至少20/40。戴眼镜或隐形眼镜达到标准也可以，但驾照上会标注戴镜限制。色盲一般不影响考驾照，DMV主要查的是视力清晰度。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://zh.dmv.ny.gov",
+          "label": "纽约州DMV中文官网"
+        },
+        {
+          "href": "https://dmv.ny.gov",
+          "label": "纽约州DMV官网"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "dmv-5xiaoshi-kecheng.html",
+        "label": "纽约5小时课程是什么？在哪上"
+      },
+      {
+        "href": "dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}

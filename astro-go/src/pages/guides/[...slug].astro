@@ -1,7 +1,11 @@
 ---
-import { getEntry } from 'astro:content';
-import Guide from '../../../layouts/Guide.astro';
-const { data } = (await getEntry('guideArticles', 'dmv/dmv-6dian-shenfen'))!;
+import { getCollection } from 'astro:content';
+import Guide from '../../layouts/Guide.astro';
+export async function getStaticPaths() {
+  const entries = await getCollection('guideArticles');
+  return entries.map(entry => ({ params: { slug: entry.id }, props: { data: entry.data } }));
+}
+const { data } = Astro.props;
 const faq = data.blocks.find(b => b.t === 'faq');
 const strip = (s: string) => s.replace(/<[^>]+>/g, '');
 const articleLd = {

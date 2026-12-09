@@ -1,0 +1,220 @@
+{
+  "title": "纽约学车permit怎么拿？第一步｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "permit是纽约考驾照的第一步：带6点身份证明去DMV，通过视力测试和20道题的笔试就能拿。这篇讲申请条件、当天流程、permit的有效期和练车限制。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约学车permit怎么拿？第一步"
+    },
+    {
+      "property": "og:description",
+      "content": "permit是纽约考驾照的第一步：带6点身份证明去DMV，通过视力测试和20道题的笔试就能拿。这篇讲申请条件、当天流程、permit的有效期和练车限制。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/dmv/dmv-permit-zenme-na.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/dmv/dmv-permit-zenme-na.html",
+  "category": {
+    "id": "dmv",
+    "label": "DMV 指南",
+    "section": "美国 DMV 驾照题库"
+  },
+  "tag": "🚗 DMV",
+  "accent": "#dc2626",
+  "heading": "纽约学车permit怎么拿？第一步",
+  "description": "permit是纽约考驾照的第一步：带6点身份证明去DMV，通过视力测试和20道题的笔试就能拿。这篇讲申请条件、当天流程、permit的有效期和练车限制。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "DMV 指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://dmv.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=dmv-permit-zenme-na",
+    "ariaLabel": "进入美国 DMV 驾照题库",
+    "emoji": "🚗",
+    "title": "美国 DMV 驾照题库",
+    "sub": "点击即可进入查看OpenAADMV信息"
+  },
+  "lead": "在纽约，考驾照的第一步不是摸方向盘，而是去DMV拿一张<strong>学习许可（learner permit）</strong>。有了它你才能合法练车、才能去上5小时课程、才能约路考。好消息是permit当天就能拿，笔试过了、视力过了、交了费，拍照完permit就到手。这篇讲怎么拿、有什么用、有什么限制。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "permit是什么，谁能申请"
+    },
+    {
+      "t": "p",
+      "html": "permit是纽约州发的“学习驾照”，<strong>不是正式驾照</strong>，不能单独开车上路，必须有持照司机陪同。申请条件很简单：<strong>年满16岁</strong>，带齐6点身份证明文件（护照4分＋社安卡2分最常用），就能去DMV申请。根据纽约绿灯法案，<strong>申请不看移民身份</strong>，16岁以上的纽约居民都能办。"
+    },
+    {
+      "t": "p",
+      "html": "未满18岁的青少年拿的是“初级permit”（junior permit），限制更多，比如夜间驾驶限制，18岁后自动转成正式permit规则。这篇主要讲成年人（18岁以上）的流程。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "去DMV当天流程"
+    },
+    {
+      "t": "p",
+      "html": "先在dmv.ny.gov下载填好<strong>MV-44申请表</strong>（现场也有表，但提前填好省时间）。带上所有身份文件原件去DMV办公室，流程是：<strong>交文件审核→视力测试→笔试机考（可选中文，20题对14题）→交费（约80多美元）→拍照</strong>。"
+    },
+    {
+      "t": "p",
+      "html": "全部通过后，DMV当场给你一张<strong>临时permit</strong>，正式的带照片permit一到两周寄到。建议工作日早上8点开门就去，纽约市DMV下午人最多，排队两小时是常态。Flushing、Brooklyn的办公室有中文工作人员，英文不好的可以优先选。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "permit的有效期和限制"
+    },
+    {
+      "t": "p",
+      "html": "permit<strong>有效期5年</strong>，足够你慢慢练车。但有几个硬性限制必须遵守：<strong>必须有21岁以上持照司机坐副驾</strong>才能开车；纽约市内对permit练车区域有限制，具体看permit背面的说明；<strong>不能开车上高速练车以外的特殊路段</strong>（各地规则略有不同）。"
+    },
+    {
+      "t": "p",
+      "html": "违反限制被警察抓到，permit可能被吊销，得不偿失。另外permit本身不能当身份证坐飞机（没有Real ID功能），也别指望用它去银行开户当主要ID，它就是个练车资格证。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "拿到permit之后做什么"
+    },
+    {
+      "t": "p",
+      "html": "拿到permit后按这个顺序走：<strong>第一，马上约5小时课程</strong>，华人驾校的中文班一般周末就有，上一天拿证；<strong>第二，找陪练或教练练车</strong>，至少练够能应付路考的水平，平行泊车和三点掉头是重点；<strong>第三，上dmv.ny.gov约路考</strong>，纽约市考位紧张，越早约越好。"
+    },
+    {
+      "t": "p",
+      "html": "permit申请费里已经包含了两次路考机会，所以不用心疼考试费，大胆约。练车时记得permit要随身带，警察临检会查。5小时证书有效期只有1年，别拖太久，过期了要重上。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "permit到手后的第一周做什么"
+    },
+    {
+      "t": "p",
+      "html": "拿到permit别急着上路，先做三件事：<strong>第一，拍照存档</strong>，permit、5小时证书这些重要文件都拍照存手机，丢了补办用得上；<strong>第二，读一遍permit背面的限制条款</strong>，纽约市对permit练车区域有限制，违规会被罚；<strong>第三，马上报名5小时课程</strong>，华人驾校周末班一位难求，早报早拿证。"
+    },
+    {
+      "t": "p",
+      "html": "练车安排上，建议<strong>先找华人教练上两节</strong>，把正确的起步、变道、泊车动作定型，再找亲友陪练刷时长，这样最省钱。自己练的时候每次专注一个项目：今天只练平行泊车，明天只练三点掉头，比漫无目的开一小时效果好得多。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "permit和正式驾照有什么区别？",
+          "a": "permit是学习许可，不能单独开车，必须有21岁以上持照司机陪同。通过路考后，DMV会把permit换成正式驾照，才能独立驾驶。"
+        },
+        {
+          "q": "permit有效期多久？",
+          "a": "5年。但5小时课程证书有效期只有1年，建议拿到permit后一年内完成路考，免得重上课程。"
+        },
+        {
+          "q": "拿permit需要预约DMV吗？",
+          "a": "纽约大部分DMV办公室permit业务可以直接walk-in，不用预约。建议工作日早上早去，避开午间高峰。出发前上dmv.ny.gov确认你要去的办公室当天开门。"
+        },
+        {
+          "q": "视力不好能拿permit吗？",
+          "a": "双眼矫正视力达到20/40就行，戴眼镜考完全没问题，驾照上会标注戴镜限制。只有视力严重不达标才需要先去配镜，色盲一般不影响。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://dmv.ny.gov",
+          "label": "纽约州DMV官网"
+        },
+        {
+          "href": "https://zh.dmv.ny.gov",
+          "label": "纽约州DMV中文官网"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "dmv-5xiaoshi-kecheng.html",
+        "label": "纽约5小时课程是什么？在哪上"
+      },
+      {
+        "href": "dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "title": "Real ID是什么？在美华人要办吗｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "Real ID已于2025年5月7日生效，坐美国国内航班必须出示Real ID、Enhanced驾照或护照。这篇讲三种驾照的区别、华人要不要办、怎么办，以及没有Real ID怎么登机。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "Real ID是什么？在美华人要办吗"
+    },
+    {
+      "property": "og:description",
+      "content": "Real ID已于2025年5月7日生效，坐美国国内航班必须出示Real ID、Enhanced驾照或护照。这篇讲三种驾照的区别、华人要不要办、怎么办，以及没有Real ID怎么登机。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/dmv/dmv-realid-buban.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/dmv/dmv-realid-buban.html",
+  "category": {
+    "id": "dmv",
+    "label": "DMV 指南",
+    "section": "美国 DMV 驾照题库"
+  },
+  "tag": "🚗 DMV",
+  "accent": "#dc2626",
+  "heading": "Real ID是什么？在美华人要办吗",
+  "description": "Real ID已于2025年5月7日生效，坐美国国内航班必须出示Real ID、Enhanced驾照或护照。这篇讲三种驾照的区别、华人要不要办、怎么办，以及没有Real ID怎么登机。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "DMV 指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://dmv.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=dmv-realid-buban",
+    "ariaLabel": "进入美国 DMV 驾照题库",
+    "emoji": "🚗",
+    "title": "美国 DMV 驾照题库",
+    "sub": "点击即可进入查看OpenAADMV信息"
+  },
+  "lead": "2025年5月7日起，<strong>拿着普通驾照已经不能过美国机场安检了</strong>。坐美国国内航班，必须出示Real ID、Enhanced驾照或美国护照。很多华人到现在还没搞清Real ID是什么、自己要不要办。这篇一次讲明白，帮你决定要不要跑一趟DMV。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "Real ID是什么"
+    },
+    {
+      "t": "p",
+      "html": "Real ID是2005年国会通过的《真实身份法案》要求的证件标准，核心就是驾照右上角多一颗<strong>星星标志</strong>，代表这张证件的签发经过了更严格的身份核验。从2025年5月7日起，<strong>所有18岁以上乘客坐美国国内航班、进联邦机构</strong>，都必须出示符合Real ID标准的证件。"
+    },
+    {
+      "t": "p",
+      "html": "注意：Real ID只影响<strong>坐飞机和进联邦大楼</strong>，开车、坐火车、投票、看病都不受影响，你的普通驾照照常能用。所以如果你一年到头不坐飞机，完全可以不办。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "三种驾照的区别"
+    },
+    {
+      "t": "p",
+      "html": "纽约州现在发三种驾照：<strong>标准驾照（Standard）</strong>——右下角写着“NOT FOR FEDERAL PURPOSES”，不能登机；<strong>Real ID</strong>——右上角有星星，可以登机、进联邦机构；<strong>增强型驾照（Enhanced, EDL）</strong>——右上角有美国国旗，可以登机，还能当护照卡用，走陆路去加拿大、墨西哥。"
+    },
+    {
+      "t": "p",
+      "html": "关键区别：<strong>Enhanced只有美国公民能办</strong>，绿卡和签证持有者办不了。所以对大多数华人来说，选择就是“标准”或“Real ID”二选一。申请Real ID除了正常的更新费用外，<strong>不收额外费用</strong>。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "在美华人要办吗"
+    },
+    {
+      "t": "p",
+      "html": "看你是哪种人：<strong>经常坐美国国内航班的→办。</strong>一年飞好几次，Real ID最省事，不用每次翻护照。<strong>有美国护照的→可以不办。</strong>护照本身就是符合标准的证件，登机带护照就行，驾照保持标准版没问题。<strong>基本不坐飞机的→不用办</strong>，标准驾照开车完全够用。"
+    },
+    {
+      "t": "p",
+      "html": "一个提醒：很多华人习惯只带驾照不带护照出门，如果你属于这种，办一张Real ID能省不少麻烦。另外驾照到期换新时是顺手升级的最好时机，不用单独跑一趟。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "怎么办，没有Real ID怎么登机"
+    },
+    {
+      "t": "p",
+      "html": "办Real ID要<strong>本人去DMV办公室</strong>（不能网办），带上身份证明、社安号证明、两份纽约居住证明，DMV官网有文件清单可以先自查。交更新费，拍照，一到两周寄到。建议先在dmv.ny.gov预约，免得排长队。"
+    },
+    {
+      "t": "p",
+      "html": "如果还没办又要坐飞机：<strong>带美国护照、绿卡、工卡</strong>这些联邦认可的证件都能过安检。实在什么都没带，从2026年2月起TSA会对无合规证件的旅客收45美元手续费并做额外身份核验，又贵又耽误时间，强烈不建议。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "换证时机：什么时候去最划算"
+    },
+    {
+      "t": "p",
+      "html": "<strong>最划算的时机是驾照到期换新时</strong>，反正都要去DMV，顺手选Real ID版本，一分钱额外费用不花，还省了一趟。如果驾照还有好几年才到期，但你近期有国内航班计划，那就单独跑一趟，提前在dmv.ny.gov预约，带上身份＋社安号＋两份居住证明。"
+    },
+    {
+      "t": "p",
+      "html": "纽约DMV在2025年Real ID生效前后增开了<strong>周六和延长工作日</strong>的办理时段，人比平时多，预约是必须的，walk-in可能要等很久。去之前用DMV官网的文件清单工具自查一遍，免得白跑。拿到Real ID后，旧驾照当场打孔作废，新驾照一到两周寄到。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "绿卡持有者能办Enhanced驾照吗？",
+          "a": "不能。纽约州的增强型驾照（EDL）只发给美国公民。绿卡持有者可以办Real ID，登机、进联邦机构都没问题，只是不能当跨境证件用。"
+        },
+        {
+          "q": "办Real ID要多交钱吗？",
+          "a": "不用。纽约DMV明确表示，申请Real ID除了正常的驾照更新费用外，不收额外费用。只是必须本人去办公室办理，不能在线升级。"
+        },
+        {
+          "q": "中国护照能代替Real ID登机吗？",
+          "a": "能。外国护照在TSA认可的证件清单上，坐美国国内航班带中国护照可以过安检。所以有护照在手的人，Real ID并非必需。"
+        },
+        {
+          "q": "小孩需要Real ID吗？",
+          "a": "不需要。18岁以下未成年人坐美国国内航班，在有大人陪同的情况下不需要出示身份证件，航空公司政策为准。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://dmv.ny.gov",
+          "label": "纽约州DMV官网"
+        },
+        {
+          "href": "http://yi.governor.ny.gov/sites/default/files/2025-05/05.02.25.rel_.realid_chinese.pdf",
+          "label": "纽约州长办公室Real ID中文新闻稿"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "dmv-5xiaoshi-kecheng.html",
+        "label": "纽约5小时课程是什么？在哪上"
+      },
+      {
+        "href": "dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}
