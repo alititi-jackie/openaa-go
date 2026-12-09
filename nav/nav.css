@@ -118,14 +118,14 @@ body {
   .title, .section-head { padding-right: 12px; padding-left: 12px; }
 }
 
-/* Nav channel: one outer gutter, aligned with the category navigation
-   (ui .oa-subnav, max-width 1016px). */
+/* Nav channel: content box follows the shared model (ui .oa-wrap):
+   max-width var(--oa-content), padding-inline var(--oa-gutter). */
 html body:has(.oa-subnav) .shell {
   box-sizing: border-box;
-  width: calc(100% - 24px);
-  max-width: 1016px;
+  width: 100%;
+  max-width: var(--oa-content);
   margin-inline: auto;
-  padding-inline: 0;
+  padding-inline: var(--oa-gutter);
 }
 html body:has(.oa-subnav) .shell > .main {
   box-sizing: border-box;

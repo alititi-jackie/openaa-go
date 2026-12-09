@@ -61,5 +61,21 @@ try{
  }
  await page.close();
  }
+ // Cross-section content alignment: at the 768/1024 breakpoints the main
+ // container's content left edge must sit at the same offset from the
+ // pillar edge on every section (guides/places/travel/nav/feedback).
+ for(const width of [768,1024]){
+ const apage=await browser.newPage({viewport:{width,height:860},serviceWorkers:'block'});
+ await apage.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:8095/')?r.continue():r.abort());
+ const sels={'/guides/':'.wrap','/places/':'.wrap','/travel/':'.wrap','/nav/apps.html':'.shell','/feedback/':'.wrap'};
+ const offsets={};
+ for(const [path,sel] of Object.entries(sels)){
+ await apage.goto('http://127.0.0.1:8095'+path);
+ offsets[path]=await apage.evaluate(s=>{const el=document.querySelector(s);const bl=document.body.getBoundingClientRect().left;const r=el.getBoundingClientRect();return Math.round((r.left+parseFloat(getComputedStyle(el).paddingLeft)-bl)*10)/10},sel);
+ }
+ const vals=Object.values(offsets);
+ assert(Math.max(...vals)-Math.min(...vals)<=2,'content left edges misaligned at '+width+': '+JSON.stringify(offsets));
+ await apage.close();
+ }
  }finally{await browser.close()}
 }finally{server.kill()}

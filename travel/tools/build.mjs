@@ -26,7 +26,7 @@ function escHtml(s) {
 const CSS = `
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{min-height:100dvh;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;color:#111827;line-height:1.8}
-a{color:#1a73e8}.wrap{max-width:var(--oa-content);margin:0 auto;padding:0 16px}
+a{color:#1a73e8}.wrap{max-width:var(--oa-content);margin:0 auto;padding:0 var(--oa-gutter)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;font-weight:800;flex:none}
 .brand img{width:34px;height:34px;border-radius:50%;flex:none;display:block}.brand-name{display:flex;align-items:center;gap:7px}.brand-name b{font-size:19px;color:#111;font-weight:800;letter-spacing:-.5px}.brand-name b em{font-style:normal;color:#1a73e8}.brand-name .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}.brand-name small{font-size:13px;color:#6b7280;font-weight:400}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:8px 0;margin:0 auto 2px}
