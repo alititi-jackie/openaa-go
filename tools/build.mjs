@@ -69,6 +69,9 @@ function build(sync){
      /install.js is retired in favour of assets/go-shell.js below. */
   $('link[href="/footer.css"],script[src="/install.js"]').remove();
   $('head').append('<link rel="stylesheet" href="/openaa-ui-inner.css">');
+  /* Go-owned frame trial: white surround + hairline pillar borders,
+     overriding the shared frame locally (see assets/go-frame.css). */
+  $('head').append('<link rel="stylesheet" href="/assets/go-frame.css">');
   if(process.env.OA_PREVIEW==='1')$('html').attr('data-oa-preview','');
   $('head').append('<link rel="stylesheet" href="/assets/openaa-ui/theme.css"><script src="/assets/openaa-ui/config.js"></script><script src="/assets/openaa-ui/theme.js"></script>');
   for(const name of ['install','floating-navigation','toast',...(['guides','travel'].includes(s.id)?['progress']:[])]){
