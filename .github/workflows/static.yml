@@ -33,7 +33,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --ignore-scripts --no-save --no-package-lock cheerio@1.0.0 pinyin-pro@3.26.0 playwright@1.51.1
+      - run: npm install --ignore-scripts --no-save --no-package-lock cheerio@1.0.0 pinyin-pro@3.26.0 playwright@1.51.1 astro@5.16.6 typescript@5.9.3
       - run: node tools/build.mjs
         env:
           OA_PREVIEW: ${{ github.event_name == 'pull_request' && '1' || '0' }}
@@ -49,6 +49,13 @@ jobs:
           name: go-v2-preview
           path: dist/
           retention-days: 14
+      - name: Verify Astro pilot against the approved baseline
+        if: github.event_name == 'pull_request'
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/go-baseline" fac3ac43603783833b86bdeb798ac8785a2d01f2
+          ln -s "$GITHUB_WORKSPACE/node_modules" "$RUNNER_TEMP/go-baseline/node_modules"
+          (cd "$RUNNER_TEMP/go-baseline" && OA_PREVIEW=1 node tools/build.mjs)
+          node tools/check-astro-pilot.mjs "$RUNNER_TEMP/go-baseline/dist"
       - name: Upload artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

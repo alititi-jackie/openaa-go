@@ -1,0 +1,9 @@
+---
+import { getEntry } from 'astro:content';
+import Guide from '../../layouts/Guide.astro';
+const {data}= (await getEntry('guideHubs','hub'))!;
+---
+<Guide page={data} kind="hub">
+<a {...data.hero.attrs}><h1>{data.hero.heading}</h1><p>{data.hero.description}</p></a>
+{data.groups.map(group=><section class="idx-sec collapsed" id={group.id}><h2>{group.heading}</h2><div class="sec-body"><div class="sec-inner"><Fragment set:html={group.intro}/><ul>{group.links.map(item=><li><a href={item.url}><span class="n">{item.number}</span>{item.label}</a></li>)}</ul></div></div></section>)}
+</Guide>
