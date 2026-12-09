@@ -118,23 +118,19 @@ body {
   .title, .section-head { padding-right: 12px; padding-left: 12px; }
 }
 
-/* Nav channel: one outer gutter, aligned with the category navigation. */
-html body:has(.nav-categories) .shell {
+/* Nav channel: one outer gutter, aligned with the category navigation
+   (ui .oa-subnav, max-width 1016px). */
+html body:has(.oa-subnav) .shell {
   box-sizing: border-box;
   width: calc(100% - 24px);
   max-width: 1016px;
   margin-inline: auto;
   padding-inline: 0;
 }
-html body:has(.nav-categories) .shell > .main {
+html body:has(.oa-subnav) .shell > .main {
   box-sizing: border-box;
   width: 100%;
   padding: 14px 0 28px;
-}
-html body .sitenav.nav-categories {
-  box-sizing: border-box;
-  width: calc(100% - 24px);
-  max-width: 1016px;
 }
 @media (max-width: 640px) {
   .hero { padding: 16px 12px; }

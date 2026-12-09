@@ -145,7 +145,6 @@ var f=document.createElement("textarea");f.value=EMAIL;f.setAttribute("readonly"
 });
 })();
 </script>
-<script src="/install.js" defer=""></script>
 <script>
 (function(){var button=document.getElementById("share-page");if(!button)return;var toast=document.querySelector(".share-toast");if(!toast){toast=document.createElement("div");toast.className="share-toast";document.body.appendChild(toast);}var timer;function show(m){toast.textContent=m;toast.classList.add("is-visible");clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove("is-visible")},2200)}button.addEventListener("click",async function(){var url=window.location.href;if(typeof navigator.share==="function"){try{await navigator.share({title:document.title,url:url});return}catch(e){if(e&&e.name==="AbortError")return}}try{await navigator.clipboard.writeText(url);show("页面链接已复制")}catch(e){show("请复制浏览器地址栏中的链接")}});})();
 </script>

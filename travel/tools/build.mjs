@@ -80,7 +80,6 @@ function layout({ title, desc, canon, nav, body, jsonld }) {
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.ico">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/footer.css">
 <style>${CSS}</style>
 ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -122,7 +121,6 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
   });
 })();
 </script>
-<script src="/install.js" defer></script>
 </body>
 </html>`;
 }

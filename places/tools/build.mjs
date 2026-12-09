@@ -75,7 +75,6 @@ function layout({ title, desc, canon, nav, body, jsonld }) {
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.ico">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/footer.css">
 <style>${CSS}@media(max-width:380px){.oa-header .oa-brand-word small{white-space:normal;line-height:1.15}.oa-header .oa-brand{min-width:0}.oa-header .oa-brand-word{min-width:0}input[type=search],input[type=text]{min-width:0;max-width:100%}}</style>
 ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -103,7 +102,6 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
   b.addEventListener('click',async function(){if(navigator.share){try{await navigator.share({title:document.title,url:location.href});return}catch(e){if(e&&e.name==='AbortError')return}}await copy()});
 })();
 </script>
-<script src="/install.js" defer></script>
 </body>
 </html>`;
 }

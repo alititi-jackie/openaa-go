@@ -18,8 +18,8 @@ function build(sync){
  }
  process.chdir('dist');
  const node=p=>run(process.execPath,[p],{stdio:'inherit'});
- if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','openaa-ui-inner.css','index.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
- else for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','openaa-ui-inner.css','index.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
+ if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','openaa-ui-inner.css','index.html','404.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
+ else for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','openaa-ui-inner.css','index.html','404.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
 
  for(const s of sections)if(s.build)node(s.build);
  node('travel/tools/validate.mjs');
@@ -35,7 +35,12 @@ function build(sync){
   html=html.replace(/<link\b[^>]*href="(\/assets\/openaa-ui\/[^"]+)"[^>]*>|<script\b[^>]*src="(\/assets\/openaa-ui\/[^"]+)"[^>]*><\/script>/gi,(tag,a,b)=>{const k=a||b;if(seen.has(k))return '';seen.add(k);return tag});
   if(s.id==='home'){
    html=html.replace('<html lang="zh-CN">','<html lang="zh-CN" data-oa-home>').replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/go-home.css"><script src="/assets/openaa-ui/config.js"></script><script src="/assets/openaa-ui/theme.js"></script></head>');
+   /* /install.js retired: the home page registers its SW inline and binds its
+      sites menu via assets/home-actions.js (OpenAAUI.bindMenu), so the legacy
+      tag is dead weight here. Source index.html stays untouched. */
+   html=html.replace(/<script src="\/install\.js" defer=""><\/script>|<script src="\/install\.js" defer><\/script>/,'');
    assert(html.includes('data-oa-home')&&!html.includes('const festivals='));
+   assert(!html.includes('src="/install.js"')&&html.includes('serviceWorker')&&html.includes('home-actions.js'));
    write(p,html);continue
   }
   const $=load(html);
@@ -50,7 +55,7 @@ function build(sync){
   header('#sitesMenu').html(menu);header('[data-sites-btn]').html(read('assets/openaa-ui/grid.svg'));header('#share-page').html(read('assets/openaa-ui/share.svg'));
   $('[data-go-header]').replaceWith(header.html());
   $('.oa-header').after('<nav class="oa-sitenav" aria-label="全站导航"><div class="oa-sitenav-in">'+links(nav.map(x=>[x.label,x.href,x.id]),s.id)+'</div></nav>');
-  if(s.children)$('nav.nav-categories').html('<div class="sitenav-in">'+links(s.children.map(([l,u])=>[l,u,u]),'/'+p)+'</div>');
+  if(s.children){const sub=$('nav.nav-categories');assert.equal(sub.length,1,p);sub.attr('class','oa-subnav');sub.html('<div class="oa-subnav-in">'+links(s.children.map(([l,u])=>[l,u,u]),'/'+p)+'</div>');}
   const footer=load(read('tools/footer.tpl'),null,false);
   footer('nav').first().html('<a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="/feedback/?site=go">联系与反馈</a><button type="button" class="uft-install" data-install hidden>添加到桌面</button>');
   footer('nav').last().html(family);
@@ -58,6 +63,11 @@ function build(sync){
   $('[data-go-footer]').replaceWith(footer.html());
   $('.crumbs,.breadcrumb,nav[aria-label="面包屑"]').addClass('oa-crumbs');
   $('link[href*="openaa-ui-inner.css"],link[href^="/assets/openaa-ui/"],script[src^="/assets/openaa-ui/"]:not([src$="actions.js"])').remove();
+  /* Go-owned shell leftovers: inner pages take their frame/footer styles from
+     openaa-ui-inner.css, so the legacy /footer.css link (whose @import would
+     load inner.css a second time) is dropped here; the home page keeps it.
+     /install.js is retired in favour of assets/go-shell.js below. */
+  $('link[href="/footer.css"],script[src="/install.js"]').remove();
   $('head').append('<link rel="stylesheet" href="/openaa-ui-inner.css">');
   if(process.env.OA_PREVIEW==='1')$('html').attr('data-oa-preview','');
   $('head').append('<link rel="stylesheet" href="/assets/openaa-ui/theme.css"><script src="/assets/openaa-ui/config.js"></script><script src="/assets/openaa-ui/theme.js"></script>');
@@ -66,6 +76,9 @@ function build(sync){
    if(name!=='toast')$('head').append('<link rel="stylesheet" href="'+base+'.css">');
    $('head').append('<script defer src="'+base+'.js"></script>');
   }
+  if(s.id==='nav')$('head').append('<link rel="stylesheet" href="/assets/openaa-ui/subnav.css">');
+  if(s.id==='guides')$('head').append('<link rel="stylesheet" href="/assets/openaa-ui/progress-reading.css"><script defer src="/assets/openaa-ui/progress-reading.js"></script>');
+  $('head').append('<script defer src="/assets/go-shell.js"></script>');
   for(const sel of ['.oa-header','.oa-footer','nav[aria-label="全站导航"]','#sitesMenu','#share-page'])assert.equal($(sel).length,1,p+' '+sel);
   const url=$('link[rel=canonical]').attr('href');
   if(s.search&&url&&!/noindex/i.test($('meta[name=robots]').attr('content')||''))index.push({url,title:$('title').text()});
