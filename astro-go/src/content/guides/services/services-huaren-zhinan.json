@@ -1,0 +1,195 @@
+{
+  "title": "纽约华人本地服务全指南（2026版）｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "刚到纽约，人生地不熟，找律师、会计、月嫂、装修、保洁从哪下手？这篇2026版总指南按8大类整理找人渠道、价格区间和通用避坑三原则，一篇收藏备用。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约华人本地服务全指南（2026版）"
+    },
+    {
+      "property": "og:description",
+      "content": "刚到纽约，人生地不熟，找律师、会计、月嫂、装修、保洁从哪下手？这篇2026版总指南按8大类整理找人渠道、价格区间和通用避坑三原则，一篇收藏备用。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/services/services-huaren-zhinan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/services/services-huaren-zhinan.html",
+  "category": {
+    "id": "services",
+    "label": "本地服务指南",
+    "section": "纽约本地服务"
+  },
+  "tag": "🔧 本地服务",
+  "accent": "#d97706",
+  "heading": "纽约华人本地服务全指南（2026版）",
+  "description": "刚到纽约，人生地不熟，找律师、会计、月嫂、装修、保洁从哪下手？这篇2026版总指南按8大类整理找人渠道、价格区间和通用避坑三原则，一篇收藏备用。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "本地服务指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/services?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=services-huaren-zhinan",
+    "ariaLabel": "进入纽约本地服务",
+    "emoji": "🔧",
+    "title": "纽约本地服务",
+    "sub": "点击即可进入查看OpenAA本地服务信息"
+  },
+  "lead": "初到纽约，最头疼的不是想家，而是“找人”：生孩子找月嫂、房子漏水找装修、被开罚单找律师……英文不好、人生地不熟，很容易病急乱投医。这篇2026版总指南，把华人最常用的8大类本地服务、去哪找、大概多少钱、怎么防坑浓缩成一篇，收藏备用不吃亏。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "8大类服务速查表"
+    },
+    {
+      "t": "p",
+      "html": "<strong>律师</strong>：移民、车祸、买房，查执照上nycourts.gov，免费移民法律热线800-354-0365。<strong>会计报税</strong>：认准PTIN，警惕幽灵报税人。<strong>月嫂</strong>：约3000-6000美元/月，26天/42天看恢复情况。<strong>装修</strong>：查DCWP的Home Improvement Contractor执照，分期付款、尾款验收后再付。<strong>保洁</strong>：约25-50美元/小时，先试一次再定长期。<strong>驾校陪练</strong>：单节约50-80美元，路考租车约150-300美元。<strong>保险</strong>：查DFS执照，先比价再下单。<strong>翻译公证</strong>：翻译认证约30-80美元/份。价格均为2026年左右区间，签约前多方核实。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "找人4大渠道：从靠谱到将就"
+    },
+    {
+      "t": "p",
+      "html": "第一梯队是<strong>朋友熟人推荐</strong>：用过的人背书，信息最真实，多问细节别只问“好不好”。第二是<strong>官方和半官方渠道</strong>：311、nyc.gov各板块、律师协会转介（1-212-626-7373）、MOIA热线，免费且权威。第三是<strong>华人微信群和论坛</strong>：信息量大、中文沟通，但广告和托多，要交叉验证。第四是<strong>Yelp、Google评价和Nextdoor</strong>：看差评比看好评重要，重点看商家怎么回复差评。无论哪个渠道，<strong>大额消费前至少对比两家</strong>。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "通用避坑三原则"
+    },
+    {
+      "t": "p",
+      "html": "原则一：<strong>先验资质再谈钱</strong>——律师查州法院、装修查DCWP执照、保险查DFS执照、会计查PTIN，拿不出资质的直接pass。原则二：<strong>大事必须签书面合同</strong>——总价、工期/服务期、付款节点、售后保修写清楚，中文可作对照、英文版为准，口头承诺一律不认。原则三：<strong>钱分批付、尾款是筹码</strong>——定金+中期+尾款是行规，尾款验收满意后再付。凡是要求一次性付全款、只收现金、催你“今天不定就没优惠”的，基本都是坑。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "紧急情况求助资源"
+    },
+    {
+      "t": "p",
+      "html": "收藏这几个号码：<strong>911</strong>（报警、火警、急救，紧急情况首选）；<strong>311</strong>（纽约市政服务，噪音、房东纠纷、消费投诉，非紧急）；<strong>800-354-0365</strong>（MOIA移民法律热线，免费保密中文服务）；<strong>988</strong>（心理危机干预）。被骗了怎么办：金额小的向NYC DCWP投诉（有执照的商家最怕这个），金额大的报警+咨询律师，移民诈骗可向州总检察长办公室（ag.ny.gov）举报。记住：<strong>在美国，投诉和报警是消费者的正常权利，别怕麻烦</strong>。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "刚到纽约，人生地不熟，第一步该干什么？",
+          "a": "先存好911、311两个号码，再加几个本地华人微信群。租房签约、找工作、孩子入学前，先在群里问一圈、查一下相关攻略，能避开大部分新人坑。"
+        },
+        {
+          "q": "找华人商家还是美国商家？",
+          "a": "语言和文化相关的（律师、会计、月嫂、驾校）优先华人，沟通成本低；标准化服务（保洁、修车、快递）可以都比比价。关键不是族裔，是资质、合同和口碑。"
+        },
+        {
+          "q": "被华人商家坑了，投诉有用吗？",
+          "a": "有用。有执照的向发证机构投诉（装修找DCWP、保险找DFS）；没执照的先报警，金额大的找律师。微信群曝光也有用，但注意只陈述事实、别编造，避免反被告诽谤。"
+        },
+        {
+          "q": "这些服务价格每年变吗？",
+          "a": "会变，人工类服务这几年一直在涨。本文价格是2026年左右的市场区间，具体以下单时的实际报价为准，签约前多问两家、别拿几年前的攻略当现价。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.nyc.gov/311",
+          "label": "纽约市 311 服务"
+        },
+        {
+          "href": "https://www.nyc.gov/immigrants",
+          "label": "纽约市长移民事务办公室（MOIA）"
+        },
+        {
+          "href": "https://www.nyc.gov/dcwp",
+          "label": "纽约市消费者保护局 DCWP"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔧 本地服务板块更多指南",
+    "links": [
+      {
+        "href": "services-huaren-lvshi.html",
+        "label": "纽约华人律师怎么找？5类常办业务"
+      },
+      {
+        "href": "services-kuaiji-baoshui.html",
+        "label": "在美华人会计报税怎么找？4个避坑"
+      },
+      {
+        "href": "services-yuesao-jiage.html",
+        "label": "在美国请月嫂多少钱？2026行情"
+      },
+      {
+        "href": "services-zhuangxiu-fangpian.html",
+        "label": "在美找华人装修队怎么防坑？"
+      },
+      {
+        "href": "services-baojie-ayi.html",
+        "label": "纽约华人保洁阿姨怎么找？"
+      },
+      {
+        "href": "services-jiaxiao-peilian.html",
+        "label": "纽约华人驾校陪练怎么找？"
+      },
+      {
+        "href": "services-yimin-lvshi.html",
+        "label": "移民律师咨询流程和费用详解"
+      },
+      {
+        "href": "services-baoxian-daili.html",
+        "label": "在美国买保险找华人代理靠谱吗"
+      },
+      {
+        "href": "services-fanyi-gongzheng.html",
+        "label": "文件翻译公证去哪办？流程详解"
+      }
+    ]
+  }
+}

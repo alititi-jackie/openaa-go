@@ -1,0 +1,187 @@
+{
+  "title": "美国lease签约前必看的10条｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国签租房合同（lease）前，这10条一定要逐字看清：租期租金、押金、维修责任、提前解约、转租、宠物、室友条款等。一字之差可能让你损失几千美元。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国lease签约前必看的10条"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国签租房合同（lease）前，这10条一定要逐字看清：租期租金、押金、维修责任、提前解约、转租、宠物、室友条款等。一字之差可能让你损失几千美元。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/housing/housing-lease-hetong.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/housing/housing-lease-hetong.html",
+  "category": {
+    "id": "housing",
+    "label": "房屋指南",
+    "section": "纽约租房房屋信息"
+  },
+  "tag": "🏠 房屋",
+  "accent": "#16a34a",
+  "heading": "美国lease签约前必看的10条",
+  "description": "在美国签租房合同（lease）前，这10条一定要逐字看清：租期租金、押金、维修责任、提前解约、转租、宠物、室友条款等。一字之差可能让你损失几千美元。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "房屋指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/housing?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=housing-lease-hetong",
+    "ariaLabel": "进入纽约租房房屋信息",
+    "emoji": "🏠",
+    "title": "纽约租房房屋信息",
+    "sub": "点击即可进入查看OpenAA房屋信息"
+  },
+  "lead": "Lease是英文法律文件，很多华人看不懂就直接签了，出问题才发现处处是坑。这篇把最重要的10条挑出来，签约前对照着一条条核对，花半小时，能省几千美元。涵盖租金押金、租期解约、维修责任、室友宠物四大类，签约前务必逐条确认。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "钱的事：租金、押金和费用（第1-4条）"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第1条：月租金额和交租日期</strong>，确认数字和每月几号交，有没有滞纳金。<strong>第2条：押金金额</strong>，纽约州上限为一个月租金，多收违法。<strong>第3条：申请费</strong>，纽约州上限20美元。<strong>第4条：中介费和杂费</strong>，FARE法案生效后房东的中介不能向你收费，合同里必须列明你要付的所有费用，看到不明收费直接问。另外看清租金是否包含水电暖气，纽约老楼多包暖气和热水，新公寓常不包，每月差一两百。自动扣款可设，但留好取消方式。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "租期与解约：提前走要赔多少（第5-6条）"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第5条：租期和续约通知期</strong>，看清起止日期，以及不续租要提前多久书面通知（常见30-60天），错过通知期可能被自动续约或扣钱。<strong>第6条：提前解约和转租条款</strong>，这是最容易被坑的一条：提前搬走要赔几个月租金？允不允许转租（sublease）？需不需要房东书面同意？华人换工作、回国常遇到这条，签约前想清楚。持工作签证的华人要特别注意：万一被裁员或调动，提前解约条款就是救命稻草。宁可签约时多谈，不可事后硬扛。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "谁修东西：维修责任划分（第7-8条）"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第7条：房东的维修责任</strong>，结构、大型电器、暖气热水这类归房东，纽约市还规定供暖季（10月1日到次年5月31日）必须供暖。<strong>第8条：租客的小修责任</strong>，比如换灯泡、通下水道归谁，写清楚免扯皮。另外注意：报修一定要留书面记录（邮件短信），口头报修日后说不清。纽约市规定房东必须在合理时间内维修，暖气热水问题可打311投诉。自己修之前先书面通知房东，留好发票。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "人和宠：室友、宠物与保险（第9-10条）"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第9条：室友和宠物政策</strong>，室友要不要上lease？能不能养宠物、有没有额外押金？偷偷养宠被发现可能算违约。<strong>第10条：租客保险</strong>，很多大楼强制要求买renter's insurance，一年一两百美元，保你的财物和意外责任，建议买。签约前最后一步：<strong>把房东口头承诺的全部写进合同</strong>，口头的在法庭上不算数。租客保险一年通常一两百美元，覆盖被盗、水管爆裂等，房东的保险不保你的东西。这笔钱别省，关键时刻能救命。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "房东口头承诺的能算数吗？",
+          "a": "不算数。所有承诺——换电器、刷墙、免一个月房租——都必须写进lease并双方签字。口头承诺出纠纷时无法举证，等于没说过。"
+        },
+        {
+          "q": "lease是英文看不懂怎么办？",
+          "a": "别裸签。找懂英文的朋友逐条翻译，或花几百美元请律师看一遍。重点看本文列的10条，其他条款快速过。签完一定要拿一份复印件留存。"
+        },
+        {
+          "q": "可以要求修改lease条款吗？",
+          "a": "可以谈。lease是双方协议，不是房东单方面说了算。比如养宠条款、提前解约条件都可以协商，谈妥后书面修改、双方签字确认。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://it.hcr.ny.gov/chinese-fact-sheet-9",
+          "label": "HCR中文情况说明书"
+        },
+        {
+          "href": "https://ru.ag.ny.gov/sites/default/files/publications/tenantrights-chinese.pdf",
+          "label": "纽约州检察长租客权利指南（中文）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🏠 房屋板块更多指南",
+    "links": [
+      {
+        "href": "housing-niuyue-zufang-qudao.html",
+        "label": "纽约租房去哪找？4个靠谱渠道"
+      },
+      {
+        "href": "housing-zufang-fangpian.html",
+        "label": "纽约租房防骗：6种常见套路"
+      },
+      {
+        "href": "housing-yajin-tuikuan.html",
+        "label": "美国租房押金能退吗？退押金攻略"
+      },
+      {
+        "href": "housing-falasheng-zufang.html",
+        "label": "法拉盛租房多少钱？2026行情"
+      },
+      {
+        "href": "housing-hezu-zhuyi.html",
+        "label": "在美国跟人合租要注意什么？"
+      },
+      {
+        "href": "housing-fangdong-shaixuan.html",
+        "label": "在美国当房东怎么筛选租客？"
+      },
+      {
+        "href": "housing-zuba-chuli.html",
+        "label": "遇到租霸怎么办？房东应对指南"
+      },
+      {
+        "href": "housing-maifang-shoufu.html",
+        "label": "在美国买房首付要准备多少？"
+      },
+      {
+        "href": "housing-huaren-zhinan.html",
+        "label": "在美华人租房全指南（2026版）"
+      }
+    ]
+  }
+}

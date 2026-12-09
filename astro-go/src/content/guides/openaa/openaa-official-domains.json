@@ -1,0 +1,186 @@
+{
+  "title": "OpenAA 官方域名大全：CN、US、APP、VIP、NEWS、WORK、TOP｜OpenAA 生活指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "theme-color",
+      "content": "#ffffff"
+    },
+    {
+      "name": "description",
+      "content": "OpenAA 官方域名与网站入口说明，集中介绍 openaa.com、openaa.cn、openaa.us、openaa.app、openaa.vip、openaa.news、openaa.work 和 openaa.top，以及 OpenAA 的华人生活服务。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "OpenAA 官方域名大全：CN、US、APP、VIP、NEWS、WORK、TOP"
+    },
+    {
+      "property": "og:description",
+      "content": "OpenAA 官方域名与网站入口说明，集中介绍 openaa.com、openaa.cn、openaa.us、openaa.app、openaa.vip、openaa.news、openaa.work 和 openaa.top，以及 OpenAA 的华人生活服务。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/openaa/openaa-official-domains.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/openaa/openaa-official-domains.html",
+  "category": {
+    "id": "openaa",
+    "label": "OpenAA 品牌专题",
+    "section": "OpenAA 品牌指南"
+  },
+  "tag": "官方域名 · 品牌说明",
+  "accent": "#1a73e8",
+  "heading": "OpenAA 官方域名大全",
+  "description": "OpenAA 官方域名与网站入口说明，集中介绍 openaa.com、openaa.cn、openaa.us、openaa.app、openaa.vip、openaa.news、openaa.work 和 openaa.top，以及 OpenAA 的华人生活服务。",
+  "publishedAt": "2026-10-17",
+  "updatedAt": "2026-10-17",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "OpenAA 品牌专题",
+      "current": true
+    }
+  ],
+  "lead": "<p>如果你在搜索 OpenAA CN、CN OpenAA、OpenAA US、OpenAA App 或 OpenAA News，这篇页面可以帮助你确认 OpenAA 的品牌域名，并找到对应的官方网站入口。以下列出的域名均属于 OpenAA 品牌。</p>",
+  "blocks": [
+    {
+      "t": "toc",
+      "title": "本文目录"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "OpenAA 的主网站是什么？"
+    },
+    {
+      "t": "p",
+      "html": "<a href=\"https://openaa.com/\">OpenAA.com</a> 是 OpenAA 的主网站，也是了解 OpenAA 美国华人生活平台及其服务的主要入口。平台围绕在美华人的生活需求，提供招聘、房屋、二手市场、本地服务、资讯与实用工具等内容。"
+    },
+    {
+      "t": "p",
+      "html": "建议先从主网站或 <a href=\"https://go.openaa.com/\">OpenAA Go 导航</a>进入，再根据实际需要打开具体服务页面。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "OpenAA 官方域名列表"
+    },
+    {
+      "t": "table",
+      "html": "<table><thead><tr><th>域名</th><th>所属品牌</th><th>入口说明</th></tr></thead><tbody>\n<tr><td><a href=\"https://openaa.com/\">openaa.com</a></td><td>OpenAA</td><td>主网站与综合生活服务入口</td></tr>\n<tr><td><a href=\"https://openaa.cn/\">openaa.cn</a></td><td>OpenAA</td><td>OpenAA 品牌域名</td></tr>\n<tr><td><a href=\"https://openaa.us/\">openaa.us</a></td><td>OpenAA</td><td>OpenAA 品牌域名</td></tr>\n<tr><td><a href=\"https://openaa.app/\">openaa.app</a></td><td>OpenAA</td><td>App / 手机访问相关入口</td></tr>\n<tr><td><a href=\"https://openaa.vip/\">openaa.vip</a></td><td>OpenAA</td><td>会员相关入口</td></tr>\n<tr><td><a href=\"https://openaa.news/\">openaa.news</a></td><td>OpenAA</td><td>新闻与资讯相关入口</td></tr>\n<tr><td><a href=\"https://openaa.work/\">openaa.work</a></td><td>OpenAA</td><td>工作与招聘相关入口</td></tr>\n<tr><td><a href=\"https://openaa.top/\">openaa.top</a></td><td>OpenAA</td><td>OpenAA 品牌域名</td></tr>\n</tbody></table>"
+    },
+    {
+      "t": "p",
+      "html": "域名归属说明用于帮助用户识别 OpenAA 品牌。各网址当前展示的具体内容和功能，应以打开后的实际页面为准；如页面功能调整，建议以 OpenAA 主网站和导航页的最新说明为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "怎样搜索 OpenAA CN 或 CN OpenAA？"
+    },
+    {
+      "t": "p",
+      "html": "用户输入域名后缀在前或在后的不同写法，例如“OpenAA CN”“CN OpenAA”“OpenAA US”“US OpenAA”，通常是在寻找同一个品牌的相关网站。本文统一说明这些域名与 OpenAA 的品牌关系，并提供可直接访问的链接。"
+    },
+    {
+      "t": "p",
+      "html": "为了更快找到服务，也可以直接搜索“OpenAA 招聘”“OpenAA 华人生活平台”或从 <a href=\"https://go.openaa.com/\">OpenAA Go</a>进入相关分类。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "从哪里进入 OpenAA 的具体服务？"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<a href=\"https://openaa.com/jobs\">OpenAA 招聘</a>：查看工作机会或招聘信息。",
+        "<a href=\"https://openaa.com/housing\">OpenAA 房屋</a>：查找租房及房屋相关信息。",
+        "<a href=\"https://openaa.com/marketplace\">OpenAA 二手市场</a>：浏览二手买卖信息。",
+        "<a href=\"https://go.openaa.com/\">OpenAA Go 导航</a>：查找更多网站入口、生活指南和实用工具。"
+      ]
+    },
+    {
+      "t": "faq",
+      "id": "faq",
+      "items": [
+        {
+          "q": "这些域名都属于 OpenAA 吗？",
+          "a": "是。本文列出的 openaa.com、openaa.cn、openaa.us、openaa.app、openaa.vip、openaa.news、openaa.work 和 openaa.top 均属于 OpenAA 品牌。"
+        },
+        {
+          "q": "OpenAA 的主网站是哪个？",
+          "a": "OpenAA.com 是主网站。若要查找具体服务，也可以从 OpenAA Go 导航进入。"
+        },
+        {
+          "q": "搜索 CN OpenAA 和 OpenAA CN 应该访问哪里？",
+          "a": "可以先查看本页域名清单，再点击对应域名；需要综合服务时，优先访问 OpenAA.com 或 OpenAA Go。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "plain": "域名及功能说明以各官方网站当前页面为准。"
+    }
+  ],
+  "related": {
+    "heading": "继续了解 OpenAA",
+    "links": [
+      {
+        "href": "./openaa-official-domains.html",
+        "label": "官方域名大全"
+      },
+      {
+        "href": "./what-is-openaa.html",
+        "label": "OpenAA 是什么"
+      },
+      {
+        "href": "./openaa-app-guide.html",
+        "label": "App 与手机使用"
+      },
+      {
+        "href": "./openaa-site-navigation.html",
+        "label": "网站导航"
+      },
+      {
+        "href": "./openaa-brand-and-services.html",
+        "label": "品牌与服务介绍"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "title": "在美国哪里发招聘信息？华人老板招工渠道对比｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国做华人生意的老板，招工信息发去哪效果最好？对比168、微信群、Indeed和OpenAA：要不要钱、要不要注册、能被多少人看到。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国哪里发招聘信息？华人老板招工渠道对比"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国做华人生意的老板，招工信息发去哪效果最好？对比168、微信群、Indeed和OpenAA：要不要钱、要不要注册、能被多少人看到。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/jobs/jobs-fabu-zhaopin-qudao.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/jobs/jobs-fabu-zhaopin-qudao.html",
+  "category": {
+    "id": "jobs",
+    "label": "招聘指南",
+    "section": "招聘求职"
+  },
+  "tag": "🔍 招聘求职",
+  "accent": "#1a73e8",
+  "heading": "在美国哪里发招聘信息？华人老板招工渠道对比",
+  "description": "在美国做华人生意的老板，招工信息发去哪效果最好？对比168、微信群、Indeed和OpenAA：要不要钱、要不要注册、能被多少人看到。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "招聘指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/jobs/publish?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=post-guides&utm_content=jobs-fabu-zhaopin-qudao",
+    "ariaLabel": "免费发布招聘信息",
+    "emoji": "📢",
+    "title": "免费发布招聘信息",
+    "sub": "注册即发，职位展示给在美华人看"
+  },
+  "lead": "在美国开中餐馆、超市、装修队，最头疼的往往不是没生意，而是招不到人。招工信息发去哪，直接决定能不能招到合适的华人员工。这篇把华人老板最常用的四个渠道摆在一起比一比：<strong>168、微信群、Indeed和OpenAA</strong>，从费用、中文支持、信息留存几个维度看，帮你选对地方发。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "华人老板招工的真实场景"
+    },
+    {
+      "t": "p",
+      "html": "在美国做华人生意招人，和主流公司招人是两回事。<strong>要中文</strong>：服务员、厨师、打包员、装修小工，日常沟通靠中文，英文招聘网站上很难找到对的人。<strong>要快</strong>：餐馆周末缺人手，恨不得今天发、明天就有人来试工。<strong>要省</strong>：小本生意，不想为一条招工信息花大钱。搞清楚这三个特点，再看渠道对比才有意义。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "四个招工渠道对比"
+    },
+    {
+      "t": "p",
+      "html": "<strong>华人168</strong>：北美华人常用的生活服务平台，有招聘板块，中文界面，对华人商家比较友好，具体发帖规则以平台最新说明为准。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>微信群</strong>：本地华人微信群、行业群，发一条消息几分钟就有回复，速度最快。但信息半天就沉底，新人进群看不到历史消息，覆盖面只限群成员。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Indeed</strong>：美国主流招聘网站，流量大，但英文为主，投来的简历大多英文背景，和华人小生意的需求错位比较严重。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>OpenAA</strong>：<a href=\"https://openaa.com/jobs?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=post-guides&amp;utm_content=jobs-fabu-zhaopin-qudao\" target=\"_blank\" rel=\"noopener\">OpenAA招聘板块</a>面向在美华人，<strong>发布免费</strong>，中文界面。发布需要注册账号，浏览职位不需要注册。目前没有预先审核机制，信息长期保留，还能被搜索引擎搜到，不会像群消息一样沉底。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "微信群发招聘的三个坑"
+    },
+    {
+      "t": "p",
+      "html": "很多老板习惯只在微信群发招聘，图的是快，但有三个坑：<strong>一是沉得快</strong>，群里一天几百条消息，招工信息半天就被刷没了；<strong>二是搜不到</strong>，求职者想按“法拉盛 厨师”这样的关键词找，微信群里没法精准搜；<strong>三是出了群就看不见</strong>，新加群的人看不到你上周发的信息。急招时微信群可以发，但别只发微信群。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "在OpenAA免费发招聘"
+    },
+    {
+      "t": "p",
+      "html": "在OpenAA发招聘很简单：<strong>第一步注册账号</strong>（浏览不需要注册，发布需要）；<strong>第二步打开<a href=\"https://openaa.com/jobs/publish?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=post-guides&amp;utm_content=jobs-fabu-zhaopin-qudao\" target=\"_blank\" rel=\"noopener\">招聘发布页</a>填职位信息</strong>，标题写清职位＋区域＋薪资范围，联系方式留电话或微信；<strong>第三步提交发布</strong>，信息会展示在招聘板块，长期保留。记住一条红线：信息必须真实，虚假、违规的一经发现会被下架。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "在OpenAA发招聘要钱吗？",
+          "a": "不要钱，发布免费。"
+        },
+        {
+          "q": "发招聘一定要注册吗？",
+          "a": "是的，发布需要注册账号；但浏览职位信息不需要注册，打开就能看。"
+        },
+        {
+          "q": "发完多久能显示出来？",
+          "a": "目前没有预先审核机制，提交后一般会直接展示在招聘板块。"
+        },
+        {
+          "q": "信息写错了或者招到人了怎么办？",
+          "a": "虚假或违规信息会被下架。招到人后建议及时更新或删除，避免接到无效咨询。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📢 招聘求职更多指南",
+    "links": [
+      {
+        "href": "jobs-canguan-zhaogong-fabu.html",
+        "label": "纽约中餐馆招工去哪发？老板招人实操指南"
+      },
+      {
+        "href": "jobs-naichadian-zhaogong.html",
+        "label": "纽约奶茶店华人超市招工信息去哪看？"
+      }
+    ]
+  }
+}

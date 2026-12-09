@@ -1,0 +1,191 @@
+{
+  "title": "在美找华人装修队怎么防坑？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国装修找华人施工队，沟通顺但坑也不少。本文讲纽约市执照怎么查、低价增项等4种常见套路，以及合同里必须写死的5条，帮你避开装修纠纷。常见套路，以及合同里必须写死的5条，帮你避开装修纠纷。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美找华人装修队怎么防坑？"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国装修找华人施工队，沟通顺但坑也不少。本文讲纽约市执照怎么查、低价增项等4种常见套路，以及合同里必须写死的5条，帮你避开装修纠纷。常见套路，以及合同里必须写死的5条，帮你避开装修纠纷。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/services/services-zhuangxiu-fangpian.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/services/services-zhuangxiu-fangpian.html",
+  "category": {
+    "id": "services",
+    "label": "本地服务指南",
+    "section": "纽约本地服务"
+  },
+  "tag": "🔧 本地服务",
+  "accent": "#d97706",
+  "heading": "在美找华人装修队怎么防坑？",
+  "description": "在美国装修找华人施工队，沟通顺但坑也不少。本文讲纽约市执照怎么查、低价增项等4种常见套路，以及合同里必须写死的5条，帮你避开装修纠纷。常见套路，以及合同里必须写死的5条，帮你避开装修纠纷。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "本地服务指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/services?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=services-zhuangxiu-fangpian",
+    "ariaLabel": "进入纽约本地服务",
+    "emoji": "🔧",
+    "title": "纽约本地服务",
+    "sub": "点击即可进入查看OpenAA本地服务信息"
+  },
+  "lead": "厨房翻新、卫生间改造、 basement 装修……在美华人装修多爱找华人施工队，语言通、价格实在。但这个行业纠纷最多：拖工期、乱增项、收钱跑路。这篇把纽约市的执照要求、4种常见套路和合同要点讲清楚，装修前先看，看完再签约。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "先查执照：纽约市有硬性要求"
+    },
+    {
+      "t": "p",
+      "html": "在纽约市做家庭装修，承包商必须持有市消费者保护局（DCWP）颁发的 <strong>Home Improvement Contractor 执照</strong>。签约前去 nyc.gov/dcwp 查对方执照是否有效、有无投诉记录。无执照的“游击队”报价可能便宜两三成，但出了问题你几乎没有追索渠道。涉及水电煤气的改造，还要确认有对应的专项执照。记住：<strong>敢不敢给你看执照，是筛选施工队的第一道关</strong>。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "4种常见套路要认清"
+    },
+    {
+      "t": "p",
+      "html": "一是<strong>低价切入、施工中疯狂增项</strong>：报价时故意漏项，开工后“这个也要加钱、那个也要加钱”。二是<strong>口头承诺不兑现</strong>：说好用品牌材料，实际以次充好。三是<strong>拖工期</strong>：同时接好几个活，你家三天打鱼两天晒网。四是<strong>预付款比例过高</strong>：一开口就要70%-80%预付款，钱到手人就难找了。对策就一条：所有约定落到纸面，增项必须书面签字确认才施工。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "合同里必须写死的5条"
+    },
+    {
+      "t": "p",
+      "html": "1.<strong>总价和付款节点</strong>：分期付，常见如3-3-3-1（开工30%、中期30%、完工30%、验收后10%尾款），尾款一定留到验收满意再付。2.<strong>工期和延期罚则</strong>：开工完工日期写死，延期怎么赔。3.<strong>材料品牌型号</strong>：写具体品牌和规格，不写“高档”“优质”这种虚词。4.<strong>增项流程</strong>：任何增项需业主书面签字，口头的不认。5.<strong>保修条款</strong>：完工后保修多久、漏水开裂谁负责。合同用英文签，中文翻译件可作对照，以英文版为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "施工中的跟进和验收"
+    },
+    {
+      "t": "p",
+      "html": "开工后每周至少去看一次，关键节点（水电封槽前、防水做完后、贴砖前）一定要到场拍照留档。发现问题当场指出并微信文字确认，别只打电话说。验收时带上合同一条条对：插座通不通电、水压正不正常、柜门齐不齐、有没有空鼓开裂。尾款是你的最大筹码，<strong>没验收完不付尾款</strong>，这是行规也是底线。保留所有付款凭证至少两年。另外提醒：纽约市对噪音施工时间有规定（工作日早7点到晚6点），提前和邻居、楼管打招呼，避免被投诉停工。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "华人装修队报价比美国公司便宜很多，能选吗？",
+          "a": "可以，但前提是有执照、签正规合同。便宜两三成正常，便宜一半以上多半是漏项报价或无执照游击队，后期增项和返工的钱加起来可能更贵。"
+        },
+        {
+          "q": "装修预付款付多少合适？",
+          "a": "纽约市法规对预付款有一定限制，行规一般是分期付、首付不超过三分之一。一开口就要七八成预付款的，直接换人。"
+        },
+        {
+          "q": "施工中对方要求加钱，怎么办？",
+          "a": "先看合同：属于原报价范围内的增项，拒绝；确实是新增需求，要求书面报价单、你签字确认后再施工。口头答应的加钱要求，事后不认账你也没辙。"
+        },
+        {
+          "q": "装修完发现漏水，找谁？",
+          "a": "先找施工队按保修条款返修，留好沟通记录。对方耍赖的，可向 NYC DCWP 投诉（有执照的才好投诉），金额大的咨询律师。签合同时把保修期写进去就是为了这一刻。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.nyc.gov/dcwp",
+          "label": "纽约市消费者保护局 DCWP"
+        },
+        {
+          "href": "https://www.nyc.gov/311",
+          "label": "纽约市 311 服务"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔧 本地服务板块更多指南",
+    "links": [
+      {
+        "href": "services-huaren-lvshi.html",
+        "label": "纽约华人律师怎么找？5类常办业务"
+      },
+      {
+        "href": "services-kuaiji-baoshui.html",
+        "label": "在美华人会计报税怎么找？4个避坑"
+      },
+      {
+        "href": "services-yuesao-jiage.html",
+        "label": "在美国请月嫂多少钱？2026行情"
+      },
+      {
+        "href": "services-baojie-ayi.html",
+        "label": "纽约华人保洁阿姨怎么找？"
+      },
+      {
+        "href": "services-jiaxiao-peilian.html",
+        "label": "纽约华人驾校陪练怎么找？"
+      },
+      {
+        "href": "services-yimin-lvshi.html",
+        "label": "移民律师咨询流程和费用详解"
+      },
+      {
+        "href": "services-baoxian-daili.html",
+        "label": "在美国买保险找华人代理靠谱吗"
+      },
+      {
+        "href": "services-fanyi-gongzheng.html",
+        "label": "文件翻译公证去哪办？流程详解"
+      },
+      {
+        "href": "services-huaren-zhinan.html",
+        "label": "纽约华人本地服务全指南（2026版）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "title": "Facebook Marketplace怎么用？华人教程｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "Facebook Marketplace是美国最大的同城二手平台。这篇华人教程讲清注册发布流程、拍照定价技巧、官方禁售规则，以及面交防骗要点，新手照着做就行。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "Facebook Marketplace怎么用？华人教程"
+    },
+    {
+      "property": "og:description",
+      "content": "Facebook Marketplace是美国最大的同城二手平台。这篇华人教程讲清注册发布流程、拍照定价技巧、官方禁售规则，以及面交防骗要点，新手照着做就行。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/marketplace/marketplace-facebook-jiaocheng.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/marketplace/marketplace-facebook-jiaocheng.html",
+  "category": {
+    "id": "marketplace",
+    "label": "二手市场指南",
+    "section": "纽约华人二手市场"
+  },
+  "tag": "🛒 二手",
+  "accent": "#ea580c",
+  "heading": "Facebook Marketplace怎么用？华人教程",
+  "description": "Facebook Marketplace是美国最大的同城二手平台。这篇华人教程讲清注册发布流程、拍照定价技巧、官方禁售规则，以及面交防骗要点，新手照着做就行。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "二手市场指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/marketplace?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=marketplace-facebook-jiaocheng",
+    "ariaLabel": "进入纽约华人二手市场",
+    "emoji": "🛒",
+    "title": "纽约华人二手市场",
+    "sub": "点击即可进入查看OpenAA二手信息"
+  },
+  "lead": "Facebook Marketplace是美国用户量最大的同城二手买卖平台，家具、家电、二手车、婴儿用品应有尽有，而且免费发布。很多刚来美国的华人听说过但没用过——其实流程跟闲鱼很像。这篇从注册、发布、定价到面交，一步步讲清楚，照着做就能上手。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "第一步：找到入口并完善资料"
+    },
+    {
+      "t": "p",
+      "html": "手机打开Facebook App，底部菜单就有Marketplace图标（小房子形状）；电脑端在左侧菜单栏。需要先有一个Facebook账号，<strong>头像用真人照片、资料填完整</strong>，买家更愿意跟资料真实的人交易。新账号建议先正常用几天再发布，避免被系统误判为 spam。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "第二步：发布商品（拍照是关键）"
+    },
+    {
+      "t": "p",
+      "html": "点\"出售\"或\"创建新列表\"，按提示填标题、价格、分类、描述。<strong>照片决定80%的点击率</strong>：自然光下拍，多个角度，瑕疵处单独拍一张特写——诚实展示反而成交更快。描述里写清品牌、尺寸、使用时长和取货方式，中英文都写一句能覆盖更多买家，比如\"IKEA MALM bed frame, 95% new, pick up in Flushing\"。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "定价：参考同类再留议价空间"
+    },
+    {
+      "t": "p",
+      "html": "先搜同款看别人卖多少，定价<strong>比心理底价高10%-15%</strong>，因为几乎人人都会砍价。急出就在标题加\"moving sale\"或\"must go\"，流量会明显多。长期卖不掉就降价5-10美元，或改成捆绑卖（\"3件100美元\"比单卖好卖）。着急出手时标题加上\"moving sale\"或\"must go\"，系统会推给更多附近的人看。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "官方规则：这些东西不能卖"
+    },
+    {
+      "t": "p",
+      "html": "按Facebook官方Commerce Policies，<strong>禁售武器弹药、酒精、烟草、毒品相关、动物、成人用品、假货、召回产品，以及服务、虚拟商品、租赁</strong>。违规轻则下架、重则封号。描述必须和实物一致，用网图冒充实拍被举报会直接封 listing。发布前花两分钟读一遍官方Commerce Policies，比事后申诉解封省事得多。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "面交防骗：现金+公共场所"
+    },
+    {
+      "t": "p",
+      "html": "<strong>只接受现金或当面确认的电子支付</strong>，不接受支票、电汇，不点对方发的\"付款链接\"。见面选白天的商场、警察局门口（很多警局设了安全交易区）。警惕\"超额付款让你退差价\"——这是经典骗局。对方放鸽子是常态，<strong>谁先付款卖给谁，别轻易\"预留\"</strong>。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "没有Facebook账号能用吗？",
+          "a": "不能，必须先注册Facebook账号。建议用真实身份注册，完整资料能显著提高成交率。"
+        },
+        {
+          "q": "发布收费吗？",
+          "a": "本地面交类发布和成交都免费。只有走平台在线支付、需要邮寄的订单，Facebook才会收一定比例手续费。"
+        },
+        {
+          "q": "买家只问\"还在吗\"然后消失怎么办？",
+          "a": "很正常。可以回\"在的，您今天能来取吗？\"筛出真心要的。别为这种询价预留商品。"
+        },
+        {
+          "q": "可以用中文发布吗？",
+          "a": "可以，但建议中英双语标题。只写中文会错过大量本地买家，\"沙发 couch\"这种写法覆盖最广。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.facebook.com/business/help/358970040838616?locale=en_US",
+          "label": "Facebook Commerce Policies（官方）"
+        },
+        {
+          "href": "https://www.ftc.gov/",
+          "label": "FTC: 防范网购诈骗指南"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛒 二手板块更多指南",
+    "links": [
+      {
+        "href": "marketplace-ershou-jiaju.html",
+        "label": "在美国买二手家具去哪？5个渠道"
+      },
+      {
+        "href": "marketplace-wechat-fangpian.html",
+        "label": "微信群二手交易怎么防骗？"
+      },
+      {
+        "href": "marketplace-ershou-che.html",
+        "label": "在美国买二手车注意事项（华人版）"
+      },
+      {
+        "href": "marketplace-banqian-chuli.html",
+        "label": "搬家旧家具怎么处理？5个办法"
+      },
+      {
+        "href": "marketplace-ershou-dianqi.html",
+        "label": "在美国买二手电器靠谱吗？检查清单"
+      },
+      {
+        "href": "marketplace-mai-xianzhi.html",
+        "label": "在美国卖闲置去哪卖最快？"
+      },
+      {
+        "href": "marketplace-chuangshi-jiancha.html",
+        "label": "二手床垫沙发怎么检查床虱？"
+      },
+      {
+        "href": "marketplace-ershou-pingguo.html",
+        "label": "二手苹果产品在哪买靠谱？"
+      },
+      {
+        "href": "marketplace-huaren-zhinan.html",
+        "label": "在美华人二手买卖全指南（2026版）"
+      }
+    ]
+  }
+}

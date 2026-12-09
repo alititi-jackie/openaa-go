@@ -1,0 +1,208 @@
+{
+  "title": "美国华人常用网站导航：DMV/工作/二手/新闻直达｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美华人常用的网站一站汇总：DMV 考驾照、找工作、二手市场、租房、中文新闻，一个导航页直达。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国华人常用网站导航：DMV/工作/二手/新闻直达"
+    },
+    {
+      "property": "og:description",
+      "content": "在美华人常用的网站一站汇总：DMV 考驾照、找工作、二手市场、租房、中文新闻，一个导航页直达。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/search/search-huaren-changyong-wangzhan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/search/search-huaren-changyong-wangzhan.html",
+  "category": {
+    "id": "search",
+    "label": "搜索与上网指南",
+    "section": "搜索技巧"
+  },
+  "tag": "🔍 搜索技巧",
+  "accent": "#1a73e8",
+  "heading": "美国华人常用网站导航：DMV/工作/二手/新闻直达",
+  "description": "在美华人常用的网站一站汇总：DMV 考驾照、找工作、二手市场、租房、中文新闻，一个导航页直达。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "搜索与上网指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://go.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=search-guides&utm_content=search-huaren-changyong-wangzhan",
+    "ariaLabel": "打开 OpenAA 搜索入口",
+    "emoji": "🔍",
+    "title": "打开 OpenAA 搜索入口",
+    "sub": "Google / 百度 / Bing 一键切换，添加到桌面打开即搜"
+  },
+  "lead": "刚来美国那会儿，最头疼的不是英语，而是“那个网站叫什么来着”。DMV 约路考的网址、找华人工作的论坛、买二手家具的群，收藏夹里躺了一堆，真正要用的时候一个都想不起来。其实在美华人常用的网站就那么几类，收拢到一个导航页里，打开就能点，省心多了。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "在美华人上网的痛点：网站太散"
+    },
+    {
+      "t": "p",
+      "html": "在美国生活，华人常用的网站其实很固定：考驾照刷题、找工作、买二手、租房、看中文新闻。但这些网站散落在各处——DMV 官网是英文的，华人论坛要注册，二手交易在微信群，新闻 App 好几个。很多人手机里存了一堆收藏，用的时候翻半天。更麻烦的是换手机、清缓存，收藏说没就没，之前存的东西全白搭。"
+    },
+    {
+      "t": "p",
+      "html": "解决办法很简单：找一个靠谱的华人导航页当“上网入口”。比如<a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-huaren-changyong-wangzhan\" target=\"_blank\" rel=\"noopener\"> OpenAA 搜索入口</a>，打开就是搜索框，华人常用网站按分类排在下面，一个页面收好，不用再到处翻收藏夹。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "五类常用入口一次收好"
+    },
+    {
+      "t": "p",
+      "html": "在美华人最高频的五类网站，记住这几个就够用了："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>DMV 考驾照</strong>：<a href=\"https://dmv.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-huaren-changyong-wangzhan\" target=\"_blank\" rel=\"noopener\">dmv.openaa.com</a>，中文题库、笔试路考流程全指南，考驾照前先来刷题。",
+        "<strong>找工作</strong>：<a href=\"https://openaa.com/jobs?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-huaren-changyong-wangzhan\" target=\"_blank\" rel=\"noopener\">openaa.com/jobs</a>，华人招聘信息汇总，不用一个个论坛去翻。",
+        "<strong>二手市场</strong>：买家具、转二手车、处理闲置，华人区的交易信息集中，价格实在。",
+        "<strong>租房找室友</strong>：长租短租、找室友合租，华人房源多，沟通没障碍。",
+        "<strong>中文新闻</strong>：每天花十分钟看看中文新闻，美国本地大事和国内消息都不错过。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "这五类覆盖了在美华人八成以上的上网需求，剩下的偶发需求（比如查汇率、看地图）用搜索框现搜就行。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "为什么要用一个导航页统一收口"
+    },
+    {
+      "t": "p",
+      "html": "导航页的好处就三个字：不用记。浏览器收藏夹、微信收藏、手机备忘录，各存一份的结果就是最后谁都找不到。一个导航页设成浏览器首页，打开就是入口：要搜东西直接搜，要办事点分类直达。而且好的导航页会持续更新，网站改版、换网址了不用你操心，入口永远有效。"
+    },
+    {
+      "t": "p",
+      "html": "对年纪大一点的华人用户尤其友好：不用学收藏、不用记网址，认准一个入口，点开<a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-huaren-changyong-wangzhan\" target=\"_blank\" rel=\"noopener\"> OpenAA 搜索入口</a>就行，字大、分类清楚，家里的老人也能自己用。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "把搜索入口装进口袋：打开即搜"
+    },
+    {
+      "t": "p",
+      "html": "导航页再好，藏在浏览器书签第三层也白搭。建议一步到位：把入口添加到手机桌面。iPhone 用 Safari 打开后点“分享”→“添加到主屏幕”，安卓用 Chrome 点菜单→“添加到主屏幕”，桌面上就多了个图标，点开就是搜索框和网站分类，跟 App 一样好用，还不占手机存储。"
+    },
+    {
+      "t": "p",
+      "html": "养成习惯后，上网流程就变成：点图标→搜一下或点分类→直达。DMV 刷题、找工作、看新闻都在两步之内，这才是“直达”该有的样子。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "这些网站在美国都能直接打开吗？",
+          "a": "能。本文提到的都是面向在美华人的正规网站，在美国网络环境下直接打开，不需要任何特殊网络设置。"
+        },
+        {
+          "q": "导航页和浏览器书签有什么区别？",
+          "a": "书签是你自己维护的，换手机、清缓存就没了；导航页是现成的入口，任何设备打开网址就能用，还自带搜索框，不用自己整理。"
+        },
+        {
+          "q": "用导航页需要注册账号吗？",
+          "a": "不需要。打开即用，搜索和点链接都不用登录，手机桌面图标一点就进。"
+        },
+        {
+          "q": "DMV 刷题和找工作是同一个网站吗？",
+          "a": "不是。DMV 题库在 dmv.openaa.com，招聘信息在 openaa.com/jobs，导航页把它们收在一起，点一下就过去，不用来回记网址。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "../dmv/dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "../dmv/dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "../dmv/dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "../dmv/dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "../dmv/dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "../dmv/dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "../dmv/dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "../dmv/dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "../dmv/dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}

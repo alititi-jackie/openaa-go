@@ -1,0 +1,236 @@
+{
+  "title": "在美国消费被坑去哪投诉？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "修车被宰、装修跑路、网购不发货，在美国消费被坑别忍。本文整理FTC、州检察长、BBB等6个投诉渠道，教你留证据、写投诉信，把钱要回来。教你留证据、写投诉信，把钱要回来。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国消费被坑去哪投诉？"
+    },
+    {
+      "property": "og:description",
+      "content": "修车被宰、装修跑路、网购不发货，在美国消费被坑别忍。本文整理FTC、州检察长、BBB等6个投诉渠道，教你留证据、写投诉信，把钱要回来。教你留证据、写投诉信，把钱要回来。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-xiaofei-tousu.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-xiaofei-tousu.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "在美国消费被坑去哪投诉？",
+  "description": "修车被宰、装修跑路、网购不发货，在美国消费被坑别忍。本文整理FTC、州检察长、BBB等6个投诉渠道，教你留证据、写投诉信，把钱要回来。教你留证据、写投诉信，把钱要回来。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-xiaofei-tousu",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>在美国生活，消费纠纷是家常便饭：修车报价翻倍、装修队收钱跑路、网购的东西货不对板、手机店乱收费。很多华人因为英语不好或怕麻烦就忍了——其实美国的消费者投诉体系很成熟，投诉不花钱，还有中文渠道。本文把6个最有用的投诉渠道讲清楚。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "FTC ReportFraud：联邦级举报入口"
+    },
+    {
+      "t": "p",
+      "html": "<strong>reportfraud.ftc.gov</strong> 是联邦贸易委员会的在线举报平台：消费欺诈、虚假广告、诈骗都可以举报，全程在线填表。FTC本身不直接帮你追回钱，但你的举报会进入<strong>执法数据库</strong>，被各地执法机构共享——同一商家被举报多了，就会被调查。对华人商家同样适用，投诉不分商家族裔。举报时附上合同、收据、聊天记录，描述清楚时间线和金额，越具体越有用。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "州检察长和BBB：对付本地商家"
+    },
+    {
+      "t": "p",
+      "html": "对付本地无良商家最有力的武器是<strong>州检察长办公室</strong>（Attorney General）：搜索“<strong>[你所在的州] attorney general consumer complaint</strong>”就能找到在线投诉表，很多州提供中文表格。州检察长可以调解纠纷、调查商家，严重的会直接起诉。投诉前先和商家书面沟通一次，留好记录——这既是投诉表的必填项，也是你占理的证据。"
+    },
+    {
+      "t": "p",
+      "html": "消费前还可以上 <strong>BBB</strong>（bbb.org）查商家评级和投诉记录，很多正规商家重视BBB评级，收到投诉会主动和解。找装修队、搬家公司之前先查一下，能避开不少坑。注意BBB是民间机构没有执法权，但公开投诉记录本身就是压力。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "CFPB：金融类投诉（注意2026年变化）"
+    },
+    {
+      "t": "p",
+      "html": "<strong>消费者金融保护局</strong>（consumerfinance.gov）专门管银行、信用卡、贷款、汇款等金融纠纷：信用卡乱收费、银行多扣款、贷款欺诈都可以投诉，过去它的调解效率很高。但<strong>特别注意</strong>：2026年特朗普政府认定CFPB资金来源非法，该机构运营受到严重影响，<strong>投诉前请先上官网确认是否还在受理</strong>。如果CFPB不可用，金融纠纷可转向州检察长或直接找银行的监管机构投诉。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "信用卡争议：60天黄金规则"
+    },
+    {
+      "t": "p",
+      "html": "用信用卡付款被坑，有个大杀器：<strong>信用卡交易争议</strong>（dispute）。根据《公平信用账单法》，发现问题后<strong>60天内</strong>书面通知信用卡公司（账单背面有说明），银行会冻结这笔款项并调查。网购不发货、货不对板、被重复扣款都适用。注意："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "是向<strong>信用卡公司</strong>提争议，不是找商家吵",
+        "保留所有证据：订单截图、沟通记录、退货凭证",
+        "借记卡也有类似保护，但力度弱于信用卡——大额消费尽量用信用卡"
+      ]
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "小额法庭：最后的法律手段"
+    },
+    {
+      "t": "p",
+      "html": "金额不大（各州上限不同，一般几千美元）又协商无果，可以去<strong>小额法庭</strong>（Small Claims Court）起诉："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>费用低</strong>：立案费通常几十美元",
+        "<strong>不用请律师</strong>：自己陈述即可，法官会引导程序",
+        "<strong>有中文服务</strong>：很多法院提供中文表格和翻译"
+      ]
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "投诉要花钱吗？",
+          "a": "FTC、州检察长、BBB的在线投诉都不收费。小额法庭立案费通常几十美元。整个过程不需要请律师。"
+        },
+        {
+          "q": "英语不好怎么投诉？",
+          "a": "很多州检察长提供中文投诉表；FTC网站可用浏览器翻译；小额法庭有中文表格和翻译服务。关键证据（合同、收据）本身就是最有力的语言。"
+        },
+        {
+          "q": "投诉华人商家会被报复吗？",
+          "a": "正规投诉渠道会保护投诉人信息。保留所有沟通记录，商家报复本身也是违法的，可以追加投诉。"
+        },
+        {
+          "q": "投诉了多久有结果？",
+          "a": "FTC主要是执法数据库，不单独回复；州检察长调解通常需要几周到几个月；信用卡争议一般1-2个账单周期。投诉时留好档案号以便跟进。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://reportfraud.ftc.gov",
+          "label": "FTC诈骗举报 ReportFraud"
+        },
+        {
+          "href": "https://www.ftc.gov",
+          "label": "美国联邦贸易委员会 FTC"
+        },
+        {
+          "href": "https://www.bbb.org",
+          "label": "BBB商业信誉局"
+        },
+        {
+          "href": "https://www.consumerfinance.gov",
+          "label": "消费者金融保护局 CFPB"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻去哪看？5个渠道"
+      },
+      {
+        "href": "news-yimin-zhengce-guanfang.html",
+        "label": "美国移民政策去哪看官方消息？"
+      },
+      {
+        "href": "news-niuyue-shequ.html",
+        "label": "纽约华人社区新闻在哪看？"
+      },
+      {
+        "href": "news-tianqi-yujing.html",
+        "label": "在美国天气预警去哪看最准？"
+      },
+      {
+        "href": "news-shuiwu-xinzheng.html",
+        "label": "美国税务新政华人去哪看解读？"
+      },
+      {
+        "href": "news-huaren-pianju-yujing.html",
+        "label": "华人社区最新骗局预警去哪看？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-fangjia-zoushi.html",
+        "label": "美国房价走势去哪看靠谱数据？"
+      },
+      {
+        "href": "news-huaren-zhinan.html",
+        "label": "在美华人新闻资讯全指南（2026版）"
+      }
+    ]
+  }
+}

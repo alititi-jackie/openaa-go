@@ -1,0 +1,260 @@
+{
+  "title": "在美华人新闻资讯全指南（2026版）｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美华人新闻资讯总纲：按移民政策、税务、天气、防骗、买房等7大场景，一次配齐官方渠道和中文信源，并附微信群消息5步验证法。收藏这一篇，7大场景渠道全配齐。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美华人新闻资讯全指南（2026版）"
+    },
+    {
+      "property": "og:description",
+      "content": "在美华人新闻资讯总纲：按移民政策、税务、天气、防骗、买房等7大场景，一次配齐官方渠道和中文信源，并附微信群消息5步验证法。收藏这一篇，7大场景渠道全配齐。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-huaren-zhinan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-huaren-zhinan.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "在美华人新闻资讯全指南（2026版）",
+  "description": "在美华人新闻资讯总纲：按移民政策、税务、天气、防骗、买房等7大场景，一次配齐官方渠道和中文信源，并附微信群消息5步验证法。收藏这一篇，7大场景渠道全配齐。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-huaren-zhinan",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>在美国生活，信息就是安全感：政策变了要知道，骗局来了要躲开，天灾来了要准备。但中文信息散落在几十个网站和无数微信群里，新人常常不知道从哪下手。这篇总纲按<strong>7大生活场景</strong>，把前面9篇文章的渠道汇总成一张清单，收藏这一篇就够了。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "每日中文新闻：4个固定信源"
+    },
+    {
+      "t": "p",
+      "html": "每天花15分钟刷这4个，基本不会错过重要消息："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>世界日报</strong>（worldjournal.com）：北美中文大报，本地新闻深",
+        "<strong>纽约华人资讯网</strong>（nychinaren.com）：纽约本地社区新闻和论坛",
+        "<strong>文学城/万维</strong>（wenxuecity.com/news.creaders.net）：新闻聚合，信息量大",
+        "<strong>OpenAA新闻板块</strong>（openaa.com/news）：纽约华人实用资讯"
+      ]
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "移民与税务：只认.gov官网"
+    },
+    {
+      "t": "p",
+      "html": "身份和税务只认官方，不认微信群："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>移民</strong>：<strong>uscis.gov</strong>（政策/表格/进度）、<strong>federalregister.gov</strong>（法规原文）、<strong>travel.state.gov</strong>（签证与每月排期）；留学生再加 <strong>studyinthestates.dhs.gov</strong> 和学校DSO",
+        "<strong>税务</strong>：<strong>irs.gov</strong> 的Newsroom看新政，解读找有CPA/EA执照的华人会计师；收入不高可用 <strong>IRS Free File</strong> 或社区 <strong>VITA</strong> 免费报税"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>纸质信件</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "天气和安全：NWS+手机警报"
+    },
+    {
+      "t": "p",
+      "html": "恶劣天气看 <strong>weather.gov</strong>（国家气象局官网），输入邮编查预警；手机 <strong>WEA紧急警报</strong> 默认开启，不要关掉。记住 <strong>Watch是监视、Warning是立即行动</strong>，收到Warning马上躲避。飓风带和龙卷风带的家庭建议备一台NOAA气象收音机，断电时也能收听预警。防灾清单看 <strong>ready.gov</strong>，有中文版。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "防骗维权：FTC+IC3+州检察长"
+    },
+    {
+      "t": "p",
+      "html": "防骗记住三个举报入口："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>reportfraud.ftc.gov</strong>：各类消费欺诈和诈骗举报",
+        "<strong>ic3.gov</strong>：FBI网络犯罪举报（杀猪盘、网购诈骗）",
+        "<strong>州检察长</strong>：搜“州名 + attorney general consumer complaint”，对付本地无良商家最有效"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>BBB</strong>"
+    },
+    {
+      "t": "p",
+      "html": "<strong>信用卡60天争议</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "买房数据与消息验证法"
+    },
+    {
+      "t": "p",
+      "html": "买房先看数据：<strong>Case-Shiller指数</strong>看长期趋势、<strong>fhfa.gov</strong>查各州官方数据、<strong>Redfin数据中心</strong>看每周真实成交、<strong>zillow.com</strong>看历史曲线和周边成交价（别迷信估价数字）。决策依据用<strong>本地成交价</strong>，美国房市极度本地化。"
+    },
+    {
+      "t": "p",
+      "html": "所有场景通用的<strong>微信群消息5步验证法</strong>：一看来源（有没有.gov或媒体链接）、二看时间（是否旧闻翻炒）、三看措辞（绝对化表述基本是编的）、四交叉验证（大媒体都没报就是假的）、五查官网。记住：<strong>官网没有的消息是谣言，让你转账的消息是诈骗</strong>。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "只收藏一篇够吗？",
+          "a": "这篇是总纲和清单，够你快速找到渠道。具体场景的详细用法（如怎么写投诉、怎么看排期表）请看本系列对应的单篇指南。"
+        },
+        {
+          "q": "英文不好怎么用.gov官网？",
+          "a": "用浏览器自带翻译功能看大意，关键数字和日期对照原文；IRS、NWS等网站有中文帮助页面；重大事项找律师或会计师确认。"
+        },
+        {
+          "q": "有没有一个APP能全搞定？",
+          "a": "没有。不同场景的官方渠道不同，这正是本文存在的意义。建议按场景把网址分类存进浏览器书签。"
+        },
+        {
+          "q": "这些渠道多久看一次？",
+          "a": "中文新闻每天15分钟；移民/税务政策每月看一次官网更新；天气预警在恶劣天气季每天看；防骗预警隔段时间刷一下FTC预警栏目。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.worldjournal.com",
+          "label": "世界日报"
+        },
+        {
+          "href": "https://www.ftc.gov",
+          "label": "美国联邦贸易委员会 FTC"
+        },
+        {
+          "href": "https://www.weather.gov",
+          "label": "美国国家气象局 NWS"
+        },
+        {
+          "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-huaren-zhinan",
+          "label": "OpenAA新闻板块"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻去哪看？5个渠道"
+      },
+      {
+        "href": "news-yimin-zhengce-guanfang.html",
+        "label": "美国移民政策去哪看官方消息？"
+      },
+      {
+        "href": "news-niuyue-shequ.html",
+        "label": "纽约华人社区新闻在哪看？"
+      },
+      {
+        "href": "news-tianqi-yujing.html",
+        "label": "在美国天气预警去哪看最准？"
+      },
+      {
+        "href": "news-shuiwu-xinzheng.html",
+        "label": "美国税务新政华人去哪看解读？"
+      },
+      {
+        "href": "news-huaren-pianju-yujing.html",
+        "label": "华人社区最新骗局预警去哪看？"
+      },
+      {
+        "href": "news-xiaofei-tousu.html",
+        "label": "在美国消费被坑去哪投诉？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-fangjia-zoushi.html",
+        "label": "美国房价走势去哪看靠谱数据？"
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "title": "华人找工作防骗：8种求职骗局｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "华人在美国找工作一定要警惕求职骗局：假支票、招转培、交押金、冒充公检法。本文完整拆解8种常见骗局的套路细节，附FTC官方防骗建议与被骗后的处理办法。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "华人找工作防骗：8种求职骗局"
+    },
+    {
+      "property": "og:description",
+      "content": "华人在美国找工作一定要警惕求职骗局：假支票、招转培、交押金、冒充公检法。本文完整拆解8种常见骗局的套路细节，附FTC官方防骗建议与被骗后的处理办法。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/jobs/jobs-qiuzhi-pianju.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/jobs/jobs-qiuzhi-pianju.html",
+  "category": {
+    "id": "jobs",
+    "label": "招聘指南",
+    "section": "纽约华人招聘"
+  },
+  "tag": "🔍 招聘",
+  "accent": "#1a73e8",
+  "heading": "华人找工作防骗：8种求职骗局",
+  "description": "华人在美国找工作一定要警惕求职骗局：假支票、招转培、交押金、冒充公检法。本文完整拆解8种常见骗局的套路细节，附FTC官方防骗建议与被骗后的处理办法。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "招聘指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-qiuzhi-pianju",
+    "ariaLabel": "进入纽约华人招聘",
+    "emoji": "🔍",
+    "title": "纽约华人招聘",
+    "sub": "点击即可进入查看OpenAA招聘信息"
+  },
+  "lead": "<p>求职心切＋初来乍到不了解美国规则＝骗子的完美目标。华人求职者是求职诈骗的重灾区，<strong>从假支票到“招转培”，套路年年翻新</strong>。这篇拆解8种最常见的骗局，记住核心原则能躲掉99%的坑：<strong>凡是让你先交钱、先存支票、先给SSN的“工作”，都是骗局</strong>。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "假支票骗局：FTC点名最多的套路"
+    },
+    {
+      "t": "p",
+      "html": "这是FTC（联邦贸易委员会）反复警示的经典骗局，华人留学生、新移民频繁中招。套路：“神秘顾客”“保姆”“远程助理”等招聘，对方寄来一张支票让你存入银行，<strong>然后让你把一部分钱汇回去、买礼品卡发卡号，或“留一部分当工资”</strong>。支票几周后被银行判定为假，你汇出去的可是自己的真钱，还得倒赔银行。记住FTC的原话：<strong>正规雇主永远不会让你存支票再把钱汇回去</strong>。收到这种“工作机会”，直接拉黑，并到ReportFraud.ftc.gov举报。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "“招转培”和培训贷"
+    },
+    {
+      "t": "p",
+      "html": "国内常见的“招转培”也漂洋过海来了：以知名企业名义招工，面试后说“你还差个证书/培训”，<strong>交几千到几万美元“培训费”才能入职</strong>，甚至诱导你贷款交费（培训贷）。北京警方2026年就打掉过11人的“招转培”团伙。识别方法：正规公司培训都是带薪的、入职后进行的；<strong>凡是入职前让你交钱培训的，100%是骗局</strong>。已经交钱的，保留合同和转账记录，立即报警。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "交押金、制服费、打点费"
+    },
+    {
+      "t": "p",
+      "html": "“入职要交500美元制服押金”“这个职位要打点关系费3万”——听到这种话，转身就走。在美国，<strong>雇主不能向求职者收取任何名目的入职费用</strong>，制服、培训都是雇主成本。还有一种变体：微信群里“内部推荐大厂职位，交2万保证金”，钱到手人消失。原则：<strong>钱只从雇主往你口袋流，反向流动的一律是骗局</strong>。正规猎头、内推都是雇主付费，你不需要出一分钱。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "冒充公检法：专盯留学生"
+    },
+    {
+      "t": "p",
+      "html": "留学生接到“中国大使馆”“国内公安局”电话，说你涉嫌洗钱、包裹藏毒，要求把钱转到“安全账户”自证清白——这是针对中国留学生的经典骗局，2026年仍有大量案例。记住三句话：<strong>1）真正的公检法不会电话办案，更不会让你转账；2）“安全账户”“保证金”都是骗子的词；3）要求保密、不让告诉家人朋友的，一定是骗局</strong>。接到这种电话直接挂断，拿不准就打给学校国际学生办公室或报警核实。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "其他4种：网刷单、杀猪盘式“高薪”、盗身份、假网站"
+    },
+    {
+      "t": "p",
+      "html": "<strong>5）刷单返利</strong>：“先垫付刷单、返佣金”，前几单返钱钓你上钩，大额垫付后消失；<strong>6）“高薪轻松”陷阱</strong>：“在家打字月入8000”“轻松高薪”——天上不会掉馅饼，这种招聘背后不是骗局就是灰产；<strong>7）套取身份信息</strong>：没面试就要SSN、银行账号、护照照片，拿去盗身份开卡；<strong>8）山寨招聘网站</strong>：仿冒大公司招聘页，诱导填写个人信息。正规求职中，SSN只在发offer、填税表阶段提供，提前索要的一律拒绝。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "已经给骗子转了钱，还能追回吗？",
+          "a": "立即做三件事：1）联系银行尝试止付/争议交易；2）到ReportFraud.ftc.gov向FTC举报；3）报警拿报案号。电汇、西联汇款追回难度大，越快行动希望越大。"
+        },
+        {
+          "q": "怎么核实一家公司是不是真的在招人？",
+          "a": "去公司官网的Careers页面核对职位；LinkedIn查发帖人身份；在网上搜“公司名+scam/complaint”看评价。野鸡公司一般经不起这三步验证。"
+        },
+        {
+          "q": "微信群里的“高薪招工”是骗局吗？",
+          "a": "不一定，但“高薪＋轻松＋先交钱”三要素占两个就要高度警惕。要求视频看工作环境、要营业执照、拒绝一切预付款，基本能过滤掉骗子。"
+        },
+        {
+          "q": "被骗子拿到了SSN怎么办？",
+          "a": "立即在三大信用局（Equifax、Experian、TransUnion）冻结信用报告，防止被冒名开卡；到IdentityTheft.gov按指引处理；报警备案。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://consumer.ftc.gov/articles/mystery-shopping-scams",
+          "label": "FTC：求职骗局官方警示"
+        },
+        {
+          "href": "https://news.sina.cn/2026-09-14/detail-inirupfe4681031.d.html",
+          "label": "警方揭秘求职诈骗套路"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 招聘板块更多指南",
+    "links": [
+      {
+        "href": "jobs-huaren-zhaogong-qudao.html",
+        "label": "在美国华人找工作去哪找？5个靠谱渠道"
+      },
+      {
+        "href": "jobs-liuxuesheng-qiuzhi.html",
+        "label": "美国留学生怎么找工作？OPT全流程"
+      },
+      {
+        "href": "jobs-zhongcanguan-zhaogong.html",
+        "label": "纽约中餐馆招工信息去哪看？"
+      },
+      {
+        "href": "jobs-h1b-sponsor.html",
+        "label": "sponsor H1B的公司怎么找？3招"
+      },
+      {
+        "href": "jobs-jianzhi-xianjie.html",
+        "label": "在美国打现金工靠谱吗？风险必看"
+      },
+      {
+        "href": "jobs-mianshi-yingwen.html",
+        "label": "英文不好在美国怎么面试？技巧"
+      },
+      {
+        "href": "jobs-jianli-moban.html",
+        "label": "美国简历怎么写？华人模板+避坑"
+      },
+      {
+        "href": "jobs-yuesao-shouru.html",
+        "label": "在美国做月嫂保姆收入多少？"
+      },
+      {
+        "href": "jobs-huaren-zhinan.html",
+        "label": "在美华人找工作全指南（2026版）"
+      }
+    ]
+  }
+}

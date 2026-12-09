@@ -1,0 +1,198 @@
+{
+  "title": "在美国办手机卡选哪家？华人对比｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国办手机卡别直接去营业厅挨宰。本文对比Mint Mobile、Ultra Mobile、Visible、Google Fi和华人运营商，多少钱、什么网络、要不要SSN一次讲清，附保号攻略。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国办手机卡选哪家？华人对比"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国办手机卡别直接去营业厅挨宰。本文对比Mint Mobile、Ultra Mobile、Visible、Google Fi和华人运营商，多少钱、什么网络、要不要SSN一次讲清，附保号攻略。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-shouji-ka.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-shouji-ka.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "在美国办手机卡选哪家？华人对比",
+  "description": "在美国办手机卡别直接去营业厅挨宰。本文对比Mint Mobile、Ultra Mobile、Visible、Google Fi和华人运营商，多少钱、什么网络、要不要SSN一次讲清，附保号攻略。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-shouji-ka",
+    "ariaLabel": "进入美国华人常用网站导航",
+    "emoji": "🧭",
+    "title": "美国华人常用网站导航",
+    "sub": "点击即可进入查看OpenAA导航信息"
+  },
+  "lead": "美国手机话费是国内的好几倍，营业厅随手一办就是每月五六十美元。但华人圈早就摸透了：用虚拟运营商（MVNO），十几二十美元就能拿下无限流量。本文把华人用得最多的几家摆在一起比：多少钱、什么网络、适不适合你，一次看明白。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "三家主流虚拟运营商对比"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Mint Mobile</strong>（用T-Mobile网络）：预付3/6/12个月，买得越久越便宜，新用户前3个月15美元/月起就能无限流量，留学生圈子里用得最多，eSIM落地前就能激活。<strong>Ultra Mobile</strong>（也被T-Mobile收购）：最大卖点是<strong>国际通话友好</strong>，套餐自带打中国（含手机）的通话额度，还能单月购买，短期来美的首选。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Visible</strong>（用Verizon网络）：每月固定价格、税费全包、无限流量吃到饱，Verizon的信号在郊区和长途开车时最稳。价格政策经常变（促销时首年能到20美元/月），下单前以官网为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "华人专属：中文运营商"
+    },
+    {
+      "t": "p",
+      "html": "英文不好或就想用中文客服，可以看<strong>CTExcel（中国电信美洲）、CUniq（中国联通美洲）</strong>：中文App、中文客服，套餐里一般含打回国内的分钟数，适合经常和国内联系的父母辈。缺点是价格比Mint这类稍贵，流量也偏小。"
+    },
+    {
+      "t": "p",
+      "html": "还有个隐藏需求：<strong>回国后保号</strong>。美国很多银行、网站验证要收短信，号码丢了很麻烦。Ultra Mobile的PayGo套餐约3美元/月就能保住号码收验证码，是长期中美两头跑的人的标准操作。"
+    },
+    {
+      "t": "p",
+      "html": "还有个选择是<strong>Google Fi</strong>：国际漫游按量计费不加价，经常出国的人很合适，但价格偏贵。双卡手机用户可以玩<strong>双卡组合</strong>：一张美国卡（Mint/Visible）管日常流量，一张国内卡开国际漫游保号收验证码，两边都不耽误，这是很多中美两头跑华人的标准配置。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "办理流程与避坑"
+    },
+    {
+      "t": "p",
+      "html": "流程很简单：<strong>官网选套餐→选eSIM或实体卡→填护照信息+美国地址→付款激活</strong>。eSIM手机（iPhone、Pixel近几年机型基本都支持）扫码即用，不用等邮寄。实体卡一般2到5天寄到，可以先寄到朋友家或转运地址。"
+    },
+    {
+      "t": "p",
+      "html": "避坑三条：<strong>1）先查信号覆盖</strong>，运营商官网输入邮编就能查，别只听推荐；<strong>2）确认手机兼容</strong>，国内带来的手机查一下支不支持美国频段；<strong>3）别办合约机</strong>，营业厅的“0元拿iPhone”都是两年合约绑死，违约金贵，预付费随用随停最自由。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "办美国手机卡需要SSN吗？",
+          "a": "不用。预付费运营商（Mint、Ultra、Visible）都支持护照+信用卡在线办理，eSIM手机落地前就能激活。"
+        },
+        {
+          "q": "怎么知道我住的地方哪家信号好？",
+          "a": "先查运营商官网的Coverage Map，输入邮编看信号。城市里三家差别不大，郊区和开车多的选Verizon网络（Visible）更稳。"
+        },
+        {
+          "q": "回国后美国号码怎么保住？",
+          "a": "Ultra Mobile PayGo约3美元一个月，号码长期有效，适合回国后保号收验证码。记得按时续费，欠费停机号码会被回收。"
+        },
+        {
+          "q": "换运营商能保住原来的号码吗？",
+          "a": "可以。三大运营商之间携号转网免费，一般几小时到一天完成。转网前确认旧卡无欠费，新卡激活后再取消旧套餐。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://rosy-arts.com/life/ultra-mobile/",
+          "label": "Ultra Mobile 套餐与eSIM办理教学"
+        },
+        {
+          "href": "https://www.youtube.com/watch?v=kuYOQJXCW74",
+          "label": "2025美国手机卡省钱攻略（Visible/Mint/Fi对比）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🧭 导航板块更多指南",
+    "links": [
+      {
+        "href": "navigation-yinhang-kaihu.html",
+        "label": "在美国银行开户要带什么？2026教程"
+      },
+      {
+        "href": "navigation-kuaidi-zhuanyun.html",
+        "label": "美国转运公司怎么选？海淘转运教程"
+      },
+      {
+        "href": "navigation-changyong-wangzhan.html",
+        "label": "在美华人常用网站大全（分类整理）"
+      },
+      {
+        "href": "navigation-huaren-gouwu.html",
+        "label": "美国华人购物网站有哪些？"
+      },
+      {
+        "href": "navigation-jipiao-pianyi.html",
+        "label": "中美机票怎么买便宜？3个技巧"
+      },
+      {
+        "href": "navigation-ditu-app.html",
+        "label": "在美国导航用哪个APP最好？"
+      },
+      {
+        "href": "navigation-kanbing-guahao.html",
+        "label": "在美国看病怎么挂号？流程"
+      },
+      {
+        "href": "navigation-zhengfu-wangzhan.html",
+        "label": "美国政府常用网站：报税/社安/DMV"
+      },
+      {
+        "href": "navigation-huaren-zhinan.html",
+        "label": "在美华人网站导航全指南（2026版）"
+      }
+    ]
+  }
+}

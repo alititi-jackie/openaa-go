@@ -1,0 +1,175 @@
+{
+  "title": "iPhone如何把网站添加到主屏幕？三步变成App｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "iPhone 的 Safari 可以把任何网站添加到主屏幕，点图标直接打开，像 App 一样。这篇三步教你，还能改名字。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "iPhone如何把网站添加到主屏幕？三步变成App"
+    },
+    {
+      "property": "og:description",
+      "content": "iPhone 的 Safari 可以把任何网站添加到主屏幕，点图标直接打开，像 App 一样。这篇三步教你，还能改名字。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/search/search-iphone-tianjia-zhumian.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/search/search-iphone-tianjia-zhumian.html",
+  "category": {
+    "id": "search",
+    "label": "搜索与上网指南",
+    "section": "搜索技巧"
+  },
+  "tag": "🔍 搜索技巧",
+  "accent": "#1a73e8",
+  "heading": "iPhone如何把网站添加到主屏幕？三步变成App",
+  "description": "iPhone 的 Safari 可以把任何网站添加到主屏幕，点图标直接打开，像 App 一样。这篇三步教你，还能改名字。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "搜索与上网指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://go.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=search-guides&utm_content=search-iphone-tianjia-zhumian",
+    "ariaLabel": "打开 OpenAA 搜索入口",
+    "emoji": "🔍",
+    "title": "打开 OpenAA 搜索入口",
+    "sub": "Google / 百度 / Bing 一键切换，添加到桌面打开即搜"
+  },
+  "lead": "每天都要打开的网站，每次都得先开 Safari、再翻书签，是不是有点烦？其实 iPhone 有个很多人不知道的功能：<strong>把网站直接“钉”到主屏幕上</strong>，生成一个像 App 一样的图标，点一下直接打开，不用再翻书签。三步就能搞定，这篇一次讲清。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "为什么要把网站放到主屏幕"
+    },
+    {
+      "t": "p",
+      "html": "先说好处。<strong>第一是快</strong>：点图标直接打开网站，省掉了“开浏览器→点书签→找网站”三步，每天打开两三次以上就值回操作成本。<strong>第二是像 App</strong>：图标可以改名、可以拖位置、可以放进文件夹，视觉上跟原生 App 没区别，找起来顺手。"
+    },
+    {
+      "t": "p",
+      "html": "最适合放主屏幕的是<strong>每天都用的“入口型”网站</strong>，比如搜索页、查汇率、看新闻。举个例子：<a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-iphone-tianjia-zhumian\" target=\"_blank\" rel=\"noopener\">OpenAA 搜索入口</a>放到主屏幕以后，想搜东西点一下图标就是搜索框，搜中文切百度、搜英文切 Google，不用来回换 App。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "三步操作：Safari 添加到主屏幕"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第一步：</strong>用 <strong>Safari</strong> 打开你要添加的网站。注意必须是 Safari，微信、QQ 里点开的内置浏览器没有这个功能。<strong>第二步：</strong>点 Safari 底部工具栏中间的<strong>“分享”按钮</strong>（方框里伸出一个箭头的图标），在弹出的菜单里<strong>向上滑</strong>，找到<strong>“添加到主屏幕”</strong>，点进去。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>第三步：</strong>改个名字（比如改成“搜索”，两个字最顺眼），再点右上角的<strong>“添加”</strong>。完成！图标会出现在主屏幕最后一页，长按可以拖到顺手的位置。整个过程不到半分钟。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "改名和整理小技巧"
+    },
+    {
+      "t": "p",
+      "html": "添加那一步的名字<strong>尽量短</strong>，主屏幕图标下只能显示几个字，太长会被截断。“搜索”“汇率”“新闻”这种两个字的最好认。图标用的是网站自己的 logo，<a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-iphone-tianjia-zhumian\" target=\"_blank\" rel=\"noopener\">OpenAA</a> 这类有专属图标的网站，一眼就能从一堆图标里认出来。"
+    },
+    {
+      "t": "p",
+      "html": "常用的两三个可以直接拖到 <strong>Dock 栏</strong>（屏幕底部那一排），切哪个页面都能点到；不常用的建个文件夹收起来，主屏幕看着清爽。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "不想要了怎么删掉"
+    },
+    {
+      "t": "p",
+      "html": "长按图标，在弹出菜单里选<strong>“删除书签”</strong>（部分系统显示“移除 App”），确认删除即可。放心，这只是删掉主屏幕上的快捷方式，<strong>Safari 里存的书签、浏览记录都不受影响</strong>，想用随时可以重新添加。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "举例：把 OpenAA 搜索入口放主屏幕"
+    },
+    {
+      "t": "p",
+      "html": "拿 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-iphone-tianjia-zhumian\" target=\"_blank\" rel=\"noopener\">OpenAA 搜索入口</a>实操一遍：Safari 打开它 → 点底部“分享”按钮 → 上滑找到“添加到主屏幕” → 改名“搜索” → 点“添加”。以后想查东西，点一下主屏幕图标就是搜索框，一个框里能切换 Google、百度、Bing 和 AI 搜索，中文资讯用百度、英文资料用 Google，<strong>一个入口全搞定</strong>，不用再装好几个搜索 App 占地方。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "添加到主屏幕和下载 App 有什么区别？",
+          "a": "区别很大：添加到主屏幕只是建了个网页快捷方式，不占什么空间、不经过 App Store，点开还是用 Safari 打开网页。好处是零安装、随时可删；坏处是没有推送通知、不能离线用。对搜索这类轻量需求来说完全够用。"
+        },
+        {
+          "q": "分享菜单里找不到“添加到主屏幕”怎么办？",
+          "a": "先确认你用的是 Safari，而不是微信、QQ 等 App 的内置浏览器。然后在分享菜单里用力向上滑，它藏在比较靠下的位置。系统太老的话建议升级到最新 iOS 再试。"
+        },
+        {
+          "q": "图标可以换成自己喜欢的图片吗？",
+          "a": "直接添加时不行，图标默认用网站自己的 logo。如果想自定义，可以用 iPhone 自带的“快捷指令”App 做一个打开网址的快捷指令再添加到主屏幕，步骤多一些，一般没必要折腾。"
+        },
+        {
+          "q": "删掉图标后，网站的书签还在吗？",
+          "a": "在。删的只是主屏幕上的快捷方式，Safari 收藏夹里的书签、历史记录都还在，不受任何影响。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 搜索技巧更多指南",
+    "links": [
+      {
+        "href": "search-anzhuo-fangdao-zhuomian.html",
+        "label": "安卓手机把网站放到桌面：一键添加教程"
+      },
+      {
+        "href": "search-diannao-zhuomian-kuaijie.html",
+        "label": "电脑桌面创建网站快捷方式：Chrome/Edge/Safari教程"
+      }
+    ]
+  }
+}

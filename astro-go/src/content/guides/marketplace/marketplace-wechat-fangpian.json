@@ -1,0 +1,200 @@
+{
+  "title": "微信群二手交易怎么防骗？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "华人微信群二手交易方便，但也是骗子聚集地。这篇总结6种常见骗局：定金骗局、假付款截图、钓鱼链接、超额退款等，教你面交验货、不提前转账，守住钱袋子。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "微信群二手交易怎么防骗？"
+    },
+    {
+      "property": "og:description",
+      "content": "华人微信群二手交易方便，但也是骗子聚集地。这篇总结6种常见骗局：定金骗局、假付款截图、钓鱼链接、超额退款等，教你面交验货、不提前转账，守住钱袋子。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/marketplace/marketplace-wechat-fangpian.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/marketplace/marketplace-wechat-fangpian.html",
+  "category": {
+    "id": "marketplace",
+    "label": "二手市场指南",
+    "section": "纽约华人二手市场"
+  },
+  "tag": "🛒 二手",
+  "accent": "#ea580c",
+  "heading": "微信群二手交易怎么防骗？",
+  "description": "华人微信群二手交易方便，但也是骗子聚集地。这篇总结6种常见骗局：定金骗局、假付款截图、钓鱼链接、超额退款等，教你面交验货、不提前转账，守住钱袋子。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "二手市场指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/marketplace?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=marketplace-wechat-fangpian",
+    "ariaLabel": "进入纽约华人二手市场",
+    "emoji": "🛒",
+    "title": "纽约华人二手市场",
+    "sub": "点击即可进入查看OpenAA二手信息"
+  },
+  "lead": "法拉盛、圣盖博谷的华人二手微信群，家具家电转手极快，全中文沟通很方便——但也正因为熟人感强，骗子特别爱在这里下手。群里没有平台担保，一切靠自己把关。这篇把华人圈最常见的6种骗局和防范方法一次讲透，看完再交易。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "骗局1-2：定金骗局和假付款截图"
+    },
+    {
+      "t": "p",
+      "html": "<strong>定金骗局</strong>：\"东西很抢手，先转50定金我给你留着\"——钱到手人消失。正规二手交易没有\"定金留货\"的规矩，<strong>谁先面交付款归谁</strong>。<strong>假付款截图</strong>：Zelle、Venmo的转账截图一分钟就能P出来，<strong>以自己账户实际到账为准</strong>，截图一律不算数。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "骗局3-4：钓鱼链接和超额退款"
+    },
+    {
+      "t": "p",
+      "html": "<strong>钓鱼链接</strong>：\"点这个链接付运费/确认订单\"——点进去银行卡就被盗。记住：<strong>二手面交不需要任何链接</strong>，所有让你点链接的都是骗子。<strong>超额退款</strong>：对方\"多转了200，让你退差价\"，他转的是空头支票，几天后会被银行撤回，你退的可是真钱。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "骗局5-6：低价引流和换汇混入"
+    },
+    {
+      "t": "p",
+      "html": "<strong>低价引流</strong>：iPhone 15只卖200美元，私聊后让你先付\"邮费\"或\"保证金\"，货根本不存在。<strong>换汇广告混入二手群</strong>：\"高汇率换汇\"本质是地下钱庄+洗钱，<strong>远离一切私下换汇</strong>，被骗追不回还可能牵连违法。价格离谱到不真实的，一律按骗局处理。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "安全交易4条铁律"
+    },
+    {
+      "t": "p",
+      "html": "1）<strong>面交现金</strong>，不提前转任何钱；2）<strong>白天公共场所</strong>，大件上门取货带朋友同行；3）<strong>验货再付款</strong>，电器当场通电试；4）<strong>不加陌生人、不点链接、不透露</strong>银行账号、SSN后四位等信息。做到这四条，99%的骗局近不了身。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "被骗了怎么办"
+    },
+    {
+      "t": "p",
+      "html": "第一时间<strong>截图保留聊天记录和转账凭证</strong>，然后：金额大的去当地警察局报案拿case number；银行转账的立刻联系银行尝试止付；在FTC官网（ftc.gov）提交投诉。如果是在微信群里被骗，<strong>把骗子微信号发到群里预警</strong>，别让下一个同胞上当。金额小也建议报案，留记录有助于警方串并案。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "群主担保交易可信吗？",
+          "a": "要看群主是谁。长期活跃、有真实身份的大群群主相对可信；小群、刚建的群所谓的\"担保\"很可能是同伙。最稳的还是面交现金。"
+        },
+        {
+          "q": "对方要求先付一半定金才面交，正常吗？",
+          "a": "不正常，直接拒绝。正规流程是面交时验货付款，任何提前转账的要求都是红灯。"
+        },
+        {
+          "q": "Zelle转账能撤回吗？",
+          "a": "基本不能。Zelle是实时到账、不可撤销的，所以只在面交当场、验货无误后操作，绝不提前转。"
+        },
+        {
+          "q": "怎么判断二手群靠不靠谱？",
+          "a": "看三点：建群时间、群主身份是否公开、有没有发过骗子预警。广告刷屏、频繁换群名的要警惕。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.ftc.gov/",
+          "label": "FTC: 识别与防范诈骗（官方）"
+        },
+        {
+          "href": "https://www.facebook.com/business/help/358970040838616?locale=en_US",
+          "label": "Facebook Commerce Policies（官方交易规则）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛒 二手板块更多指南",
+    "links": [
+      {
+        "href": "marketplace-ershou-jiaju.html",
+        "label": "在美国买二手家具去哪？5个渠道"
+      },
+      {
+        "href": "marketplace-facebook-jiaocheng.html",
+        "label": "Facebook Marketplace怎么用？华人教程"
+      },
+      {
+        "href": "marketplace-ershou-che.html",
+        "label": "在美国买二手车注意事项（华人版）"
+      },
+      {
+        "href": "marketplace-banqian-chuli.html",
+        "label": "搬家旧家具怎么处理？5个办法"
+      },
+      {
+        "href": "marketplace-ershou-dianqi.html",
+        "label": "在美国买二手电器靠谱吗？检查清单"
+      },
+      {
+        "href": "marketplace-mai-xianzhi.html",
+        "label": "在美国卖闲置去哪卖最快？"
+      },
+      {
+        "href": "marketplace-chuangshi-jiancha.html",
+        "label": "二手床垫沙发怎么检查床虱？"
+      },
+      {
+        "href": "marketplace-ershou-pingguo.html",
+        "label": "二手苹果产品在哪买靠谱？"
+      },
+      {
+        "href": "marketplace-huaren-zhinan.html",
+        "label": "在美华人二手买卖全指南（2026版）"
+      }
+    ]
+  }
+}

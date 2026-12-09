@@ -15,6 +15,11 @@
 .related h2{font-size:18px;margin:0 0 6px}
 .related .oa-related a:last-child{border-bottom:none}
 .oa-content h2{scroll-margin-top:140px}
+.oa-content .table-wrap{overflow-x:auto;margin:12px 0 18px}
+.oa-content .table-wrap table{width:100%;border-collapse:collapse;font-size:14px;min-width:540px}
+.oa-content .table-wrap th,.oa-content .table-wrap td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--oa-border)}
+.oa-content .table-wrap th{background:#f5f7fb;color:#374151}
+.oa-content .table-wrap td:first-child{font-weight:650}
 @media(max-width:640px){
 .article{padding:24px 20px}
 .cta-card{padding:20px}

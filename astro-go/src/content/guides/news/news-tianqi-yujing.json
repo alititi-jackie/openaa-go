@@ -1,0 +1,219 @@
+{
+  "title": "在美国天气预警去哪看最准？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "飓风、暴雪、龙卷风，在美国天气预警是救命的事。本文讲清最权威的NWS官网、手机紧急警报、watch和warning的区别，以及华人常忽略的准备事项。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国天气预警去哪看最准？"
+    },
+    {
+      "property": "og:description",
+      "content": "飓风、暴雪、龙卷风，在美国天气预警是救命的事。本文讲清最权威的NWS官网、手机紧急警报、watch和warning的区别，以及华人常忽略的准备事项。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-tianqi-yujing.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-tianqi-yujing.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "在美国天气预警去哪看最准？",
+  "description": "飓风、暴雪、龙卷风，在美国天气预警是救命的事。本文讲清最权威的NWS官网、手机紧急警报、watch和warning的区别，以及华人常忽略的准备事项。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-tianqi-yujing",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>在美国，天气不只是“带不带伞”的问题：东部的飓风、中部的龙卷风、北部的暴雪、西部的山火，都可能危及生命。美国的天气预警体系非常成熟，但很多华人不知道去哪看、watch和warning分不清。本文把最权威的预警渠道一次讲明白。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "NWS官网：最权威的预警来源"
+    },
+    {
+      "t": "p",
+      "html": "<strong>美国国家气象局</strong>（National Weather Service）官网 <strong>weather.gov</strong> 是所有天气预警的源头：你看到的电视、APP上的预警，原始数据都来自这里。输入邮编就能看到你所在地的当前预警、逐小时预报、7天预报。NWS的预警分级很细，从普通的天气声明到最高级的<strong>紧急状态</strong>，颜色和措辞都有明确含义。建议把 weather.gov 设为书签，恶劣天气季每天看一眼，比刷天气预报APP更准。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "手机无线紧急警报：默认开启的救命功能"
+    },
+    {
+      "t": "p",
+      "html": "美国手机都有 <strong>WEA无线紧急警报</strong>（Wireless Emergency Alerts）功能：龙卷风、山洪、极端天气来临时，手机会发出刺耳的警报声并推送英文短信，<strong>不需要装APP、默认就是开着的</strong>。很多华人第一次听到被吓一跳，以为是诈骗短信——其实这是政府发的救命警报，收到后请认真对待。可以在手机设置里确认该功能处于开启状态，不要因为嫌吵就关掉。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "Watch和Warning：两个词，天壤之别"
+    },
+    {
+      "t": "p",
+      "html": "这是华人最容易搞混的："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>Watch（监视）</strong>：条件具备，<strong>可能</strong>发生恶劣天气，注意防范、做好准备",
+        "<strong>Warning（警告）</strong>：恶劣天气<strong>正在发生或即将发生</strong>，立即采取保护行动"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>Watch是看着办，Warning是马上办</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "天气APP和本地电视台"
+    },
+    {
+      "t": "p",
+      "html": "日常看天气，<strong>The Weather Channel</strong>、<strong>AccuWeather</strong>的APP都不错，推送及时；但要论预警的权威性，还是认NWS。另外，<strong>本地电视台的天气APP</strong>（如纽约的NBC、ABC地方台）对本地突发天气的直播和推送很及时，飓风季建议装一个。华人常用的墨迹天气等国内APP，在美国的数据源和预警推送都不如本地APP，建议逐步切换到美国本地应用。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "断电断网时的备用方案"
+    },
+    {
+      "t": "p",
+      "html": "飓风、暴雪常常伴随断电断网，这时手机APP就没用了。美国有 <strong>NOAA Weather Radio</strong>（气象广播），用一台带手摇/太阳能充电的收音机就能收听NWS的24小时气象广播，几十美元一台，住在飓风带、龙卷风带的华人家庭建议备一台。另外，<strong>ready.gov</strong> 是联邦应急管理局的防灾官网，有中文版的应急包清单：水、食物、手电、充电宝、重要文件复印件，照着准备一份，有备无患。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "watch和warning到底啥区别？",
+          "a": "Watch是“可能发生，注意防范”；Warning是“正在发生，立即行动”。收到Warning请马上按指引躲避，不要外出。"
+        },
+        {
+          "q": "手机收到的英文警报短信是诈骗吗？",
+          "a": "不是。那是WEA无线紧急警报，政府发的救命短信，不需要回复、不带链接，收到请认真对待。"
+        },
+        {
+          "q": "美国飓风季是几月份？",
+          "a": "大西洋飓风季一般是每年6月到11月，高峰期在8月至10月。住东南部和墨西哥湾沿岸的华人要特别注意。"
+        },
+        {
+          "q": "英文不好怎么看懂预警？",
+          "a": "weather.gov页面可用浏览器翻译；关键是记住几个词：Warning（警告，立即行动）、Watch（监视）、Evacuation（撤离）。收到撤离令请服从安排。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.weather.gov",
+          "label": "美国国家气象局 NWS"
+        },
+        {
+          "href": "https://www.ready.gov",
+          "label": "联邦应急管理局 Ready"
+        },
+        {
+          "href": "https://www.noaa.gov",
+          "label": "美国国家海洋和大气管理局 NOAA"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻去哪看？5个渠道"
+      },
+      {
+        "href": "news-yimin-zhengce-guanfang.html",
+        "label": "美国移民政策去哪看官方消息？"
+      },
+      {
+        "href": "news-niuyue-shequ.html",
+        "label": "纽约华人社区新闻在哪看？"
+      },
+      {
+        "href": "news-shuiwu-xinzheng.html",
+        "label": "美国税务新政华人去哪看解读？"
+      },
+      {
+        "href": "news-huaren-pianju-yujing.html",
+        "label": "华人社区最新骗局预警去哪看？"
+      },
+      {
+        "href": "news-xiaofei-tousu.html",
+        "label": "在美国消费被坑去哪投诉？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-fangjia-zoushi.html",
+        "label": "美国房价走势去哪看靠谱数据？"
+      },
+      {
+        "href": "news-huaren-zhinan.html",
+        "label": "在美华人新闻资讯全指南（2026版）"
+      }
+    ]
+  }
+}

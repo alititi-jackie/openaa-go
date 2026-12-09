@@ -1,0 +1,187 @@
+{
+  "title": "在美国用百度还是谷歌？在美华人搜索习惯解析｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国百度和谷歌都能用，但搜中文和搜英文体验差很多。这篇讲在美华人怎么选：什么时候用百度、什么时候用谷歌，以及一个搜索框切换的办法。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国用百度还是谷歌？在美华人搜索习惯解析"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国百度和谷歌都能用，但搜中文和搜英文体验差很多。这篇讲在美华人怎么选：什么时候用百度、什么时候用谷歌，以及一个搜索框切换的办法。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/search/search-baidu-vs-google.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/search/search-baidu-vs-google.html",
+  "category": {
+    "id": "search",
+    "label": "搜索与上网指南",
+    "section": "搜索技巧"
+  },
+  "tag": "🔍 搜索技巧",
+  "accent": "#1a73e8",
+  "heading": "在美国用百度还是谷歌？在美华人搜索习惯解析",
+  "description": "在美国百度和谷歌都能用，但搜中文和搜英文体验差很多。这篇讲在美华人怎么选：什么时候用百度、什么时候用谷歌，以及一个搜索框切换的办法。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "搜索与上网指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://go.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=search-guides&utm_content=search-baidu-vs-google",
+    "ariaLabel": "打开 OpenAA 搜索入口",
+    "emoji": "🔍",
+    "title": "打开 OpenAA 搜索入口",
+    "sub": "Google / 百度 / Bing 一键切换，添加到桌面打开即搜"
+  },
+  "lead": "来美国之后，很多华人都有同一个纠结：搜东西到底用百度还是谷歌？在国内用惯了百度，到美国发现搜英文全是机翻味；切到谷歌，搜中文又经常找不到想要的。其实答案很简单——<strong>在美华人两个都用才是常态</strong>，关键是分场景。这篇讲清楚各自的强项，帮你不再纠结。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "在美华人两种都用是常态"
+    },
+    {
+      "t": "p",
+      "html": "刚来美国的华人，手机里一般同时留着百度和谷歌。论坛里的讨论也差不多是这个结论：在美国生活，中文资讯靠百度，英文办事靠谷歌。这不是习惯问题，是两个搜索引擎的语料库和调教方向本来就不一样。"
+    },
+    {
+      "t": "p",
+      "html": "百度为中文互联网优化了二十年，谷歌为英文和全球信息优化了二十多年，硬要只用一个，另一半体验一定打折。所以别再纠结“二选一”，<strong>按场景用</strong>才是正解。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "百度强在哪：中文内容的基本盘"
+    },
+    {
+      "t": "p",
+      "html": "百度在中文上的优势很实在。一是中文资讯和贴吧、知道这类问答内容，搜“洛杉矶华人超市哪家便宜”这种生活问题，百度给的中文答案通常更对味；二是中文关键词理解，输入拼音缩写、口语化表达，百度一般都能猜对你想搜什么。"
+    },
+    {
+      "t": "p",
+      "html": "三是国内网站收录全，查国内新闻、政策、娱乐八卦，百度更快更全。简单说，凡是“中文互联网里的事”，百度还是首选。"
+    },
+    {
+      "t": "p",
+      "html": "另外贴吧里有很多美国本地的华人吧，租房、买车、二手交易的信息帖不少，搜中文生活信息时顺手一翻，经常有意外收获。百度知道、百度经验里的中文教程步骤写得细，跟着做一般不会错。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "谷歌强在哪：英文和国际信息"
+    },
+    {
+      "t": "p",
+      "html": "谷歌的优势在另一头：搜英文资料、查美国本地商家、看地图路线、找学术论文，谷歌的结果相关性和覆盖面通常更好。在美国办 DMV、报税、找工作，英文关键词用谷歌搜，官方信息排得更准。"
+    },
+    {
+      "t": "p",
+      "html": "另外谷歌的英文纠错和同义词理解很强，英文不太好的华人输错单词，它一般也能猜对。搜国际新闻、多语言资料，谷歌基本没有对手。"
+    },
+    {
+      "t": "p",
+      "html": "留学生和上班族常用的谷歌学术，搜英文论文基本是默认动作；谷歌地图查商家营业时间、看评价，也比切到别的 App 顺手。这些谷歌全家桶一旦用顺，粘性很强。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "怎么选：按场景一张表说清"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "搜中文资讯、国内新闻、贴吧问答 → 用百度",
+        "搜英文资料、美国本地服务、学术论文 → 用谷歌",
+        "中英混杂、拿不准 → 先谷歌搜一遍，不行再换百度（反过来也行）",
+        "嫌来回切换麻烦 → 用 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-baidu-vs-google\">OpenAA 搜索入口</a>，一个搜索框下拉就能切换百度和谷歌，关键词不用重输"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "记住一句话：<strong>搜中文找百度，搜英文找谷歌</strong>，剩下的交给场景。把 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-baidu-vs-google\">OpenAA 加到手机桌面</a>，打开即搜，两个引擎随手换。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "在美国用百度违法吗？",
+          "a": "不违法。baidu.com 在美国可以直接访问，百度也没有被美国封锁，放心用。"
+        },
+        {
+          "q": "谷歌搜中文准吗？",
+          "a": "一般。谷歌能搜到中文网页，但对中文口语、拼音缩写、网络热词的理解不如百度，搜生活类中文问题建议用百度。"
+        },
+        {
+          "q": "两个搜索引擎都要装 App 吗？",
+          "a": "不用。用网页版就行，或者用 OpenAA 搜索入口，一个页面切换多个引擎，手机桌面放一个图标就够。"
+        },
+        {
+          "q": "有没有办法不用两个 App 来回切？",
+          "a": "有。OpenAA 搜索入口（go.openaa.com）一个搜索框，下拉一键切换 Google、Bing、百度、AI 搜索，搜完还能直接加到手机桌面。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 搜索技巧更多指南",
+    "links": [
+      {
+        "href": "search-baidu-meiguo-zenmban.html",
+        "label": "百度在美国能用吗？打不开、速度慢的解决办法"
+      },
+      {
+        "href": "search-bing-vs-google.html",
+        "label": "Bing国际版和谷歌哪个好？在美华人搜英文对比"
+      },
+      {
+        "href": "search-yige-sousuokuang.html",
+        "label": "一个搜索框切换百度谷歌Bing：中英文搜索全搞定"
+      }
+    ]
+  }
+}

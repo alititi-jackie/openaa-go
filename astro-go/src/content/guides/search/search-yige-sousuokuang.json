@@ -1,0 +1,188 @@
+{
+  "title": "一个搜索框切换百度谷歌Bing：中英文搜索全搞定｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "搜中文切百度、搜英文切谷歌，来回切换太麻烦。OpenAA 搜索入口一个框搞定：Google、Bing、百度、AI 搜索一键切换。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "一个搜索框切换百度谷歌Bing：中英文搜索全搞定"
+    },
+    {
+      "property": "og:description",
+      "content": "搜中文切百度、搜英文切谷歌，来回切换太麻烦。OpenAA 搜索入口一个框搞定：Google、Bing、百度、AI 搜索一键切换。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/search/search-yige-sousuokuang.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/search/search-yige-sousuokuang.html",
+  "category": {
+    "id": "search",
+    "label": "搜索与上网指南",
+    "section": "搜索技巧"
+  },
+  "tag": "🔍 搜索技巧",
+  "accent": "#1a73e8",
+  "heading": "一个搜索框切换百度谷歌Bing：中英文搜索全搞定",
+  "description": "搜中文切百度、搜英文切谷歌，来回切换太麻烦。OpenAA 搜索入口一个框搞定：Google、Bing、百度、AI 搜索一键切换。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "搜索与上网指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://go.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=search-guides&utm_content=search-yige-sousuokuang",
+    "ariaLabel": "打开 OpenAA 搜索入口",
+    "emoji": "🔍",
+    "title": "打开 OpenAA 搜索入口",
+    "sub": "Google / 百度 / Bing 一键切换，添加到桌面打开即搜"
+  },
+  "lead": "在美华人每天的真实写照：搜中文资讯打开百度，搜英文资料切到谷歌，找图再开 Bing，手机上躺着两三个搜索 App，浏览器书签栏一排搜索引擎，搜之前先想“这次用哪个”。其实不用这么折腾——<strong>一个能切换搜索引擎的搜索框</strong>就全搞定了。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "在美华人的搜索痛点：中英文来回切"
+    },
+    {
+      "t": "p",
+      "html": "在美华人的搜索需求是分裂的：中文世界的事（国内新闻、华人论坛、中文菜谱）百度最顺手；英文世界的事（DMV 办事、报税、本地商家）谷歌最准；找图找视频，Bing 有时更好。没有一个引擎能全包。"
+    },
+    {
+      "t": "p",
+      "html": "结果就是手机里常年躺着两三个搜索 App，或者浏览器里几个书签换着点。搜之前先想“这次用哪个”，多一步就多一分烦，时间久了干脆只用一个，另一半体验全丢。"
+    },
+    {
+      "t": "p",
+      "html": "还有个小烦恼是浏览器的默认搜索引擎：地址栏只能设一个默认，想换就得进设置翻半天。很多人嫌麻烦就一直将就着用不顺手的那个。单次成本不高，但每天搜十几次，一年下来浪费的时间很可观。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "OpenAA 搜索入口：一个框，五个引擎"
+    },
+    {
+      "t": "p",
+      "html": "<a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-yige-sousuokuang\">OpenAA 搜索入口（go.openaa.com）</a>就是为解决这个做的：首页一个搜索框，旁边下拉菜单<strong>一键切换 Google、Bing、百度、AI 搜索、OpenAA</strong>。搜中文选百度，搜英文切谷歌，不用换 App、不用换书签页，选完直接回车，结果在新标签页打开。"
+    },
+    {
+      "t": "p",
+      "html": "AI 搜索适合问整句问题，比如“纽约考驾照要几步”，直接给整理好的答案；OpenAA 搜的是站内华人生活信息，DMV、找工作、二手、房屋这些，中文结果更对味。"
+    },
+    {
+      "t": "p",
+      "html": "用法很简单：打开 go.openaa.com，搜索框旁边有个下拉框，点一下选引擎，输入关键词回车，结果在新标签页打开。选过的引擎会被记住，下次打开还是上次那个，不用每次都选。另外直接在框里输入网址，它会当网址打开，连搜索引擎都省了。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "使用场景举例"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "早上看国内新闻：切百度，搜“今日热点”，中文资讯最全",
+        "下午办 DMV：切谷歌，搜英文关键词，官方信息最准",
+        "晚上找装修灵感图：切 Bing，图片筛选细",
+        "有整句问题拿不准：切 AI 搜索，直接问整句",
+        "查英文单词：切谷歌搜“define+单词”直接出释义；或者切 AI 搜索，问“这个词在邮件里怎么用”，直接给例句"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "加到桌面：打开即搜"
+    },
+    {
+      "t": "p",
+      "html": "更进一步：把 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-yige-sousuokuang\">OpenAA 加到手机桌面</a>，图标一点开就是搜索框，相当于手机上多了个“搜索 App”，打开即搜，不用先开浏览器再翻书签。"
+    },
+    {
+      "t": "p",
+      "html": "iPhone 用 Safari 打开后点分享 → 添加到主屏幕；安卓用 Chrome 菜单 → 添加到主屏幕。两步搞定，以后搜东西点一下图标就行。"
+    },
+    {
+      "t": "p",
+      "html": "加到桌面后，建议把图标放到手机首页第一屏，或者和浏览器放一起。用的次数多了形成肌肉记忆，搜东西第一反应就是点它，这个入口才算真正立住。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "切换搜索引擎要重新输入关键词吗？",
+          "a": "不用。关键词留在搜索框里，下拉换个引擎，直接回车就行。"
+        },
+        {
+          "q": "AI 搜索用的是哪个 AI？",
+          "a": "首页“AI 搜索”选项会跳转到站内的 AI 搜索导航页，聚合了常用的 AI 问答入口。"
+        },
+        {
+          "q": "OpenAA 搜索和谷歌有什么区别？",
+          "a": "OpenAA 选项搜的是站内华人生活信息（DMV、招聘、二手、房屋等），中文生活类问题更对味；谷歌搜的是全网。"
+        },
+        {
+          "q": "要收费吗？",
+          "a": "免费。网页直接打开就能用，不用下载 App，不用注册。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 搜索技巧更多指南",
+    "links": [
+      {
+        "href": "search-baidu-vs-google.html",
+        "label": "在美国用百度还是谷歌？在美华人搜索习惯解析"
+      },
+      {
+        "href": "search-baidu-meiguo-zenmban.html",
+        "label": "百度在美国能用吗？打不开、速度慢的解决办法"
+      },
+      {
+        "href": "search-bing-vs-google.html",
+        "label": "Bing国际版和谷歌哪个好？在美华人搜英文对比"
+      }
+    ]
+  }
+}

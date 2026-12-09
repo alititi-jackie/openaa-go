@@ -1,0 +1,190 @@
+{
+  "title": "在美华人网站导航全指南（2026版）｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "2026年在美华人网站导航全指南：银行开户、手机卡、买菜购物、机票、看病、政务网站，一篇覆盖新移民落地全流程，附7大场景速查表，收藏这一篇就够了。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美华人网站导航全指南（2026版）"
+    },
+    {
+      "property": "og:description",
+      "content": "2026年在美华人网站导航全指南：银行开户、手机卡、买菜购物、机票、看病、政务网站，一篇覆盖新移民落地全流程，附7大场景速查表，收藏这一篇就够了。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-huaren-zhinan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-huaren-zhinan.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "在美华人网站导航全指南（2026版）",
+  "description": "2026年在美华人网站导航全指南：银行开户、手机卡、买菜购物、机票、看病、政务网站，一篇覆盖新移民落地全流程，附7大场景速查表，收藏这一篇就够了。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-huaren-zhinan",
+    "ariaLabel": "进入美国华人常用网站导航",
+    "emoji": "🧭",
+    "title": "美国华人常用网站导航",
+    "sub": "点击即可进入查看OpenAA导航信息"
+  },
+  "lead": "从落地美国的第一天起，你要办的事能列满两页纸：银行、手机、保险、社安号、驾照、看病、报税……每件事对应不同的网站和流程。本文是导航板块的总纲，把前面9篇的内容浓缩成一份新移民落地手册：7大场景、中文友好渠道、避坑提醒，一篇全覆盖。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "落地第一周：先办这5件事"
+    },
+    {
+      "t": "p",
+      "html": "<strong>1）银行开户</strong>：带护照+签证+地址证明去Chase或BOA，华人区有中文柜台（详见银行开户篇）；<strong>2）手机卡</strong>：Mint Mobile或Ultra Mobile在线办eSIM，落地就有网（详见手机卡篇）；<strong>3）保险</strong>：学生买学校保险，上班族等公司保险，空窗期别裸奔；<strong>4）SSN/ITIN</strong>：有工作许可的去ssa.gov约SSN，没有的先申请ITIN，报税开户都用得上；<strong>5）地址证明</strong>：租房合同+第一封银行对账单，后面办什么事都要用它。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "7大生活场景速查"
+    },
+    {
+      "t": "p",
+      "html": "<strong>花钱</strong>：银行Chase/BOA + 信用卡攒信用分；<strong>吃饭买菜</strong>：Weee!网超 + 饭团外卖 + 大华99线下；<strong>出行</strong>：Google Maps导航 + Waze躲堵 + Google Flights蹲机票；<strong>看病</strong>：先找PCP家庭医生，认准保险网络内，急病打911；<strong>海淘</strong>：转运公司免税州仓库 + 合箱；<strong>政务</strong>：ssa.gov、irs.gov、uscis.gov，认准.gov；<strong>找信息</strong>：OpenAA导航站按分类直达。"
+    },
+    {
+      "t": "p",
+      "html": "把这7个场景对应的App和网站装好、收藏好，90%的日常需求都不用再问人，真正实现生活不求人。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "中文友好渠道与防骗"
+    },
+    {
+      "t": "p",
+      "html": "英文还在适应的过渡期，这些中文渠道能救急：<strong>华美银行/国泰银行</strong>全中文银行服务；<strong>CTExcel/CUniq</strong>中文手机客服；<strong>Weee!/饭团</strong>中文App买菜点外卖；保险公司找医生工具按中文筛选<strong>华人医生</strong>；IRS的<strong>VITA免费报税点</strong>有中文志愿者。"
+    },
+    {
+      "t": "p",
+      "html": "最后说防骗，华人最高发的四类：<strong>微信群低价代购</strong>（假货）、<strong>私下换汇</strong>（钱货两空）、<strong>超低价机票</strong>（黑票作废）、<strong>仿冒.gov和银行短信</strong>（钓鱼）。记住三句：不贪便宜、不私下转账、认准官网域名。在美国，凡是好得不像真的，基本都是假的，捂紧钱包。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "刚来美国最先办哪几件事？",
+          "a": "银行账户、手机卡、保险、SSN/ITIN、驾照，这五件事定了，其他都能慢慢来。本文按优先级给了完整清单。"
+        },
+        {
+          "q": "英文不好，有哪些中文服务可用？",
+          "a": "银行用Chase/BOA App（有中文），买菜用Weee!，外卖用饭团，看病找华人医生，政务认准.gov。中文友好渠道本文都标出来了。"
+        },
+        {
+          "q": "有没有一页纸的速查清单？",
+          "a": "OpenAA的导航站（openaa.com/navigation）按分类整理，本文的7大场景清单也可以直接收藏当手册用。"
+        },
+        {
+          "q": "在美华人最容易遇到哪些骗局？",
+          "a": "微信群、私下换汇、低价机票、仿冒.gov网站，是华人最高发的四类骗局。记住：不贪便宜、不私下转账、认准官网。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-huaren-zhinan",
+          "label": "OpenAA 美国华人常用网站导航"
+        },
+        {
+          "href": "https://api.isoa.org/docs/general/2025/chinese_insurance_guide_2025.pdf",
+          "label": "美国看病流程与保险指南（ISOA）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🧭 导航板块更多指南",
+    "links": [
+      {
+        "href": "navigation-yinhang-kaihu.html",
+        "label": "在美国银行开户要带什么？2026教程"
+      },
+      {
+        "href": "navigation-kuaidi-zhuanyun.html",
+        "label": "美国转运公司怎么选？海淘转运教程"
+      },
+      {
+        "href": "navigation-changyong-wangzhan.html",
+        "label": "在美华人常用网站大全（分类整理）"
+      },
+      {
+        "href": "navigation-shouji-ka.html",
+        "label": "在美国办手机卡选哪家？华人对比"
+      },
+      {
+        "href": "navigation-huaren-gouwu.html",
+        "label": "美国华人购物网站有哪些？"
+      },
+      {
+        "href": "navigation-jipiao-pianyi.html",
+        "label": "中美机票怎么买便宜？3个技巧"
+      },
+      {
+        "href": "navigation-ditu-app.html",
+        "label": "在美国导航用哪个APP最好？"
+      },
+      {
+        "href": "navigation-kanbing-guahao.html",
+        "label": "在美国看病怎么挂号？流程"
+      },
+      {
+        "href": "navigation-zhengfu-wangzhan.html",
+        "label": "美国政府常用网站：报税/社安/DMV"
+      }
+    ]
+  }
+}

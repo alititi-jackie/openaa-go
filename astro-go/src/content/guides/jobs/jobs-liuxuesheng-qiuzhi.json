@@ -1,0 +1,195 @@
+{
+  "title": "美国留学生怎么找工作？OPT全流程｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "美国留学生毕业找工作先搞懂OPT：申请时间线、STEM延期24个月、失业天数红线。本文按2026年USCIS规则梳理OPT全流程与求职时间规划。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国留学生怎么找工作？OPT全流程"
+    },
+    {
+      "property": "og:description",
+      "content": "美国留学生毕业找工作先搞懂OPT：申请时间线、STEM延期24个月、失业天数红线。本文按2026年USCIS规则梳理OPT全流程与求职时间规划。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/jobs/jobs-liuxuesheng-qiuzhi.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/jobs/jobs-liuxuesheng-qiuzhi.html",
+  "category": {
+    "id": "jobs",
+    "label": "招聘指南",
+    "section": "纽约华人招聘"
+  },
+  "tag": "🔍 招聘",
+  "accent": "#1a73e8",
+  "heading": "美国留学生怎么找工作？OPT全流程",
+  "description": "美国留学生毕业找工作先搞懂OPT：申请时间线、STEM延期24个月、失业天数红线。本文按2026年USCIS规则梳理OPT全流程与求职时间规划。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "招聘指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-liuxuesheng-qiuzhi",
+    "ariaLabel": "进入纽约华人招聘",
+    "emoji": "🔍",
+    "title": "纽约华人招聘",
+    "sub": "点击即可进入查看OpenAA招聘信息"
+  },
+  "lead": "<p>留学生毕业找工作，第一步不是改简历，而是<strong>先把OPT的时间线掐准</strong>。OPT（毕业后实习许可）是你合法工作的“入场券”，申请晚了、失业天数超了，身份直接出问题。这篇按USCIS现行规则，把OPT申请全流程和求职时间规划一次讲透。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "OPT是什么：毕业后12个月工作许可"
+    },
+    {
+      "t": "p",
+      "html": "OPT允许F-1学生在毕业后从事与专业相关的工作，有效期<strong>12个月</strong>。申请方式是向USCIS递交I-765表申请EAD工卡。关键时间窗口：<strong>最早可在毕业前90天申请，最晚在毕业后60天内USCIS必须收到你的申请</strong>。建议一开学年就联系学校的国际学生办公室（OISS/DSO），按学校的checklist准备，材料寄出后定期查进度。注意：OPT一旦获批就开始计算失业天数，不是你找到工作才开始算。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "STEM延期：符合条件再拿24个月"
+    },
+    {
+      "t": "p",
+      "html": "STEM专业（科学、技术、工程、数学，DHS有指定专业清单）毕业生可在12个月OPT到期前申请<strong>24个月延期</strong>，总共36个月工作时间。硬性条件有三条：<strong>雇主必须加入E-Verify；雇主和你共同制定培训计划（I-983表）；工作必须与STEM专业相关且每周至少20小时</strong>。延期期间每6个月要向DSO报到一次，换雇主、搬家等变化要在10天内报告学校。具体资格以USCIS当年说明为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "失业天数红线：90天和150天"
+    },
+    {
+      "t": "p",
+      "html": "这是最容易踩雷的地方。<strong>初始12个月OPT累计失业不能超过90天；拿到STEM延期后，整个36个月期间累计失业不能超过150天</strong>（含之前用掉的90天，不会重置）。超过上限SEVIS记录会被终止，身份直接失效。所以毕业前就要开始找工作，不要等OPT批下来才行动；gap期间可考虑与专业相关的志愿者、无薪实习（STEM延期期间不允许无薪工作），先把失业时钟停下来。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "求职时间规划：秋招要提前一年"
+    },
+    {
+      "t": "p",
+      "html": "美国大公司秋招通常<strong>提前一年</strong>启动：2026年秋季入学的秋招，2025年秋季就已经开始。对留学生的时间表示例：研一暑假找实习（CPT）→研二秋季参加秋招→毕业前90天递交OPT申请→毕业入职。Networking（人脉）比海投重要得多：参加career fair、校友内推、LinkedIn cold message，回复率远高于盲投。一亩三分地等华人社区有大量面经和时间线分享，值得每天刷。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "OPT期间可以换工作吗？",
+          "a": "可以，换工作不影响OPT，但STEM延期期间换雇主需在10天内通知DSO并提交新的I-983培训计划。"
+        },
+        {
+          "q": "OPT申请期间可以离境吗？",
+          "a": "有风险。EAD卡批下来之前离境可能导致申请被视为放弃，具体情况务必先问学校DSO，不要自行决定。"
+        },
+        {
+          "q": "CPT和OPT有什么区别？",
+          "a": "CPT是在校期间、与课程绑定的实习许可，需学校批准；OPT是毕业后的工作许可，需向USCIS申请。两者不能混用，全职CPT用满12个月会失去OPT资格。"
+        },
+        {
+          "q": "没抽中H-1B，OPT到期怎么办？",
+          "a": "常见衔接方式有STEM延期（如符合）、继续读书维持F-1、或咨询律师评估O-1、EB类等其他路径。切勿“黑”下来，身份断了后面很难接回去。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt",
+          "label": "USCIS：STEM OPT延期官方说明"
+        },
+        {
+          "href": "https://www.tryalma.com/learn/f1-to-h1b-transfer",
+          "label": "F-1到H-1B时间线指南"
+        },
+        {
+          "href": "https://github.com/sver0411/opportunityhandbook/blob/HEAD/docs/countries/美国.md",
+          "label": "留美工作身份指南"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 招聘板块更多指南",
+    "links": [
+      {
+        "href": "jobs-huaren-zhaogong-qudao.html",
+        "label": "在美国华人找工作去哪找？5个靠谱渠道"
+      },
+      {
+        "href": "jobs-zhongcanguan-zhaogong.html",
+        "label": "纽约中餐馆招工信息去哪看？"
+      },
+      {
+        "href": "jobs-h1b-sponsor.html",
+        "label": "sponsor H1B的公司怎么找？3招"
+      },
+      {
+        "href": "jobs-jianzhi-xianjie.html",
+        "label": "在美国打现金工靠谱吗？风险必看"
+      },
+      {
+        "href": "jobs-mianshi-yingwen.html",
+        "label": "英文不好在美国怎么面试？技巧"
+      },
+      {
+        "href": "jobs-jianli-moban.html",
+        "label": "美国简历怎么写？华人模板+避坑"
+      },
+      {
+        "href": "jobs-qiuzhi-pianju.html",
+        "label": "华人找工作防骗：8种求职骗局"
+      },
+      {
+        "href": "jobs-yuesao-shouru.html",
+        "label": "在美国做月嫂保姆收入多少？"
+      },
+      {
+        "href": "jobs-huaren-zhinan.html",
+        "label": "在美华人找工作全指南（2026版）"
+      }
+    ]
+  }
+}

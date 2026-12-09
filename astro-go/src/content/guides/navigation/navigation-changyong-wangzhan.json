@@ -1,0 +1,207 @@
+{
+  "title": "在美华人常用网站大全（分类整理）｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "刚来美国不知道上哪找信息？本文按银行、购物、出行、政务、求职等分类，整理在美华人最常用的网站清单，一个页面收藏够用一年，新移民落地必备手册。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美华人常用网站大全（分类整理）"
+    },
+    {
+      "property": "og:description",
+      "content": "刚来美国不知道上哪找信息？本文按银行、购物、出行、政务、求职等分类，整理在美华人最常用的网站清单，一个页面收藏够用一年，新移民落地必备手册。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-changyong-wangzhan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-changyong-wangzhan.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "在美华人常用网站大全（分类整理）",
+  "description": "刚来美国不知道上哪找信息？本文按银行、购物、出行、政务、求职等分类，整理在美华人最常用的网站清单，一个页面收藏够用一年，新移民落地必备手册。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-changyong-wangzhan",
+    "ariaLabel": "进入美国华人常用网站导航",
+    "emoji": "🧭",
+    "title": "美国华人常用网站导航",
+    "sub": "点击即可进入查看OpenAA导航信息"
+  },
+  "lead": "在美国生活，信息都分散在各个网站上：银行、买菜、订机票、查政务、找工作各有各的入口。刚来的华人最容易懵：这事到底该上哪个网办？本文按生活场景分类，把华人最常用的网站整理成一份清单，收藏这一篇就够用了。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "金融与银行类"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Chase（chase.com）、Bank of America（bankofamerica.com）</strong>：开户、转账、Zelle都在App里搞定；<strong>华美银行、国泰银行</strong>：华人银行，中文服务、跨境汇款方便。<strong>Wise</strong>：中美之间换汇转账汇率好、手续费透明，是华人汇款回国的常用工具。"
+    },
+    {
+      "t": "p",
+      "html": "信用卡玩得转的可以看看<strong>美国信用卡指南（uscreditcardguide.com）</strong>，中文讲解各家开卡奖励和羊毛。但记住：信用记录要慢慢养，别为了开卡奖励乱申卡，Hard Pull多了影响信用分。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "购物与生活类"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Weee!（sayweee.com）</strong>：北美最大华人生鲜网超，买中国菜、调料、零食，满35美元多地区免运费；<strong>亚米网（Yamibuy）</strong>：零食美妆日韩货；<strong>饭团（Fantuan）</strong>：中餐外卖，华人区覆盖最好。<strong>Amazon、Target、Walmart、Costco</strong>：日用品家电，Costco量大便宜适合囤货。"
+    },
+    {
+      "t": "p",
+      "html": "海淘转运回国看上一篇文章的转运教程。买二手家具电器去<strong>Facebook Marketplace、OfferUp</strong>，留学生毕业季能捡到半卖半送的好货。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "出行与机票类"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Google Flights、天巡（Skyscanner）</strong>：比价+价格提醒，中美机票提前2到4个月蹲；<strong>航司官网</strong>（国航、东航、南航、美联航）：退改政策最透明，大促时官网常有独家价。<strong>Google Maps、Waze</strong>：开车导航双保险，一个查商家一个躲拥堵。"
+    },
+    {
+      "t": "p",
+      "html": "住宿用<strong>Booking、Airbnb</strong>，长租找房去<strong>Zillow、Apartments.com</strong>，华人租房也可以看本地华人论坛和微信群，房源更对口但要防骗。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "政务与求职类"
+    },
+    {
+      "t": "p",
+      "html": "<strong>ssa.gov</strong>（社安局）：SSN相关业务；<strong>irs.gov</strong>（国税局）：报税、查退税；<strong>uscis.gov</strong>（移民局）：查案件进度；<strong>各州DMV官网</strong>：驾照、车辆注册；<strong>America.gov</strong>：2026年新上线的一站式联邦服务平台，带AI问答。认准<strong>.gov后缀</strong>，别进山寨网站填个人信息。"
+    },
+    {
+      "t": "p",
+      "html": "找工作看<strong>LinkedIn、Indeed</strong>，华人对口岗位多看看本地华人招聘板块。学英语、用图书馆资源，<strong>各市公共图书馆官网</strong>免费借书借电子书，借书证用地址证明就能办。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "有没有一个网站能汇总这些常用网址？",
+          "a": "OpenAA的美国华人常用网站导航（openaa.com/navigation）就是做这个的，按分类整理，一页直达。也可以把本文收藏当清单用。"
+        },
+        {
+          "q": "这些网站有中文版吗？",
+          "a": "Weee!、亚米网、饭团是中文的；Chase、BOA的App有中文界面；华美银行、国泰银行全中文服务。政府网站（ssa.gov、irs.gov）以英文为主，可用浏览器翻译辅助。"
+        },
+        {
+          "q": "在美国上网买东西安全吗？",
+          "a": "认准官网域名，付款用信用卡（被盗刷可申诉）。警惕微信群里的低价代购和私下换汇，假货和诈骗重灾区。"
+        },
+        {
+          "q": "新移民最先收藏哪几个？",
+          "a": "银行App、Weee!买菜、Google Maps导航、ssa.gov和irs.gov政务、一个靠谱的华人论坛。这几个覆盖了落地前三个月90%的需求。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-changyong-wangzhan",
+          "label": "OpenAA 美国华人常用网站导航"
+        },
+        {
+          "href": "https://www.youtube.com/watch?v=CYm8Vwwc5mY",
+          "label": "Weee! 北美华人生鲜网超"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🧭 导航板块更多指南",
+    "links": [
+      {
+        "href": "navigation-yinhang-kaihu.html",
+        "label": "在美国银行开户要带什么？2026教程"
+      },
+      {
+        "href": "navigation-kuaidi-zhuanyun.html",
+        "label": "美国转运公司怎么选？海淘转运教程"
+      },
+      {
+        "href": "navigation-shouji-ka.html",
+        "label": "在美国办手机卡选哪家？华人对比"
+      },
+      {
+        "href": "navigation-huaren-gouwu.html",
+        "label": "美国华人购物网站有哪些？"
+      },
+      {
+        "href": "navigation-jipiao-pianyi.html",
+        "label": "中美机票怎么买便宜？3个技巧"
+      },
+      {
+        "href": "navigation-ditu-app.html",
+        "label": "在美国导航用哪个APP最好？"
+      },
+      {
+        "href": "navigation-kanbing-guahao.html",
+        "label": "在美国看病怎么挂号？流程"
+      },
+      {
+        "href": "navigation-zhengfu-wangzhan.html",
+        "label": "美国政府常用网站：报税/社安/DMV"
+      },
+      {
+        "href": "navigation-huaren-zhinan.html",
+        "label": "在美华人网站导航全指南（2026版）"
+      }
+    ]
+  }
+}

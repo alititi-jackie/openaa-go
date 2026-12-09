@@ -1,0 +1,195 @@
+{
+  "title": "纽约华人律师怎么找？5类常办业务｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在纽约找华人律师，语言通、懂华人案子是关键。本文讲移民、车祸、买房、家庭纠纷、罚单5类常办业务，4个靠谱渠道，以及查律师执照防骗的方法。单5类常办业务，4个靠谱渠道，以及怎么查律师执照防骗。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约华人律师怎么找？5类常办业务"
+    },
+    {
+      "property": "og:description",
+      "content": "在纽约找华人律师，语言通、懂华人案子是关键。本文讲移民、车祸、买房、家庭纠纷、罚单5类常办业务，4个靠谱渠道，以及查律师执照防骗的方法。单5类常办业务，4个靠谱渠道，以及怎么查律师执照防骗。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/services/services-huaren-lvshi.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/services/services-huaren-lvshi.html",
+  "category": {
+    "id": "services",
+    "label": "本地服务指南",
+    "section": "纽约本地服务"
+  },
+  "tag": "🔧 本地服务",
+  "accent": "#d97706",
+  "heading": "纽约华人律师怎么找？5类常办业务",
+  "description": "在纽约找华人律师，语言通、懂华人案子是关键。本文讲移民、车祸、买房、家庭纠纷、罚单5类常办业务，4个靠谱渠道，以及查律师执照防骗的方法。单5类常办业务，4个靠谱渠道，以及怎么查律师执照防骗。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "本地服务指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/services?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=services-huaren-lvshi",
+    "ariaLabel": "进入纽约本地服务",
+    "emoji": "🔧",
+    "title": "纽约本地服务",
+    "sub": "点击即可进入查看OpenAA本地服务信息"
+  },
+  "lead": "在美国打官司、办身份、买房子，找个能讲中文的律师能省一半心。纽约华人律师不少，但水平参差，收费方式也各不相同。这篇把华人最常找律师办的5类事、4个靠谱渠道和验执照的方法一次讲清，帮你不花冤枉钱、不踩坑。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "华人最常找律师办的5类事"
+    },
+    {
+      "t": "p",
+      "html": "第一是<strong>移民</strong>：绿卡、入籍、工卡、庇护、亲属移民，材料多、政策变得快，最需要专业律师把关。第二是<strong>车祸和意外伤害</strong>：这类多为风险代理（contingency），打赢了才收钱，比例一般在三分之一左右，具体以合同为准。第三是<strong>房产过户</strong>：纽约州买房按惯例买卖双方都要请律师审合同、做产权调查（title search），过户费一般几千美元。第四是<strong>家庭法</strong>：离婚、抚养权、家庭暴力保护令。第五是<strong>交通罚单和轻微刑事</strong>：超速、闯红灯、无照驾驶，律师出庭 often 能减罚。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "4个靠谱的找律师渠道"
+    },
+    {
+      "t": "p",
+      "html": "一是<strong>朋友和社区推荐</strong>：问办过同类案子的朋友，真实体验最有参考价值。二是<strong>纽约市律师协会转介</strong>：拨打 1-212-626-7373，可获得转介服务。三是<strong>免费法律援助</strong>：纽约市长移民事务办公室（MOIA）移民法律热线 <strong>800-354-0365</strong>（周一至周五早9点到晚6点），提供免费、保密的中文移民法律帮助；被拘留的低收入者还可通过 NYIFUP 项目获得免费律师。四是<strong>中文黄页和微信群</strong>：方便，但广告多，务必自己核验执照。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "签约前必做的3件事"
+    },
+    {
+      "t": "p",
+      "html": "第一，<strong>查执照</strong>：纽约州律师必须在州法院系统注册，可通过 nycourts.gov 查询律师执业状态，确认没有被处分记录。第二，<strong>问清收费</strong>：咨询费收不收、按小时还是按件、车祸案风险代理比例多少、有没有隐藏费用，全部写进英文聘用合同再签字。第三，<strong>警惕“公证人”陷阱</strong>：在纽约州，公证人（notary public）不是律师，依法不得提供法律建议、写法律文件。凡是自称能办移民却拿不出律师执照的，都是骗子，纽约市政府官网已多次发文提醒。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "和律师沟通的小技巧"
+    },
+    {
+      "t": "p",
+      "html": "第一次咨询前，把<strong>时间线、关键文件、诉求</strong>三样准备好：事情经过按时间列出来，护照、签证、法院信件、合同等原件带上，想达到什么结果先想清楚。咨询时直接问：我的案子胜算如何、大概要多久、总费用多少、有没有更便宜的方案。注意律师不能保证结果，凡是打包票“100%能办成”的，多半不靠谱。签约后保留所有收据和沟通记录，定期主动跟进进度。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "找华人律师咨询一般收费吗？",
+          "a": "看类型。车祸意外伤害类多为首次免费咨询、风险代理；移民、房产等一般收咨询费，约100-300美元/次，有的抵扣后续律师费。具体以各律所报价为准，咨询前先问清楚。"
+        },
+        {
+          "q": "英文不好，和律师沟通有障碍怎么办？",
+          "a": "优先找有中文团队的律所，签约前确认办案律师本人会中文还是只有助理翻译。重要文件要求提供中文解释，签字前务必看懂英文合同条款。"
+        },
+        {
+          "q": "公证人（notary）能帮我办移民申请吗？",
+          "a": "不能。在纽约州公证人不是律师，无权提供法律建议或审核文件。移民申请只能找持照律师或经认证的 accredited representative，纽约市政府官网 nyc.gov/immigrants 可查授权机构名单。"
+        },
+        {
+          "q": "车祸后找律师，律师费怎么算？",
+          "a": "多数车祸律师采用风险代理：官司赢了从赔偿里按比例提成（常见约三分之一），输了不收律师费。但医疗费、诉讼杂费怎么算要问清，签约前把分成比例和费用承担写进合同。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.nyc.gov/immigrants",
+          "label": "纽约市长移民事务办公室（MOIA）"
+        },
+        {
+          "href": "https://legalaidnyc.org/zh-CN/",
+          "label": "纽约法律援助协会（中文）"
+        },
+        {
+          "href": "https://www.nycourts.gov",
+          "label": "纽约州法院系统"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔧 本地服务板块更多指南",
+    "links": [
+      {
+        "href": "services-kuaiji-baoshui.html",
+        "label": "在美华人会计报税怎么找？4个避坑"
+      },
+      {
+        "href": "services-yuesao-jiage.html",
+        "label": "在美国请月嫂多少钱？2026行情"
+      },
+      {
+        "href": "services-zhuangxiu-fangpian.html",
+        "label": "在美找华人装修队怎么防坑？"
+      },
+      {
+        "href": "services-baojie-ayi.html",
+        "label": "纽约华人保洁阿姨怎么找？"
+      },
+      {
+        "href": "services-jiaxiao-peilian.html",
+        "label": "纽约华人驾校陪练怎么找？"
+      },
+      {
+        "href": "services-yimin-lvshi.html",
+        "label": "移民律师咨询流程和费用详解"
+      },
+      {
+        "href": "services-baoxian-daili.html",
+        "label": "在美国买保险找华人代理靠谱吗"
+      },
+      {
+        "href": "services-fanyi-gongzheng.html",
+        "label": "文件翻译公证去哪办？流程详解"
+      },
+      {
+        "href": "services-huaren-zhinan.html",
+        "label": "纽约华人本地服务全指南（2026版）"
+      }
+    ]
+  }
+}

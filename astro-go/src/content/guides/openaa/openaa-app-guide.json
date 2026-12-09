@@ -1,0 +1,195 @@
+{
+  "title": "OpenAA App 是什么？手机访问与应用使用指南｜OpenAA 生活指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "theme-color",
+      "content": "#ffffff"
+    },
+    {
+      "name": "description",
+      "content": "介绍 OpenAA App 相关入口、手机浏览方式，以及如何在支持的浏览器中将网站添加到主屏幕；应用商店上架状态以官方商店页面为准。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "OpenAA App 是什么？手机访问与应用使用指南"
+    },
+    {
+      "property": "og:description",
+      "content": "介绍 OpenAA App 相关入口、手机浏览方式，以及如何在支持的浏览器中将网站添加到主屏幕；应用商店上架状态以官方商店页面为准。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/openaa/openaa-app-guide.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/openaa/openaa-app-guide.html",
+  "category": {
+    "id": "openaa",
+    "label": "OpenAA 品牌专题",
+    "section": "OpenAA 品牌指南"
+  },
+  "tag": "手机使用 · App 入口",
+  "accent": "#1a73e8",
+  "heading": "OpenAA App：手机访问与使用指南",
+  "description": "介绍 OpenAA App 相关入口、手机浏览方式，以及如何在支持的浏览器中将网站添加到主屏幕；应用商店上架状态以官方商店页面为准。",
+  "publishedAt": "2026-10-17",
+  "updatedAt": "2026-10-17",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "OpenAA 品牌专题",
+      "current": true
+    }
+  ],
+  "lead": "<p>想在手机上使用 OpenAA，可以先访问 OpenAA 的手机友好网页入口，再按自己的设备和浏览器选择合适的使用方式。请注意，网页应用、添加到主屏幕和从应用商店下载原生 App 是不同的形式。</p>",
+  "blocks": [
+    {
+      "t": "toc",
+      "title": "本文目录"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "OpenAA App 的入口在哪里？"
+    },
+    {
+      "t": "p",
+      "html": "OpenAA 的 App 相关域名是 <a href=\"https://openaa.app/\">openaa.app</a>。你也可以通过 <a href=\"https://openaa.com/\">OpenAA.com</a>访问综合服务，或从 <a href=\"https://go.openaa.com/\">OpenAA Go</a>查找各类网站入口。"
+    },
+    {
+      "t": "p",
+      "html": "打开页面后，请以页面实际展示的功能为准。不要仅凭域名中含有 “app” 就推断某个原生应用已经在 Apple App Store 或 Google Play 上架；如需下载原生应用，应以对应官方应用商店的真实页面为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "怎样在手机上使用 OpenAA？"
+    },
+    {
+      "t": "ol",
+      "items": [
+        "在手机浏览器中打开 <a href=\"https://openaa.app/\">openaa.app</a> 或 <a href=\"https://openaa.com/\">openaa.com</a>。",
+        "进入你需要的服务页面，例如招聘、房屋或二手市场。",
+        "如果页面支持添加到主屏幕，可以使用浏览器菜单中的“添加到主屏幕”或类似选项。不同手机和浏览器的名称可能不同。",
+        "添加完成后，可以从主屏幕快捷方式再次打开网站；它是否以独立窗口显示，取决于网站配置和设备支持情况。"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "iPhone 与 Android 的操作有什么不同？"
+    },
+    {
+      "t": "p",
+      "html": "<strong>iPhone：</strong>在 Safari 中打开网站，查看分享菜单中是否有“添加到主屏幕”选项。不同 iOS 版本的菜单位置可能略有差异。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Android：</strong>在支持的浏览器中打开网站，查看浏览器菜单是否提供“安装应用”或“添加到主屏幕”选项。若没有该选项，仍可将网页加入书签。"
+    },
+    {
+      "t": "p",
+      "html": "上述操作取决于设备、浏览器和网站配置；如果浏览器没有提供相关选项，不代表手机无法正常访问 OpenAA。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "从手机进入招聘、房屋和二手服务"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<a href=\"https://openaa.com/jobs\">招聘与工作信息</a>",
+        "<a href=\"https://openaa.com/housing\">房屋与租住信息</a>",
+        "<a href=\"https://openaa.com/marketplace\">二手市场</a>",
+        "<a href=\"https://go.openaa.com/guides/\">生活指南</a>"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "建议把常用的服务页面收藏起来。使用公开信息时，请注意核对发布者资料和交易细节。"
+    },
+    {
+      "t": "faq",
+      "id": "faq",
+      "items": [
+        {
+          "q": "OpenAA App 可以从应用商店下载吗？",
+          "a": "请以 Apple App Store 或 Google Play 中实际存在的官方应用页面为准。网页入口和原生应用不是同一回事。"
+        },
+        {
+          "q": "把 OpenAA 添加到主屏幕后就是原生 App 吗？",
+          "a": "不一定。添加到主屏幕通常是网页快捷方式或网页应用体验，具体形式取决于网站配置和设备支持。"
+        },
+        {
+          "q": "手机打不开某个 OpenAA 域名怎么办？",
+          "a": "可以先尝试访问 https://openaa.com/ 或 https://go.openaa.com/，并确认网络连接和浏览器设置。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "plain": "域名及功能说明以各官方网站当前页面为准。"
+    }
+  ],
+  "related": {
+    "heading": "继续了解 OpenAA",
+    "links": [
+      {
+        "href": "./openaa-official-domains.html",
+        "label": "官方域名大全"
+      },
+      {
+        "href": "./what-is-openaa.html",
+        "label": "OpenAA 是什么"
+      },
+      {
+        "href": "./openaa-app-guide.html",
+        "label": "App 与手机使用"
+      },
+      {
+        "href": "./openaa-site-navigation.html",
+        "label": "网站导航"
+      },
+      {
+        "href": "./openaa-brand-and-services.html",
+        "label": "品牌与服务介绍"
+      }
+    ]
+  }
+}

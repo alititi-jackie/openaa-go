@@ -1,0 +1,304 @@
+{
+  "title": "庇护年费没有减免：为什么不能申请waiver？交不起怎么办｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "庇护年费$105不能申请费用减免，国会立法明文禁止waiver，失业低收入也不行。本文解释原因、对比其他USCIS费用，并给出交不起时的现实选择和避坑指南。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "庇护年费没有减免：为什么不能申请waiver？交不起怎么办"
+    },
+    {
+      "property": "og:description",
+      "content": "庇护年费$105不能申请费用减免，国会立法明文禁止waiver，失业低收入也不行。本文解释原因、对比其他USCIS费用，并给出交不起时的现实选择和避坑指南。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/asylum/asylum-meiyou-jianmian.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/asylum/asylum-meiyou-jianmian.html",
+  "category": {
+    "id": "asylum",
+    "label": "移民与庇护指南",
+    "section": "庇护年费"
+  },
+  "tag": "🛂 庇护年费",
+  "accent": "#0d9488",
+  "heading": "庇护年费没有减免：为什么不能申请waiver？交不起怎么办",
+  "description": "庇护年费$105不能申请费用减免，国会立法明文禁止waiver，失业低收入也不行。本文解释原因、对比其他USCIS费用，并给出交不起时的现实选择和避坑指南。",
+  "publishedAt": "2026-10-17",
+  "updatedAt": "2026-10-17",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "移民与庇护指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=asylum-meiyou-jianmian",
+    "ariaLabel": "庇护年费查询缴费教程",
+    "emoji": "🛂",
+    "title": "庇护年费查询缴费",
+    "sub": "查看OpenAA中文教程"
+  },
+  "lead": "<p>庇护年费$105，对很多刚来美国、还没工作的华人家庭来说不是小钱。于是最多人问的问题就是：<strong>能不能申请减免（waiver）？</strong>答案很干脆：<strong>不能，一个例外都没有。</strong>国会在立法时明文禁止了这笔费用的减免，失业、低收入、家里孩子多，统统不行。</p><p>这篇文章讲清楚三件事：为什么这笔费用特殊（和其他USCIS费用对比）、交不起时有哪些现实选择、以及千万别踩的坑。拿不准的政策细节，我们会注明以USCIS官方通知为准，不编、不猜。</p>",
+  "blocks": [
+    {
+      "t": "note",
+      "html": "📢 <strong>费用更新（2026年10月）：</strong>FY2027 庇护年费已调整为 <strong>$105</strong>（FY2026 为 $102）。<strong>生效日：</strong>EOIR（法庭）侧自 2026年10月1日起适用；USCIS 侧适用于 2026年10月16日及之后邮戳的付款。本文金额均按现行 $105 表述。缴费时请以付款当日门户显示金额为准。"
+    },
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "结论：没有减免，没有例外"
+    },
+    {
+      "t": "p",
+      "html": "先说结论，一句话：<strong>庇护年费没有fee waiver，不接受I-912费用减免申请，没有任何例外情形。</strong>"
+    },
+    {
+      "t": "p",
+      "html": "这不是USCIS的\"政策收紧\"，而是国会立法时就写死的。H.R.1（OBBBA §100009）2025年7月4日签署，在设立这笔年费的同时，<strong>明文禁止</strong>对其适用费用减免。USCIS作为执行机构，没有权力网开一面。"
+    },
+    {
+      "t": "p",
+      "html": "所以别再花时间研究\"怎么写减免申请信\"\"找谁开贫困证明\"——这条路不存在。把精力放在后面说的现实选择上，那才是真正能帮到你的。"
+    },
+    {
+      "t": "p",
+      "html": "\"明文禁止\"是什么意思？就是法律条文里直接写了这笔费用不适用减免，USCIS连\"特批\"的权力都没有。移民局官员个人同情你的处境，也批不了一张waiver——因为批了就是违法。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "为什么这笔费用不能waiver"
+    },
+    {
+      "t": "p",
+      "html": "很多华人知道USCIS不少费用是可以减免的，比如用I-912表申请fee waiver，低收入申请人常用这招。为什么偏偏庇护年费不行？"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>立法原意就是\"申请人分担成本\"</strong>：这笔费用的政策目标，是把一部分庇护案件处理成本从纳税人转移到申请人身上。如果允许减免，这个政策目标就落空了，所以国会直接堵死。",
+        "<strong>法律条文写明禁止</strong>：不是USCIS\"暂时不开放\"，而是法律根本没给USCIS这个裁量权。移民局想批也没法批。",
+        "<strong>和其他费用是两回事</strong>：I-912减免只适用于法律允许减免的费用清单，庇护年费不在清单里。以前成功waiver过别的费用，不代表这次能用，别套经验。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "理解这一点很重要：<strong>这不是针对华人，也不是针对你个人</strong>，所有I-589 pending超1年的申请人一视同仁，都得交。"
+    },
+    {
+      "t": "p",
+      "html": "简单回顾时间线：2025年7月4日H.R.1签署，年费制度确立，金额最初定为$100；2025年底曾因诉讼（Asylum Seeker Advocacy Project v. USCIS）暂停执行；2026年2月恢复征收；FY2026金额经通胀调整为<strong>$105</strong>。整个过程中，\"禁止减免\"这一条从来没有松动过——争议只围绕执行程序，没人质疑过waiver禁令本身。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "哪些理由都没用"
+    },
+    {
+      "t": "p",
+      "html": "下面这些理由，现实中很多人试过（或想过），但都不构成减免或豁免的依据："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "失业、没工作、没收入；",
+        "低收入、打现金工、收入不稳定；",
+        "家里孩子多、老人要养、房租压力大；",
+        "刚来美国、还没拿到工卡；",
+        "案件pending了很多年，\"等太久了不公平\"。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "这些处境都是真实的困难，但<strong>法律上不改变缴费义务</strong>。USCIS的在线缴费系统里也没有\"我交不起\"这个选项——要么在30天内缴$105，要么进入欠缴后果。"
+    },
+    {
+      "t": "p",
+      "html": "另外提醒：<strong>也没有\"分期付款\"机制</strong>。系统只接受一次性全额支付（银行账户或借记卡/信用卡），不要指望分几个月交。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "交不起，现实中怎么办"
+    },
+    {
+      "t": "p",
+      "html": "交不起不等于没办法。按优先级排序："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>第一优先级：把$105列为必须支出。</strong>30天期限是硬性的，欠缴可能导致案件被拒、被视为放弃，甚至影响工卡、进入递解程序（详见《30天期限篇》）。在所有账单里，这笔钱的优先级应该排最前面——它保的是身份。",
+        "<strong>找援助渠道</strong>：很多非营利移民法律援助组织、教会和社区互助组织会帮经济困难的申请人。怎么找：打 <strong>211</strong>（全美社区服务热线，有中文服务）说明情况请对方转介；搜索\"legal aid immigration + 你所在的城市\"；问你的律师有没有合作的援助机构。注意：这是寻求资助或借款，不是\"减免\"。",
+        "<strong>和律师商量</strong>：告诉律师你的经济状况，看律师费付款能不能缓一缓、先把年费交了；也可以请律师帮你确认缴费金额和期限，避免多交或错过。",
+        "<strong>亲友周转</strong>：$105数额不大，开口借比欠缴的后果划算得多。先借钱按时交，再慢慢还。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "核心原则：<strong>借钱也要按时交</strong>。$105的债务好还，案件出问题的代价还不起。"
+    },
+    {
+      "t": "p",
+      "html": "再给一个长期建议：<strong>把庇护年费纳入每年的固定预算</strong>。只要I-589还在pending，每年就是$105（未来可能随通胀微调，以USCIS通知为准）。把它当成和房租、保险一样的年度固定支出，提前留出来，就不用每年临时凑钱手忙脚乱。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "千万别做的四件事"
+    },
+    {
+      "t": "p",
+      "html": "<strong>1. 拖延、拖过30天。</strong>这是最危险的。期限从缴费通知上的日期起算，不是从你\"看到通知\"那天算。搬家没收到通知不是理由——平时就要自己上USCIS在线系统查，别等律师提醒。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>2. 假装没收到通知。</strong>USCIS按你留的地址寄送，系统里也有记录。\"没看到\"不能免除义务，欠缴后果照样发生。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>3. 找非官方\"代缴\"或\"包减免\"的人。</strong>凡是说能帮你\"申请减免\"\"内部渠道免掉\"的，都是骗子。这笔费用法律上不存在减免，官方缴费渠道只有USCIS在线系统一个。把A Number和收据号交给陌生人，还可能被盗用身份。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>4. 点击短信/微信里的缴费链接。</strong>USCIS不会通过短信或微信发缴费链接。只认官网"
+    },
+    {
+      "t": "p",
+      "html": "<a href=\"https://my.uscis.gov/accounts/annual-asylum-fee/questionnaire\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0d9488;color:#fff!important;font-weight:800;font-size:17px;padding:14px 34px;border-radius:12px;text-decoration:none;box-shadow:0 4px 14px rgba(13,148,136,.35);\">🖱️ 点击进入 USCIS 官方缴费入口 →</a>"
+    },
+    {
+      "t": "p",
+      "html": "认准 my.uscis.gov 官方域名，不要点陌生短信里的链接"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s6",
+      "text": "如果已经错过了期限，怎么办"
+    },
+    {
+      "t": "p",
+      "html": "如果你看到这篇文章时已经超过了30天期限，先别慌，但也别再拖，按下面三步处理："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>第一步：立刻登录USCIS在线系统补缴。</strong>系统一般仍然接受缴费，补缴总比一直欠着强。缴费成功后截图保存确认页。",
+        "<strong>第二步：马上联系你的律师</strong>，说明欠缴了多少天、是否已经补缴，请律师评估对案件的影响，必要时由律师与USCIS或法庭沟通。",
+        "<strong>第三步：不要自己写信去\"解释\"或\"求情\"</strong>。没有减免机制，解释信改变不了什么，关键是把钱交上、让律师介入。"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "关于麻州联邦法院暂缓处罚条款的事：那只是暂停了\"不交钱就拒案/停工卡\"这类处罚的执行，<strong>费用本身照样要交</strong>，法院也没说欠的钱一笔勾销。不要把暂缓令当成不用交的理由，该补的尽快补。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "我失业了，能申请延期30天再交吗？",
+          "a": "不能。这笔费用没有延期机制，30天是硬期限，失业、低收入都不是延期或减免的理由。实在困难就按上面的现实选择处理：借钱、找援助，但一定要在期限内交。"
+        },
+        {
+          "q": "我以前用I-912成功减免过USCIS费用，这次能用吗？",
+          "a": "不能。I-912只适用于法律允许减免的费用，庇护年费被国会明文排除在外。以前的成功经验这次不适用，不要浪费时间填表，直接准备缴费。"
+        },
+        {
+          "q": "实在交不起，最坏的结果是什么？",
+          "a": "欠缴可能导致I-589被拒绝或被视为放弃、影响工卡、甚至进入递解程序，详见《庇护年费30天期限：错过会怎样？》。注意：麻州联邦法院目前暂缓了部分处罚条款的执行，但费用本身照样要交，不要赌法院。"
+        },
+        {
+          "q": "可以找教会或非营利组织帮忙出这笔钱吗？",
+          "a": "可以，这是合法的。很多教会和社区组织有紧急援助基金。打211热线（有中文服务）或搜索本地legal aid，说明是移民申请的紧急费用。记住：这是\"资助\"，不是\"减免\"，钱还是要交到USCIS。"
+        },
+        {
+          "q": "有人在微信群说能\"包办减免\"，可信吗？",
+          "a": "不可信，是骗局。这笔费用法律上不存在减免，任何人都不可能\"办下来\"。收了钱要么消失，要么拿你的个人信息去做别的事。缴费只走USCIS官网，别信任何中间人。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://brookslawfirm.com/blog/uscis-pauses-annual-asylum-fee/",
+          "label": "Brooks Law：年费暂停结束与减免政策"
+        },
+        {
+          "href": "https://LawOfficeImmigration.com/blog/asylum-application-fee-102-dollars.html",
+          "label": "Modern Law Group：$105年费与waiver禁令"
+        },
+        {
+          "href": "https://www.visaverge.com/immigration/uscis-announces-fy-2026-inflation-adjusted-hr-1-immigration-fees/",
+          "label": "VisaVerge：FY2026通胀调整后费用表"
+        },
+        {
+          "href": "https://my.uscis.gov/accounts/annual-asylum-fee/questionnaire",
+          "label": "USCIS庇护年费在线查询与缴费"
+        },
+        {
+          "href": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide",
+          "label": "OpenAA：庇护年费网上查询缴费中文教程"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛂 庇护年费板块更多指南",
+    "links": [
+      {
+        "href": "asylum-nianfei-zhinan.html",
+        "label": "2026美国庇护年费全指南"
+      },
+      {
+        "href": "asylum-yijia-yifen.html",
+        "label": "庇护年费一家只交一份：计费规则"
+      },
+      {
+        "href": "asylum-30tian-qixian.html",
+        "label": "庇护年费30天期限：错过会怎样？"
+      }
+    ]
+  }
+}

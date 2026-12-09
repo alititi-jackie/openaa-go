@@ -7,13 +7,15 @@ const metadata = {
   canonical: z.string().url(),
 };
 const block = z.object({
-  t: z.enum(['toc', 'h2', 'p', 'ul', 'faq', 'sources']),
+  t: z.enum(['toc', 'h2', 'p', 'ul', 'ol', 'note', 'table', 'faq', 'sources']),
   id: z.string().optional(),
+  title: z.string().optional(),
   text: z.string().optional(),
   html: z.string().optional(),
   items: z.array(z.unknown()).optional(),
   links: z.array(z.object({ href: z.string(), label: z.string() })).optional(),
   disclaimer: z.string().optional(),
+  plain: z.string().optional(),
 });
 export const collections = {
   guideHubs: defineCollection({
@@ -36,7 +38,7 @@ export const collections = {
       publishedAt: z.string(),
       updatedAt: z.string(),
       crumbs: z.array(z.object({ label: z.string(), href: z.string().optional(), current: z.boolean().optional() })),
-      callout: z.object({ href: z.string(), ariaLabel: z.string(), emoji: z.string(), title: z.string(), sub: z.string() }),
+      callout: z.object({ href: z.string(), ariaLabel: z.string(), emoji: z.string(), title: z.string(), sub: z.string() }).optional(),
       lead: z.string(),
       blocks: z.array(block),
       related: z.object({ heading: z.string(), links: z.array(z.object({ href: z.string(), label: z.string() })) }),

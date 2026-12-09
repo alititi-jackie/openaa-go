@@ -1,0 +1,255 @@
+{
+  "title": "美国房价走势去哪看靠谱数据？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "买房卖房先看数据，别只听中介一张嘴。本文整理Case-Shiller指数、FHFA、Redfin数据中心等5个权威房价数据源，教你看懂房价走势、避开常见误区。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国房价走势去哪看靠谱数据？"
+    },
+    {
+      "property": "og:description",
+      "content": "买房卖房先看数据，别只听中介一张嘴。本文整理Case-Shiller指数、FHFA、Redfin数据中心等5个权威房价数据源，教你看懂房价走势、避开常见误区。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-fangjia-zoushi.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-fangjia-zoushi.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "美国房价走势去哪看靠谱数据？",
+  "description": "买房卖房先看数据，别只听中介一张嘴。本文整理Case-Shiller指数、FHFA、Redfin数据中心等5个权威房价数据源，教你看懂房价走势、避开常见误区。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-fangjia-zoushi",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>在美国买房，最大的信息差就是房价数据：中介说“一直在涨”，邻居说“要跌了”，到底信谁？信数据。美国有全世界最透明的房产数据体系，几个权威指数和网站都是免费公开的。学会看这5个数据源，买房谈判时你比中介还有底气。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "Case-Shiller指数：房价的黄金标准"
+    },
+    {
+      "t": "p",
+      "html": "<strong>标普Case-Shiller房价指数</strong>是美国最权威的房价指数，由标普道琼斯发布，追踪全美20个大都会区的<strong>重复销售价格</strong>变化。它的优点是科学：只统计同一套房子两次成交的价格差，剔除了房屋结构差异的干扰。每月最后一个周二发布，数据滞后约两个月。看全国趋势看全国指数，看本地看你所在都会区的分项。财经媒体引用“美国房价涨/跌X%”时，用的多半就是这个指数。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "FHFA房价指数：官方的季度数据"
+    },
+    {
+      "t": "p",
+      "html": "<strong>联邦住房金融局</strong>（fhfa.gov）每季度发布房价指数，基于房利美和房地美的贷款数据，覆盖全美各州和都会区。和Case-Shiller相比，FHFA的优势是<strong>免费、官方、细分到州</strong>，官网可以直接下载各州的历史数据表。缺点是只包含 conforming loan（常规贷款）的交易，豪宅市场覆盖不到。想看自己所在州的长期房价曲线，FHFA是最方便的免费来源。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "Redfin数据中心：真实成交数据"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Redfin Data Center</strong>（redfin.com/news/data-center）发布的是<strong>实际市场交易数据</strong>：挂牌量、成交量、成交周期、卖方让步比例等，每周更新。华人买房最该看的两个指标在这里："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>成交周期</strong>（days on market）：越长说明买方市场，你的议价空间越大",
+        "<strong>卖方让步比例</strong>：让步多的市场，可以大胆要求卖家降价或承担费用"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>市场数据</strong>"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Redfin Estimate估价</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "Zillow估价：参考可以，迷信不行"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Zillow</strong>（zillow.com）的Zestimate是华人查房价最常用的工具，输入地址就有估价和历史曲线。但必须明白："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Zestimate是<strong>算法估算</strong>，没进过你家门，不知道装修好坏",
+        "在一亩三分地等论坛上，很多人吐槽它和实际成交价差20%以上",
+        "正确用法是看<strong>历史曲线趋势</strong>和<strong>周边成交价</strong>（sold价格），而不是盯着那个估价数字"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>已售房源的真实成交价</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "NAR报告和华人看房价的误区"
+    },
+    {
+      "t": "p",
+      "html": "<strong>全国房地产经纪人协会</strong>（nar.realtor）每月发布成屋销售报告：销量、房价中位数、库存量，是判断市场冷热的重要参考。但NAR是经纪人行业组织，解读偏乐观，看数据别看它的评论。最后说三个华人常见误区："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>只看挂牌价不看成交价</strong>：挂牌价是卖家愿望，成交价才是市场",
+        "<strong>拿全美数据指导本地决策</strong>：美国房市极度本地化，纽约和德州完全是两个市场",
+        "<strong>追涨杀跌</strong>：自住房看负担能力（月供占收入比），投资房算租金回报，别赌短期涨跌"
+      ]
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "Zillow的估价准吗？",
+          "a": "仅供参考。Zestimate是算法估算，没考虑房屋实际状况，误差可能很大。看它的历史趋势和周边真实成交价更有用。"
+        },
+        {
+          "q": "哪个房价指数最权威？",
+          "a": "学术和媒体引用最多的是标普Case-Shiller指数；想看本州免费官方数据用FHFA；想看实时市场热度用Redfin数据中心。"
+        },
+        {
+          "q": "房价数据多久更新一次？",
+          "a": "Case-Shiller每月、FHFA每季度、Redfin每周、NAR每月。数据都有1-2个月滞后，这是正常的。"
+        },
+        {
+          "q": "学区房的房价去哪看？",
+          "a": "Zillow和Redfin都可以按学区筛选房源和成交价；GreatSchools（greatschools.org）查学区评分。两者结合看最靠谱。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.fhfa.gov",
+          "label": "联邦住房金融局 FHFA"
+        },
+        {
+          "href": "https://www.redfin.com",
+          "label": "Redfin数据中心"
+        },
+        {
+          "href": "https://www.zillow.com",
+          "label": "Zillow"
+        },
+        {
+          "href": "https://www.nar.realtor",
+          "label": "全国房地产经纪人协会 NAR"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻去哪看？5个渠道"
+      },
+      {
+        "href": "news-yimin-zhengce-guanfang.html",
+        "label": "美国移民政策去哪看官方消息？"
+      },
+      {
+        "href": "news-niuyue-shequ.html",
+        "label": "纽约华人社区新闻在哪看？"
+      },
+      {
+        "href": "news-tianqi-yujing.html",
+        "label": "在美国天气预警去哪看最准？"
+      },
+      {
+        "href": "news-shuiwu-xinzheng.html",
+        "label": "美国税务新政华人去哪看解读？"
+      },
+      {
+        "href": "news-huaren-pianju-yujing.html",
+        "label": "华人社区最新骗局预警去哪看？"
+      },
+      {
+        "href": "news-xiaofei-tousu.html",
+        "label": "在美国消费被坑去哪投诉？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-huaren-zhinan.html",
+        "label": "在美华人新闻资讯全指南（2026版）"
+      }
+    ]
+  }
+}

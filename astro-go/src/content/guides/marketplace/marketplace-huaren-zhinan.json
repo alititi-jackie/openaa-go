@@ -1,0 +1,204 @@
+{
+  "title": "在美华人二手买卖全指南（2026版）｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美华人二手买卖终极指南：5大渠道横向对比、面交安全铁律、砍价话术、防骗手册、床虱防范要点，一篇讲透在美国买卖二手的所有门道，新手老手都适用。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美华人二手买卖全指南（2026版）"
+    },
+    {
+      "property": "og:description",
+      "content": "在美华人二手买卖终极指南：5大渠道横向对比、面交安全铁律、砍价话术、防骗手册、床虱防范要点，一篇讲透在美国买卖二手的所有门道，新手老手都适用。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/marketplace/marketplace-huaren-zhinan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/marketplace/marketplace-huaren-zhinan.html",
+  "category": {
+    "id": "marketplace",
+    "label": "二手市场指南",
+    "section": "纽约华人二手市场"
+  },
+  "tag": "🛒 二手",
+  "accent": "#ea580c",
+  "heading": "在美华人二手买卖全指南（2026版）",
+  "description": "在美华人二手买卖终极指南：5大渠道横向对比、面交安全铁律、砍价话术、防骗手册、床虱防范要点，一篇讲透在美国买卖二手的所有门道，新手老手都适用。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "二手市场指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/marketplace?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=marketplace-huaren-zhinan",
+    "ariaLabel": "进入纽约华人二手市场",
+    "emoji": "🛒",
+    "title": "纽约华人二手市场",
+    "sub": "点击即可进入查看OpenAA二手信息"
+  },
+  "lead": "在美国生活，二手买卖是必修课：刚来要配家具，搬家要清东西，换手机电脑要回血。这篇是二手板块的总纲，把渠道、安全、砍价、防骗、床虱这些分散在各篇里的要点浓缩成一张行动地图，看完这篇，你对在美二手买卖就有全局观了。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "5大渠道总览：各有各的用处"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Facebook Marketplace</strong>：流量最大，家具家电同城面交首选；<strong>华人微信群</strong>：华人区流转最快，全中文；<strong>Craigslist</strong>：老牌免费，free区捡漏；<strong>OfferUp/eBay</strong>：小件和邮寄；<strong>Goodwill</strong>：线下省心，捐赠还能抵税。<strong>高手都是多渠道同步</strong>：卖东西FB+微信群双发，买东西5个渠道都蹲。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "安全铁律：面交现金是底线"
+    },
+    {
+      "t": "p",
+      "html": "1）<strong>面交现金</strong>，不提前转任何钱；2）<strong>白天公共场所</strong>，大件带朋友；3）<strong>验货再付款</strong>，电器通电、数码走完验机清单；4）<strong>不点链接</strong>，二手面交不需要任何链接；5）<strong>以到账为准</strong>，付款截图可以P。做到这5条，微信群、Marketplace的骗局基本近不了身。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "砍价：美国二手默认可议价"
+    },
+    {
+      "t": "p",
+      "html": "美国二手市场<strong>默认接受议价</strong>，不砍白不砍。话术模板：\"I can pick up today with cash, would you take $XX?\"（现金今天自取，XX卖吗）——<strong>\"现金+今天自取\"是砍价王炸组合</strong>。毕业季、搬家甩卖（moving sale）是捡漏黄金期，价格常能再低20%。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "床虱：二手软体家具的头号风险"
+    },
+    {
+      "t": "p",
+      "html": "按美国EPA指南，<strong>二手床、沙发带回家前必须检查接缝、褶皱处</strong>，找黑色粪便点和锈色血迹。路边捡的床垫一律不要。搬回家后配防床虱床笠、织物高温烘干。记住：<strong>省下的几百美元，不够一次专业除虫的费用</strong>，拿不准就别买。新搬的家建议前两周勤检查床铺，早发现早处理，成本天差地别。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "进阶：税务和环保"
+    },
+    {
+      "t": "p",
+      "html": "<strong>税务</strong>：偶尔卖闲置、卖价低于买入价，一般不算应税收入；但频繁倒卖赚差价可能被视为经营收入，以IRS规定为准。<strong>捐赠</strong>：Goodwill捐赠拿收据可抵税。<strong>环保</strong>：实在卖不掉别乱扔，预约市政bulk pickup大件回收，乱扔会被罚款。把闲置流转起来，省钱又环保。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "新手第一单从哪开始？",
+          "a": "从买开始：先在Facebook Marketplace或华人微信群买件小家具练手，熟悉面交流程。卖东西可以从不急的小件开始，积累经验。"
+        },
+        {
+          "q": "英语不好能玩二手吗？",
+          "a": "能。华人微信群全中文；Facebook上中英双语发布即可，面交时翻译软件+手势基本够用。纽约、洛杉矶华人区很多卖家本身就是华人。"
+        },
+        {
+          "q": "被骗了钱能追回吗？",
+          "a": "现金面交被骗很难追回，所以预防重于追讨。电子转账被骗立刻联系银行/平台，保留聊天记录报警并在FTC官网投诉。"
+        },
+        {
+          "q": "这篇指南的有效期？",
+          "a": "平台规则以官网为准（如Facebook Commerce Policies会更新）。渠道和方法的逻辑长期有效，但具体费率、政策建议交易前再核实一次。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.facebook.com/business/help/358970040838616?locale=en_US",
+          "label": "Facebook Commerce Policies（官方）"
+        },
+        {
+          "href": "http://www.epa.gov/bedbugs/protecting-your-home-bed-bugs",
+          "label": "EPA: Protecting Your Home from Bed Bugs（官方）"
+        },
+        {
+          "href": "https://www.ftc.gov/",
+          "label": "FTC: 消费者保护（官方）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🛒 二手板块更多指南",
+    "links": [
+      {
+        "href": "marketplace-ershou-jiaju.html",
+        "label": "在美国买二手家具去哪？5个渠道"
+      },
+      {
+        "href": "marketplace-facebook-jiaocheng.html",
+        "label": "Facebook Marketplace怎么用？华人教程"
+      },
+      {
+        "href": "marketplace-wechat-fangpian.html",
+        "label": "微信群二手交易怎么防骗？"
+      },
+      {
+        "href": "marketplace-ershou-che.html",
+        "label": "在美国买二手车注意事项（华人版）"
+      },
+      {
+        "href": "marketplace-banqian-chuli.html",
+        "label": "搬家旧家具怎么处理？5个办法"
+      },
+      {
+        "href": "marketplace-ershou-dianqi.html",
+        "label": "在美国买二手电器靠谱吗？检查清单"
+      },
+      {
+        "href": "marketplace-mai-xianzhi.html",
+        "label": "在美国卖闲置去哪卖最快？"
+      },
+      {
+        "href": "marketplace-chuangshi-jiancha.html",
+        "label": "二手床垫沙发怎么检查床虱？"
+      },
+      {
+        "href": "marketplace-ershou-pingguo.html",
+        "label": "二手苹果产品在哪买靠谱？"
+      }
+    ]
+  }
+}

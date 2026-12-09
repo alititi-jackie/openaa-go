@@ -36,29 +36,40 @@ const tocItems = data.blocks.filter(b => b.t === 'h2');
 <nav class="oa-crumbs" aria-label="面包屑">{data.crumbs.map(c => c.current
   ? <span aria-current="page">{c.label}</span>
   : <a href={c.href}>{c.label}</a>)}</nav>
+{data.callout && (
 <a class="cta-card" href={data.callout.href} target="_blank" rel="noopener" aria-label={data.callout.ariaLabel}>
 <span class="cta-emoji">{data.callout.emoji}</span>
 <span class="cta-main"><span class="cta-title">{data.callout.title}</span><span class="cta-sub">{data.callout.sub}</span></span>
 <span class="cta-arrow">→</span>
 </a>
+)}
 <article class="article oa-content" style={`--accent:${data.accent}`}>
 <span class="tag">{data.tag}</span>
 <h1>{data.heading}</h1>
 <p class="oa-article-meta">{data.category.label} · 发布 {data.publishedAt} · 更新 {data.updatedAt}</p>
 <p class="oa-lead" set:html={data.lead} />
 {data.blocks.map(b => {
-  if (b.t === 'toc') return (
-    <nav class="oa-toc"><p>📖 本文导读</p><ol>{tocItems.map(s => <li><a href={'#' + s.id}>{s.text}</a></li>)}</ol></nav>
-  );
+  if (b.t === 'toc') {
+    const faqBlock = data.blocks.find(x => x.t === 'faq' && x.id);
+    const items = [...tocItems.map(s => ({ id: s.id, text: s.text })), ...(faqBlock ? [{ id: faqBlock.id, text: '常见问题' }] : [])];
+    return (
+    <nav class="oa-toc"><p>{b.title ?? '📖 本文导读'}</p><ol>{items.map(s => <li><a href={'#' + s.id}>{s.text}</a></li>)}</ol></nav>
+    );
+  }
   if (b.t === 'h2') return <h2 id={b.id}>{b.text}</h2>;
   if (b.t === 'p') return <p set:html={b.html} />;
   if (b.t === 'ul') return <ul>{(b.items as string[]).map(item => <li set:html={item} />)}</ul>;
+  if (b.t === 'ol') return <ol>{(b.items as string[]).map(item => <li set:html={item} />)}</ol>;
+  if (b.t === 'note') return <div class="oa-note" set:html={b.html} />;
+  if (b.t === 'table') return <div class="table-wrap" set:html={b.html} />;
   if (b.t === 'faq') return (
-    <div class="oa-faq"><h2>常见问题</h2>{(b.items as { q: string; a: string }[]).map(item => (
+    <div class="oa-faq" id={b.id}><h2>常见问题</h2>{(b.items as { q: string; a: string }[]).map(item => (
       <details><summary>{item.q}</summary><p set:html={item.a} /></details>
     ))}</div>
   );
-  if (b.t === 'sources') return (
+  if (b.t === 'sources') return b.plain !== undefined ? (
+    <div class="oa-sources">{b.plain}</div>
+  ) : (
     <div class="oa-sources">数据来源：{b.links!.map((l, i) => (
       <Fragment>{i > 0 && '、'}<a href={l.href} rel="nofollow noopener" target="_blank">{l.label}</a></Fragment>
     ))}<br />{b.disclaimer}</div>
