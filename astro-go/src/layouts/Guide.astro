@@ -1,0 +1,26 @@
+---
+import { renderHeader, renderFooter, sections } from '../lib/shell';
+interface Props { page: { title:string;meta:Record<string,string>[];canonical:string;structured:unknown[] }; kind:'hub'|'identity' }
+const {page,kind}=Astro.props;
+const navigation=sections.filter(section=>section.order).sort((a,b)=>a.order!-b.order!);
+const resources=['install','floating-navigation','toast','progress','progress-reading'];
+---
+<!doctype html>
+<html lang="zh-CN" class="oa-layout" data-oa-preview={process.env.OA_PREVIEW==='1' ? '' : undefined}>
+<head>
+{page.meta.map(attrs=><meta {...attrs} />)}
+<title>{page.title}</title><link rel="canonical" href={page.canonical}/>
+{page.structured.map(item=><script type="application/ld+json" set:html={JSON.stringify(item).replaceAll('<','\\u003c')}/>)}
+<link rel="stylesheet" href={'/assets/guide-'+kind+'.css'}/>
+{kind==='hub' && <script is:inline src="/assets/guide-hub.js"></script>}
+<link rel="manifest" href="/site.webmanifest"/><link rel="stylesheet" href="/openaa-ui-inner.css"/>
+<link rel="stylesheet" href="/assets/openaa-ui/theme.css"/>
+<script is:inline src="/assets/openaa-ui/config.js"></script><script is:inline src="/assets/openaa-ui/theme.js"></script>
+{resources.map(name=><Fragment>{name!=='toast'&&<link rel="stylesheet" href={'/assets/openaa-ui/'+name+'.css'}/>}<script is:inline defer src={'/assets/openaa-ui/'+name+'.js'}></script></Fragment>)}
+<script is:inline defer src="/assets/go-shell.js"></script>
+</head><body>
+<Fragment set:html={renderHeader('https://go.openaa.com/guides/','生活指南')}/>
+<nav class="oa-sitenav" aria-label="全站导航"><div class="oa-sitenav-in">{navigation.map(item=><a href={item.href} class={item.id==='guides'?'on':undefined} aria-current={item.id==='guides'?'page':undefined}>{item.label}</a>)}</div></nav>
+<div class={'wrap '+(kind==='hub'?'oa-wrap':'oa-wrap-article')}><slot/></div>
+<Fragment set:html={renderFooter()}/><script is:inline src="/guides/share.js"></script>
+</body></html>

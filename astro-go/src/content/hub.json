@@ -1,0 +1,1258 @@
+{
+  "id": "hub",
+  "title": "在美华人生活指南｜招聘·二手·房屋·DMV·新闻·导航·本地服务｜OpenAA",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "OpenAA在美华人生活指南，涵盖招聘、二手、房屋、DMV、新闻、导航、本地服务与办事教程，并新增OpenAA官方域名、品牌介绍和网站入口专题。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美华人生活指南｜OpenAA"
+    },
+    {
+      "property": "og:description",
+      "content": "招聘·二手·房屋·DMV·新闻·导航·本地服务与OpenAA官方域名专题，帮助在美华人快速找到实用信息和网站入口。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/",
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "OpenAA在美华人生活指南",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://go.openaa.com/guides/jobs/jobs-huaren-zhaogong-qudao.html",
+          "name": "在美国华人找工作去哪找？5个靠谱渠道"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://go.openaa.com/guides/jobs/jobs-liuxuesheng-qiuzhi.html",
+          "name": "美国留学生怎么找工作？OPT全流程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://go.openaa.com/guides/jobs/jobs-zhongcanguan-zhaogong.html",
+          "name": "纽约中餐馆招工信息去哪看？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://go.openaa.com/guides/jobs/jobs-h1b-sponsor.html",
+          "name": "sponsor H1B的公司怎么找？3招"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://go.openaa.com/guides/jobs/jobs-jianzhi-xianjie.html",
+          "name": "在美国打现金工靠谱吗？风险必看"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://go.openaa.com/guides/jobs/jobs-mianshi-yingwen.html",
+          "name": "英文不好在美国怎么面试？技巧"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "url": "https://go.openaa.com/guides/jobs/jobs-jianli-moban.html",
+          "name": "美国简历怎么写？华人模板+避坑"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://go.openaa.com/guides/jobs/jobs-qiuzhi-pianju.html",
+          "name": "华人找工作防骗：8种求职骗局"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "url": "https://go.openaa.com/guides/jobs/jobs-yuesao-shouru.html",
+          "name": "在美国做月嫂保姆收入多少？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "url": "https://go.openaa.com/guides/jobs/jobs-huaren-zhinan.html",
+          "name": "在美华人找工作全指南（2026版）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-ershou-jiaju.html",
+          "name": "在美国买二手家具去哪？5个渠道"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-facebook-jiaocheng.html",
+          "name": "Facebook Marketplace怎么用？华人教程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-wechat-fangpian.html",
+          "name": "微信群二手交易怎么防骗？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-ershou-che.html",
+          "name": "在美国买二手车注意事项（华人版）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-banqian-chuli.html",
+          "name": "搬家旧家具怎么处理？5个办法"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-ershou-dianqi.html",
+          "name": "在美国买二手电器靠谱吗？检查清单"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-mai-xianzhi.html",
+          "name": "在美国卖闲置去哪卖最快？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-chuangshi-jiancha.html",
+          "name": "二手床垫沙发怎么检查床虱？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-ershou-pingguo.html",
+          "name": "二手苹果产品在哪买靠谱？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-huaren-zhinan.html",
+          "name": "在美华人二手买卖全指南（2026版）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "url": "https://go.openaa.com/guides/housing/housing-niuyue-zufang-qudao.html",
+          "name": "纽约租房去哪找？4个靠谱渠道"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "url": "https://go.openaa.com/guides/housing/housing-zufang-fangpian.html",
+          "name": "纽约租房防骗：6种常见套路"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "url": "https://go.openaa.com/guides/housing/housing-yajin-tuikuan.html",
+          "name": "美国租房押金能退吗？退押金攻略"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "url": "https://go.openaa.com/guides/housing/housing-lease-hetong.html",
+          "name": "美国lease签约前必看的10条"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "url": "https://go.openaa.com/guides/housing/housing-falasheng-zufang.html",
+          "name": "法拉盛租房多少钱？2026行情"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "url": "https://go.openaa.com/guides/housing/housing-hezu-zhuyi.html",
+          "name": "在美国跟人合租要注意什么？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "url": "https://go.openaa.com/guides/housing/housing-fangdong-shaixuan.html",
+          "name": "在美国当房东怎么筛选租客？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "url": "https://go.openaa.com/guides/housing/housing-zuba-chuli.html",
+          "name": "遇到租霸怎么办？房东应对指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "url": "https://go.openaa.com/guides/housing/housing-maifang-shoufu.html",
+          "name": "在美国买房首付要准备多少？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "url": "https://go.openaa.com/guides/housing/housing-huaren-zhinan.html",
+          "name": "在美华人租房全指南（2026版）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "url": "https://go.openaa.com/guides/dmv/dmv-niuyue-kaojiazhao-liucheng.html",
+          "name": "纽约考驾照要几步？2026华人版流程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "url": "https://go.openaa.com/guides/dmv/dmv-bishi-zhongwen.html",
+          "name": "纽约驾照笔试有中文吗？怎么考"
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "url": "https://go.openaa.com/guides/dmv/dmv-6dian-shenfen.html",
+          "name": "DMV 6点身份证明怎么凑？清单"
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "url": "https://go.openaa.com/guides/dmv/dmv-lukao-jiqiao.html",
+          "name": "纽约路考怎么预约？一次通过技巧"
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "url": "https://go.openaa.com/guides/dmv/dmv-realid-buban.html",
+          "name": "Real ID是什么？在美华人要办吗"
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "url": "https://go.openaa.com/guides/dmv/dmv-permit-zenme-na.html",
+          "name": "纽约学车permit怎么拿？第一步"
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "url": "https://go.openaa.com/guides/dmv/dmv-zhongguo-jiazhao.html",
+          "name": "中国驾照在美国能用吗？各州规则"
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
+          "url": "https://go.openaa.com/guides/dmv/dmv-5xiaoshi-kecheng.html",
+          "name": "纽约5小时课程是什么？在哪上"
+        },
+        {
+          "@type": "ListItem",
+          "position": 39,
+          "url": "https://go.openaa.com/guides/dmv/dmv-kaojiazhao-huafei.html",
+          "name": "在纽约考驾照一共要花多少钱？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 40,
+          "url": "https://go.openaa.com/guides/dmv/dmv-huaren-zhinan.html",
+          "name": "华人在纽约考驾照全指南（2026版）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 41,
+          "url": "https://go.openaa.com/guides/news/news-huaren-xinwen-nalikan.html",
+          "name": "美国华人新闻去哪看？5个渠道"
+        },
+        {
+          "@type": "ListItem",
+          "position": 42,
+          "url": "https://go.openaa.com/guides/news/news-yimin-zhengce-guanfang.html",
+          "name": "美国移民政策去哪看官方消息？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 43,
+          "url": "https://go.openaa.com/guides/news/news-niuyue-shequ.html",
+          "name": "纽约华人社区新闻在哪看？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 44,
+          "url": "https://go.openaa.com/guides/news/news-tianqi-yujing.html",
+          "name": "在美国天气预警去哪看最准？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 45,
+          "url": "https://go.openaa.com/guides/news/news-shuiwu-xinzheng.html",
+          "name": "美国税务新政华人去哪看解读？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 46,
+          "url": "https://go.openaa.com/guides/news/news-huaren-pianju-yujing.html",
+          "name": "华人社区最新骗局预警去哪看？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 47,
+          "url": "https://go.openaa.com/guides/news/news-xiaofei-tousu.html",
+          "name": "在美国消费被坑去哪投诉？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 48,
+          "url": "https://go.openaa.com/guides/news/news-liuxue-zhengce.html",
+          "name": "留学生政策变化去哪看？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 49,
+          "url": "https://go.openaa.com/guides/news/news-fangjia-zoushi.html",
+          "name": "美国房价走势去哪看靠谱数据？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "url": "https://go.openaa.com/guides/news/news-huaren-zhinan.html",
+          "name": "在美华人新闻资讯全指南（2026版）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "url": "https://go.openaa.com/guides/navigation/navigation-yinhang-kaihu.html",
+          "name": "在美国银行开户要带什么？2026教程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 52,
+          "url": "https://go.openaa.com/guides/navigation/navigation-kuaidi-zhuanyun.html",
+          "name": "美国转运公司怎么选？海淘转运教程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 53,
+          "url": "https://go.openaa.com/guides/navigation/navigation-changyong-wangzhan.html",
+          "name": "在美华人常用网站大全（分类整理）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 54,
+          "url": "https://go.openaa.com/guides/navigation/navigation-shouji-ka.html",
+          "name": "在美国办手机卡选哪家？华人对比"
+        },
+        {
+          "@type": "ListItem",
+          "position": 55,
+          "url": "https://go.openaa.com/guides/navigation/navigation-huaren-gouwu.html",
+          "name": "美国华人购物网站有哪些？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 56,
+          "url": "https://go.openaa.com/guides/navigation/navigation-jipiao-pianyi.html",
+          "name": "中美机票怎么买便宜？3个技巧"
+        },
+        {
+          "@type": "ListItem",
+          "position": 57,
+          "url": "https://go.openaa.com/guides/navigation/navigation-ditu-app.html",
+          "name": "在美国导航用哪个APP最好？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 58,
+          "url": "https://go.openaa.com/guides/navigation/navigation-kanbing-guahao.html",
+          "name": "在美国看病怎么挂号？流程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 59,
+          "url": "https://go.openaa.com/guides/navigation/navigation-zhengfu-wangzhan.html",
+          "name": "美国政府常用网站：报税/社安/DMV"
+        },
+        {
+          "@type": "ListItem",
+          "position": 60,
+          "url": "https://go.openaa.com/guides/navigation/navigation-huaren-zhinan.html",
+          "name": "在美华人网站导航全指南（2026版）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 61,
+          "url": "https://go.openaa.com/guides/services/services-huaren-lvshi.html",
+          "name": "纽约华人律师怎么找？5类常办业务"
+        },
+        {
+          "@type": "ListItem",
+          "position": 62,
+          "url": "https://go.openaa.com/guides/services/services-kuaiji-baoshui.html",
+          "name": "在美华人会计报税怎么找？4个避坑"
+        },
+        {
+          "@type": "ListItem",
+          "position": 63,
+          "url": "https://go.openaa.com/guides/services/services-yuesao-jiage.html",
+          "name": "在美国请月嫂多少钱？2026行情"
+        },
+        {
+          "@type": "ListItem",
+          "position": 64,
+          "url": "https://go.openaa.com/guides/services/services-zhuangxiu-fangpian.html",
+          "name": "在美找华人装修队怎么防坑？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 65,
+          "url": "https://go.openaa.com/guides/services/services-baojie-ayi.html",
+          "name": "纽约华人保洁阿姨怎么找？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 66,
+          "url": "https://go.openaa.com/guides/services/services-jiaxiao-peilian.html",
+          "name": "纽约华人驾校陪练怎么找？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 67,
+          "url": "https://go.openaa.com/guides/services/services-yimin-lvshi.html",
+          "name": "移民律师咨询流程和费用详解"
+        },
+        {
+          "@type": "ListItem",
+          "position": 68,
+          "url": "https://go.openaa.com/guides/services/services-baoxian-daili.html",
+          "name": "在美国买保险找华人代理靠谱吗"
+        },
+        {
+          "@type": "ListItem",
+          "position": 69,
+          "url": "https://go.openaa.com/guides/services/services-fanyi-gongzheng.html",
+          "name": "文件翻译公证去哪办？流程详解"
+        },
+        {
+          "@type": "ListItem",
+          "position": 70,
+          "url": "https://go.openaa.com/guides/services/services-huaren-zhinan.html",
+          "name": "纽约华人本地服务全指南（2026版）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 71,
+          "url": "https://go.openaa.com/guides/jobs/jobs-fabu-zhaopin-qudao.html",
+          "name": "在美国哪里发招聘信息？华人老板招工渠道对比"
+        },
+        {
+          "@type": "ListItem",
+          "position": 72,
+          "url": "https://go.openaa.com/guides/jobs/jobs-canguan-zhaogong-fabu.html",
+          "name": "纽约中餐馆招工去哪发？老板招人实操指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 73,
+          "url": "https://go.openaa.com/guides/jobs/jobs-naichadian-zhaogong.html",
+          "name": "纽约奶茶店华人超市招工信息去哪看？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 74,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-bie-zhi-fa-weixinqun.html",
+          "name": "别只发微信群：在美国卖二手的新思路"
+        },
+        {
+          "@type": "ListItem",
+          "position": 75,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-biyeji-chu-jiaju.html",
+          "name": "毕业季出家具去哪发？留学生搬家清仓攻略"
+        },
+        {
+          "@type": "ListItem",
+          "position": 76,
+          "url": "https://go.openaa.com/guides/marketplace/marketplace-ershouqun-zenme-jin.html",
+          "name": "纽约华人二手群怎么进？汇总+防坑指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 77,
+          "url": "https://go.openaa.com/guides/housing/housing-fangdong-fabu-qudao.html",
+          "name": "美国房东去哪里发布租房信息？招租渠道对比"
+        },
+        {
+          "@type": "ListItem",
+          "position": 78,
+          "url": "https://go.openaa.com/guides/housing/housing-falasheng-chuzu-fabu.html",
+          "name": "法拉盛单房出租去哪发？房东直租全流程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 79,
+          "url": "https://go.openaa.com/guides/housing/housing-duanzu-fenzu.html",
+          "name": "纽约短租分租信息去哪找？留学生版"
+        },
+        {
+          "@type": "ListItem",
+          "position": 80,
+          "url": "https://go.openaa.com/guides/services/services-xuanchuan-huoke.html",
+          "name": "华人在美国怎么宣传自己的服务？获客渠道对比"
+        },
+        {
+          "@type": "ListItem",
+          "position": 81,
+          "url": "https://go.openaa.com/guides/services/services-shuigong-diangong-jiedan.html",
+          "name": "华人水管工电工怎么在美国找客户？接单攻略"
+        },
+        {
+          "@type": "ListItem",
+          "position": 82,
+          "url": "https://go.openaa.com/guides/services/services-dianhua-huizong.html",
+          "name": "纽约华人服务电话汇总：装修月嫂保洁驾校"
+        },
+        {
+          "@type": "ListItem",
+          "position": 83,
+          "url": "https://go.openaa.com/guides/search/search-baidu-vs-google.html",
+          "name": "在美国用百度还是谷歌？在美华人搜索习惯解析"
+        },
+        {
+          "@type": "ListItem",
+          "position": 84,
+          "url": "https://go.openaa.com/guides/search/search-baidu-meiguo-zenmban.html",
+          "name": "百度在美国能用吗？打不开、速度慢的解决办法"
+        },
+        {
+          "@type": "ListItem",
+          "position": 85,
+          "url": "https://go.openaa.com/guides/search/search-bing-vs-google.html",
+          "name": "Bing国际版和谷歌哪个好？在美华人搜英文对比"
+        },
+        {
+          "@type": "ListItem",
+          "position": 86,
+          "url": "https://go.openaa.com/guides/search/search-yige-sousuokuang.html",
+          "name": "一个搜索框切换百度谷歌Bing：中英文搜索全搞定"
+        },
+        {
+          "@type": "ListItem",
+          "position": 87,
+          "url": "https://go.openaa.com/guides/search/search-iphone-tianjia-zhumian.html",
+          "name": "iPhone如何把网站添加到主屏幕？三步变成App"
+        },
+        {
+          "@type": "ListItem",
+          "position": 88,
+          "url": "https://go.openaa.com/guides/search/search-anzhuo-fangdao-zhuomian.html",
+          "name": "安卓手机把网站放到桌面：一键添加教程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 89,
+          "url": "https://go.openaa.com/guides/search/search-diannao-zhuomian-kuaijie.html",
+          "name": "电脑桌面创建网站快捷方式：Chrome/Edge/Safari教程"
+        },
+        {
+          "@type": "ListItem",
+          "position": 90,
+          "url": "https://go.openaa.com/guides/search/search-huaren-changyong-wangzhan.html",
+          "name": "美国华人常用网站导航：DMV/工作/二手/新闻直达"
+        },
+        {
+          "@type": "ListItem",
+          "position": 91,
+          "url": "https://go.openaa.com/guides/search/search-dakai-jiuneng-sou.html",
+          "name": "打开就能搜：适合在美华人的中英文搜索入口"
+        },
+        {
+          "@type": "ListItem",
+          "position": 92,
+          "url": "https://go.openaa.com/guides/search/search-2026-shangwang-rukou.html",
+          "name": "2026在美华人上网入口推荐：导航站横评"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "OpenAA 品牌与官方网站专题",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "OpenAA 官方域名大全：CN、US、APP、VIP、NEWS、WORK、TOP",
+          "url": "https://go.openaa.com/guides/openaa/openaa-official-domains.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "OpenAA 是什么？美国华人生活平台与服务介绍",
+          "url": "https://go.openaa.com/guides/openaa/what-is-openaa.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "OpenAA App 是什么？手机访问与应用使用指南",
+          "url": "https://go.openaa.com/guides/openaa/openaa-app-guide.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "OpenAA 网站导航：生活服务、招聘、新闻与会员入口",
+          "url": "https://go.openaa.com/guides/openaa/openaa-site-navigation.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "OpenAA 品牌介绍：官方网站、新闻、招聘与会员服务",
+          "url": "https://go.openaa.com/guides/openaa/openaa-brand-and-services.html"
+        }
+      ]
+    }
+  ],
+  "hero": {
+    "attrs": {
+      "class": "hero",
+      "href": "https://openaa.com?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub",
+      "target": "_blank",
+      "rel": "noopener",
+      "aria-label": "进入 OpenAA.com"
+    },
+    "heading": "在美华人生活指南",
+    "description": "招聘 · 二手 · 房屋 · DMV · 新闻 · 导航 · 本地服务点击即可进入。"
+  },
+  "groups": [
+    {
+      "id": "jobs",
+      "heading": "🔍 纽约华人招聘",
+      "intro": "<div class=\"sub\"><a href=\"https://openaa.com/jobs?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">进入板块 →</a></div>",
+      "links": [
+        {
+          "url": "jobs/jobs-huaren-zhaogong-qudao.html",
+          "number": "1",
+          "label": "在美国华人找工作去哪找？5个靠谱渠道"
+        },
+        {
+          "url": "jobs/jobs-liuxuesheng-qiuzhi.html",
+          "number": "2",
+          "label": "美国留学生怎么找工作？OPT全流程"
+        },
+        {
+          "url": "jobs/jobs-zhongcanguan-zhaogong.html",
+          "number": "3",
+          "label": "纽约中餐馆招工信息去哪看？"
+        },
+        {
+          "url": "jobs/jobs-h1b-sponsor.html",
+          "number": "4",
+          "label": "sponsor H1B的公司怎么找？3招"
+        },
+        {
+          "url": "jobs/jobs-jianzhi-xianjie.html",
+          "number": "5",
+          "label": "在美国打现金工靠谱吗？风险必看"
+        },
+        {
+          "url": "jobs/jobs-mianshi-yingwen.html",
+          "number": "6",
+          "label": "英文不好在美国怎么面试？技巧"
+        },
+        {
+          "url": "jobs/jobs-jianli-moban.html",
+          "number": "7",
+          "label": "美国简历怎么写？华人模板+避坑"
+        },
+        {
+          "url": "jobs/jobs-qiuzhi-pianju.html",
+          "number": "8",
+          "label": "华人找工作防骗：8种求职骗局"
+        },
+        {
+          "url": "jobs/jobs-yuesao-shouru.html",
+          "number": "9",
+          "label": "在美国做月嫂保姆收入多少？"
+        },
+        {
+          "url": "jobs/jobs-huaren-zhinan.html",
+          "number": "10",
+          "label": "在美华人找工作全指南（2026版）"
+        },
+        {
+          "url": "jobs/jobs-fabu-zhaopin-qudao.html",
+          "number": "11",
+          "label": "在美国哪里发招聘信息？华人老板招工渠道对比"
+        },
+        {
+          "url": "jobs/jobs-canguan-zhaogong-fabu.html",
+          "number": "12",
+          "label": "纽约中餐馆招工去哪发？老板招人实操指南"
+        },
+        {
+          "url": "jobs/jobs-naichadian-zhaogong.html",
+          "number": "13",
+          "label": "纽约奶茶店华人超市招工信息去哪看？"
+        }
+      ]
+    },
+    {
+      "id": "marketplace",
+      "heading": "🛒 纽约华人二手市场",
+      "intro": "<div class=\"sub\"><a href=\"https://openaa.com/marketplace?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">进入板块 →</a></div>",
+      "links": [
+        {
+          "url": "marketplace/marketplace-ershou-jiaju.html",
+          "number": "1",
+          "label": "在美国买二手家具去哪？5个渠道"
+        },
+        {
+          "url": "marketplace/marketplace-facebook-jiaocheng.html",
+          "number": "2",
+          "label": "Facebook Marketplace怎么用？华人教程"
+        },
+        {
+          "url": "marketplace/marketplace-wechat-fangpian.html",
+          "number": "3",
+          "label": "微信群二手交易怎么防骗？"
+        },
+        {
+          "url": "marketplace/marketplace-ershou-che.html",
+          "number": "4",
+          "label": "在美国买二手车注意事项（华人版）"
+        },
+        {
+          "url": "marketplace/marketplace-banqian-chuli.html",
+          "number": "5",
+          "label": "搬家旧家具怎么处理？5个办法"
+        },
+        {
+          "url": "marketplace/marketplace-ershou-dianqi.html",
+          "number": "6",
+          "label": "在美国买二手电器靠谱吗？检查清单"
+        },
+        {
+          "url": "marketplace/marketplace-mai-xianzhi.html",
+          "number": "7",
+          "label": "在美国卖闲置去哪卖最快？"
+        },
+        {
+          "url": "marketplace/marketplace-chuangshi-jiancha.html",
+          "number": "8",
+          "label": "二手床垫沙发怎么检查床虱？"
+        },
+        {
+          "url": "marketplace/marketplace-ershou-pingguo.html",
+          "number": "9",
+          "label": "二手苹果产品在哪买靠谱？"
+        },
+        {
+          "url": "marketplace/marketplace-huaren-zhinan.html",
+          "number": "10",
+          "label": "在美华人二手买卖全指南（2026版）"
+        },
+        {
+          "url": "marketplace/marketplace-bie-zhi-fa-weixinqun.html",
+          "number": "11",
+          "label": "别只发微信群：在美国卖二手的新思路"
+        },
+        {
+          "url": "marketplace/marketplace-biyeji-chu-jiaju.html",
+          "number": "12",
+          "label": "毕业季出家具去哪发？留学生搬家清仓攻略"
+        },
+        {
+          "url": "marketplace/marketplace-ershouqun-zenme-jin.html",
+          "number": "13",
+          "label": "纽约华人二手群怎么进？汇总+防坑指南"
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "heading": "🏠 纽约租房房屋信息",
+      "intro": "<div class=\"sub\"><a href=\"https://openaa.com/housing?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">进入板块 →</a></div>",
+      "links": [
+        {
+          "url": "housing/housing-niuyue-zufang-qudao.html",
+          "number": "1",
+          "label": "纽约租房去哪找？4个靠谱渠道"
+        },
+        {
+          "url": "housing/housing-zufang-fangpian.html",
+          "number": "2",
+          "label": "纽约租房防骗：6种常见套路"
+        },
+        {
+          "url": "housing/housing-yajin-tuikuan.html",
+          "number": "3",
+          "label": "美国租房押金能退吗？退押金攻略"
+        },
+        {
+          "url": "housing/housing-lease-hetong.html",
+          "number": "4",
+          "label": "美国lease签约前必看的10条"
+        },
+        {
+          "url": "housing/housing-falasheng-zufang.html",
+          "number": "5",
+          "label": "法拉盛租房多少钱？2026行情"
+        },
+        {
+          "url": "housing/housing-hezu-zhuyi.html",
+          "number": "6",
+          "label": "在美国跟人合租要注意什么？"
+        },
+        {
+          "url": "housing/housing-fangdong-shaixuan.html",
+          "number": "7",
+          "label": "在美国当房东怎么筛选租客？"
+        },
+        {
+          "url": "housing/housing-zuba-chuli.html",
+          "number": "8",
+          "label": "遇到租霸怎么办？房东应对指南"
+        },
+        {
+          "url": "housing/housing-maifang-shoufu.html",
+          "number": "9",
+          "label": "在美国买房首付要准备多少？"
+        },
+        {
+          "url": "housing/housing-huaren-zhinan.html",
+          "number": "10",
+          "label": "在美华人租房全指南（2026版）"
+        },
+        {
+          "url": "housing/housing-fangdong-fabu-qudao.html",
+          "number": "11",
+          "label": "美国房东去哪里发布租房信息？招租渠道对比"
+        },
+        {
+          "url": "housing/housing-falasheng-chuzu-fabu.html",
+          "number": "12",
+          "label": "法拉盛单房出租去哪发？房东直租全流程"
+        },
+        {
+          "url": "housing/housing-duanzu-fenzu.html",
+          "number": "13",
+          "label": "纽约短租分租信息去哪找？留学生版"
+        }
+      ]
+    },
+    {
+      "id": "dmv",
+      "heading": "🚗 美国 DMV 驾照题库",
+      "intro": "<div class=\"sub\"><a href=\"https://dmv.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">进入板块 →</a></div>",
+      "links": [
+        {
+          "url": "dmv/dmv-niuyue-kaojiazhao-liucheng.html",
+          "number": "1",
+          "label": "纽约考驾照要几步？2026华人版流程"
+        },
+        {
+          "url": "dmv/dmv-bishi-zhongwen.html",
+          "number": "2",
+          "label": "纽约驾照笔试有中文吗？怎么考"
+        },
+        {
+          "url": "dmv/dmv-6dian-shenfen.html",
+          "number": "3",
+          "label": "DMV 6点身份证明怎么凑？清单"
+        },
+        {
+          "url": "dmv/dmv-lukao-jiqiao.html",
+          "number": "4",
+          "label": "纽约路考怎么预约？一次通过技巧"
+        },
+        {
+          "url": "dmv/dmv-realid-buban.html",
+          "number": "5",
+          "label": "Real ID是什么？在美华人要办吗"
+        },
+        {
+          "url": "dmv/dmv-permit-zenme-na.html",
+          "number": "6",
+          "label": "纽约学车permit怎么拿？第一步"
+        },
+        {
+          "url": "dmv/dmv-zhongguo-jiazhao.html",
+          "number": "7",
+          "label": "中国驾照在美国能用吗？各州规则"
+        },
+        {
+          "url": "dmv/dmv-5xiaoshi-kecheng.html",
+          "number": "8",
+          "label": "纽约5小时课程是什么？在哪上"
+        },
+        {
+          "url": "dmv/dmv-kaojiazhao-huafei.html",
+          "number": "9",
+          "label": "在纽约考驾照一共要花多少钱？"
+        },
+        {
+          "url": "dmv/dmv-huaren-zhinan.html",
+          "number": "10",
+          "label": "华人在纽约考驾照全指南（2026版）"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "heading": "📰 纽约华人新闻",
+      "intro": "<div class=\"sub\"><a href=\"https://openaa.com/news?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">进入板块 →</a></div>",
+      "links": [
+        {
+          "url": "news/news-huaren-xinwen-nalikan.html",
+          "number": "1",
+          "label": "美国华人新闻去哪看？5个渠道"
+        },
+        {
+          "url": "news/news-yimin-zhengce-guanfang.html",
+          "number": "2",
+          "label": "美国移民政策去哪看官方消息？"
+        },
+        {
+          "url": "news/news-niuyue-shequ.html",
+          "number": "3",
+          "label": "纽约华人社区新闻在哪看？"
+        },
+        {
+          "url": "news/news-tianqi-yujing.html",
+          "number": "4",
+          "label": "在美国天气预警去哪看最准？"
+        },
+        {
+          "url": "news/news-shuiwu-xinzheng.html",
+          "number": "5",
+          "label": "美国税务新政华人去哪看解读？"
+        },
+        {
+          "url": "news/news-huaren-pianju-yujing.html",
+          "number": "6",
+          "label": "华人社区最新骗局预警去哪看？"
+        },
+        {
+          "url": "news/news-xiaofei-tousu.html",
+          "number": "7",
+          "label": "在美国消费被坑去哪投诉？"
+        },
+        {
+          "url": "news/news-liuxue-zhengce.html",
+          "number": "8",
+          "label": "留学生政策变化去哪看？"
+        },
+        {
+          "url": "news/news-fangjia-zoushi.html",
+          "number": "9",
+          "label": "美国房价走势去哪看靠谱数据？"
+        },
+        {
+          "url": "news/news-huaren-zhinan.html",
+          "number": "10",
+          "label": "在美华人新闻资讯全指南（2026版）"
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "heading": "🧭 美国华人常用网站导航",
+      "intro": "<div class=\"sub\"><a href=\"https://openaa.com/navigation?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">进入板块 →</a></div>",
+      "links": [
+        {
+          "url": "navigation/navigation-yinhang-kaihu.html",
+          "number": "1",
+          "label": "在美国银行开户要带什么？2026教程"
+        },
+        {
+          "url": "navigation/navigation-kuaidi-zhuanyun.html",
+          "number": "2",
+          "label": "美国转运公司怎么选？海淘转运教程"
+        },
+        {
+          "url": "navigation/navigation-changyong-wangzhan.html",
+          "number": "3",
+          "label": "在美华人常用网站大全（分类整理）"
+        },
+        {
+          "url": "navigation/navigation-shouji-ka.html",
+          "number": "4",
+          "label": "在美国办手机卡选哪家？华人对比"
+        },
+        {
+          "url": "navigation/navigation-huaren-gouwu.html",
+          "number": "5",
+          "label": "美国华人购物网站有哪些？"
+        },
+        {
+          "url": "navigation/navigation-jipiao-pianyi.html",
+          "number": "6",
+          "label": "中美机票怎么买便宜？3个技巧"
+        },
+        {
+          "url": "navigation/navigation-ditu-app.html",
+          "number": "7",
+          "label": "在美国导航用哪个APP最好？"
+        },
+        {
+          "url": "navigation/navigation-kanbing-guahao.html",
+          "number": "8",
+          "label": "在美国看病怎么挂号？流程"
+        },
+        {
+          "url": "navigation/navigation-zhengfu-wangzhan.html",
+          "number": "9",
+          "label": "美国政府常用网站：报税/社安/DMV"
+        },
+        {
+          "url": "navigation/navigation-huaren-zhinan.html",
+          "number": "10",
+          "label": "在美华人网站导航全指南（2026版）"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "heading": "🔧 纽约本地服务",
+      "intro": "<div class=\"sub\"><a href=\"https://openaa.com/services?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">进入板块 →</a></div>",
+      "links": [
+        {
+          "url": "services/services-huaren-lvshi.html",
+          "number": "1",
+          "label": "纽约华人律师怎么找？5类常办业务"
+        },
+        {
+          "url": "services/services-kuaiji-baoshui.html",
+          "number": "2",
+          "label": "在美华人会计报税怎么找？4个避坑"
+        },
+        {
+          "url": "services/services-yuesao-jiage.html",
+          "number": "3",
+          "label": "在美国请月嫂多少钱？2026行情"
+        },
+        {
+          "url": "services/services-zhuangxiu-fangpian.html",
+          "number": "4",
+          "label": "在美找华人装修队怎么防坑？"
+        },
+        {
+          "url": "services/services-baojie-ayi.html",
+          "number": "5",
+          "label": "纽约华人保洁阿姨怎么找？"
+        },
+        {
+          "url": "services/services-jiaxiao-peilian.html",
+          "number": "6",
+          "label": "纽约华人驾校陪练怎么找？"
+        },
+        {
+          "url": "services/services-yimin-lvshi.html",
+          "number": "7",
+          "label": "移民律师咨询流程和费用详解"
+        },
+        {
+          "url": "services/services-baoxian-daili.html",
+          "number": "8",
+          "label": "在美国买保险找华人代理靠谱吗"
+        },
+        {
+          "url": "services/services-fanyi-gongzheng.html",
+          "number": "9",
+          "label": "文件翻译公证去哪办？流程详解"
+        },
+        {
+          "url": "services/services-huaren-zhinan.html",
+          "number": "10",
+          "label": "纽约华人本地服务全指南（2026版）"
+        },
+        {
+          "url": "services/services-xuanchuan-huoke.html",
+          "number": "11",
+          "label": "华人在美国怎么宣传自己的服务？获客渠道对比"
+        },
+        {
+          "url": "services/services-shuigong-diangong-jiedan.html",
+          "number": "12",
+          "label": "华人水管工电工怎么在美国找客户？接单攻略"
+        },
+        {
+          "url": "services/services-dianhua-huizong.html",
+          "number": "13",
+          "label": "纽约华人服务电话汇总：装修月嫂保洁驾校"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "heading": "🔎 搜索技巧",
+      "intro": "<div class=\"sub\"><a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">打开搜索入口 →</a></div>",
+      "links": [
+        {
+          "url": "search/search-baidu-vs-google.html",
+          "number": "1",
+          "label": "在美国用百度还是谷歌？在美华人搜索习惯解析"
+        },
+        {
+          "url": "search/search-baidu-meiguo-zenmban.html",
+          "number": "2",
+          "label": "百度在美国能用吗？打不开、速度慢的解决办法"
+        },
+        {
+          "url": "search/search-bing-vs-google.html",
+          "number": "3",
+          "label": "Bing国际版和谷歌哪个好？在美华人搜英文对比"
+        },
+        {
+          "url": "search/search-yige-sousuokuang.html",
+          "number": "4",
+          "label": "一个搜索框切换百度谷歌Bing：中英文搜索全搞定"
+        },
+        {
+          "url": "search/search-iphone-tianjia-zhumian.html",
+          "number": "5",
+          "label": "iPhone如何把网站添加到主屏幕？三步变成App"
+        },
+        {
+          "url": "search/search-anzhuo-fangdao-zhuomian.html",
+          "number": "6",
+          "label": "安卓手机把网站放到桌面：一键添加教程"
+        },
+        {
+          "url": "search/search-diannao-zhuomian-kuaijie.html",
+          "number": "7",
+          "label": "电脑桌面创建网站快捷方式：Chrome/Edge/Safari教程"
+        },
+        {
+          "url": "search/search-huaren-changyong-wangzhan.html",
+          "number": "8",
+          "label": "美国华人常用网站导航：DMV/工作/二手/新闻直达"
+        },
+        {
+          "url": "search/search-dakai-jiuneng-sou.html",
+          "number": "9",
+          "label": "打开就能搜：适合在美华人的中英文搜索入口"
+        },
+        {
+          "url": "search/search-2026-shangwang-rukou.html",
+          "number": "10",
+          "label": "2026在美华人上网入口推荐：导航站横评"
+        }
+      ]
+    },
+    {
+      "id": "asylum",
+      "heading": "🛂 庇护年费",
+      "intro": "<div class=\"sub\"><a href=\"https://openaa.com/news/uscis-annual-asylum-fee-payment-guide?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=guides-hub&amp;utm_content=hub\" target=\"_blank\" rel=\"noopener\">查看教程 →</a></div>",
+      "links": [
+        {
+          "url": "asylum/asylum-nianfei-zhinan.html",
+          "number": "1",
+          "label": "2026美国庇护年费全指南：$105、谁要交、怎么交一次讲清"
+        },
+        {
+          "url": "asylum/asylum-shei-xuyao-jiao.html",
+          "number": "2",
+          "label": "庇护年费谁要交、谁不用交？I-589 pending满一年判定标准"
+        },
+        {
+          "url": "asylum/asylum-wangshang-chaxun-jiaofei.html",
+          "number": "3",
+          "label": "庇护年费网上查询+付款实操：A Number和收据号填写中文图解"
+        },
+        {
+          "url": "asylum/asylum-30tian-qixian.html",
+          "number": "4",
+          "label": "庇护年费30天期限：错过缴费会怎样？拒案/工卡/递解风险"
+        },
+        {
+          "url": "asylum/asylum-yijia-yifen.html",
+          "number": "5",
+          "label": "庇护年费一家只交一份：按申请计费规则详解"
+        },
+        {
+          "url": "asylum/asylum-meiyou-jianmian.html",
+          "number": "6",
+          "label": "庇护年费没有减免：为什么不能申请waiver？交不起怎么办"
+        },
+        {
+          "url": "asylum/asylum-yimin-fating.html",
+          "number": "7",
+          "label": "移民法庭庇护年费指南：法官命令、缴费流程与USCIS的区别"
+        },
+        {
+          "url": "asylum/asylum-gongka-yingxiang.html",
+          "number": "8",
+          "label": "庇护年费和工卡的关系：欠缴会影响EAD吗？"
+        },
+        {
+          "url": "asylum/asylum-shangsu-bia.html",
+          "number": "9",
+          "label": "上诉/BIA阶段也要交庇护年费？Matter of L-F-R-解读"
+        },
+        {
+          "url": "asylum/asylum-fangpian.html",
+          "number": "10",
+          "label": "庇护年费防骗：假冒USCIS缴费短信和钓鱼网站识别"
+        }
+      ]
+    },
+    {
+      "id": "openaa-brand",
+      "heading": "🌐 OpenAA 品牌与官方网站",
+      "intro": "<p class=\"brand-intro\">了解 OpenAA 品牌、官方域名与各项服务入口。以下专题分别介绍 OpenAA 域名归属、平台定位、手机访问、网站导航和品牌服务关系。</p>",
+      "links": [
+        {
+          "url": "openaa/openaa-official-domains.html",
+          "number": "1",
+          "label": "OpenAA 官方域名大全：CN、US、APP、VIP、NEWS、WORK、TOP"
+        },
+        {
+          "url": "openaa/what-is-openaa.html",
+          "number": "2",
+          "label": "OpenAA 是什么？美国华人生活平台与服务介绍"
+        },
+        {
+          "url": "openaa/openaa-app-guide.html",
+          "number": "3",
+          "label": "OpenAA App 是什么？手机访问与应用使用指南"
+        },
+        {
+          "url": "openaa/openaa-site-navigation.html",
+          "number": "4",
+          "label": "OpenAA 网站导航：生活服务、招聘、新闻与会员入口"
+        },
+        {
+          "url": "openaa/openaa-brand-and-services.html",
+          "number": "5",
+          "label": "OpenAA 品牌介绍：官方网站、新闻、招聘与会员服务"
+        }
+      ]
+    }
+  ]
+}

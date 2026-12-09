@@ -27,8 +27,14 @@ function xmlEscape(value) {
   return String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 }
 
+const guideSources = new Map([
+  ['guides/index.html', 'astro-go/src/content/hub.json'],
+  ['guides/dmv/dmv-6dian-shenfen.html', 'astro-go/src/content/identity.json'],
+]);
+
 function gitLastModified(relativePath) {
-  const value = execFileSync("git", ["log", "--invert-grep", "--grep=^Retire legacy shells and generated copies, preserve page content$", "-1", "--format=%cs", "--", ...(/^(places|travel)\//.test(relativePath) ? [relativePath.split("/")[0]+"/data",relativePath] : [relativePath])], {
+  const source = guideSources.get(relativePath) || relativePath;
+  const value = execFileSync("git", ["log", "--invert-grep", "--grep=^Retire legacy shells and generated copies, preserve page content$", "-1", "--format=%cs", "--", ...(/^(places|travel)\//.test(relativePath) ? [relativePath.split("/")[0]+"/data",relativePath] : [source])], {
     cwd: path.dirname(repoRoot), encoding: "utf8"
   }).trim();
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) {

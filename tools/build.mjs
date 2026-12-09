@@ -9,10 +9,12 @@ const files=run('git',['ls-files','-z'],{encoding:'utf8'}).split('\0').filter(Bo
 const nav=sections.filter(s=>s.order).sort((a,b)=>a.order-b.order);
 const origin='https://go.openaa.com';
 const links=(items,key)=>items.map(([label,url,id])=>'<a href="'+url+'"'+(id===key?' class="on" aria-current="page"':url.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'>'+label+'</a>').join('');
+const astroPages=new Set(Object.values(JSON.parse(read('astro-go/routes.json'))));
 function build(sync){
  process.chdir(root);fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');
  for(const p of files){
   if(/^(\.github\/|dist\/|node_modules\/)|\.md$/i.test(p))continue;
+  if(p==='package.json'||p==='package-lock.json'||p.startsWith('astro-go/')||astroPages.has(p))continue;
   if(sections.some(s=>s.build&&p.startsWith(s.id+'/')&&p.endsWith('.html')))continue;
   fs.cpSync(p,'dist/'+p);
  }
@@ -21,6 +23,7 @@ function build(sync){
  if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','openaa-ui-inner.css','index.html','404.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
  else for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','openaa-ui-inner.css','index.html','404.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
 
+ run(process.execPath,['tools/build-astro.mjs'],{cwd:root,stdio:'inherit'});
  for(const s of sections)if(s.build)node(s.build);
  node('travel/tools/validate.mjs');
  const home=load(read('index.html')),menu=home('#sitesMenu').html(),family=home('nav[aria-label="OpenAA 家族站点"].uft-row').html();
@@ -45,6 +48,7 @@ function build(sync){
   }
   const $=load(html);
   if(!$('body [data-go-header]').length&&$('meta[http-equiv="refresh" i]').length)continue;
+  if(!astroPages.has(p)){
   $('html').addClass('oa-layout');
   assert.equal($('[data-go-header]').length,1,p);
   const brand=$('[data-go-header]'),label=brand.attr('data-label')||s.label;
@@ -75,6 +79,7 @@ function build(sync){
   if(s.id==='nav')$('head').append('<link rel="stylesheet" href="/assets/openaa-ui/subnav.css">');
   if(s.id==='guides')$('head').append('<link rel="stylesheet" href="/assets/openaa-ui/progress-reading.css"><script defer src="/assets/openaa-ui/progress-reading.js"></script>');
   $('head').append('<script defer src="/assets/go-shell.js"></script>');
+  }
   for(const sel of ['.oa-header','.oa-footer','nav[aria-label="全站导航"]','#sitesMenu','#share-page'])assert.equal($(sel).length,1,p+' '+sel);
   const url=$('link[rel=canonical]').attr('href');
   if(s.search&&url&&!/noindex/i.test($('meta[name=robots]').attr('content')||''))index.push({url,title:$('title').text()});
@@ -82,7 +87,7 @@ function build(sync){
    const v=$(el).attr('href')||$(el).attr('src');if(!v||v.includes('{'))return;
    const u=new URL(v,origin+'/'+p);if(u.origin===origin)targets.push([p,decodeURIComponent(u.pathname.slice(1))]);
   });
-  write(p,$.html());
+  if(!astroPages.has(p))write(p,$.html());
  }
  node('tools/sitemap.mjs');node('guides/tools/check-links.mjs');
  write('search-index.json',JSON.stringify(index));
