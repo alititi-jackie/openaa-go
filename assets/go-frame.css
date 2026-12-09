@@ -5,4 +5,4 @@
    html.oa-layout so the home page (no oa-layout) is unaffected. If the
    trial is approved, this moves into openaa-ui and this file goes away. */
 html.oa-layout{--oa-surround:#ffffff}
-html.oa-layout body{border-left:1px solid #d9e1ec;border-right:1px solid #d9e1ec;box-shadow:none}
+html.oa-layout body{border-left:1px solid #1976d2;border-right:1px solid #1976d2;box-shadow:none}
