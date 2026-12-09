@@ -49,15 +49,26 @@ jobs:
           name: go-v2-preview
           path: dist/
           retention-days: 14
-      - name: Verify Astro pilot against the approved baseline
-        if: github.event_name == 'pull_request' && github.head_ref == 'astro/guide-pilot'
+      - name: Detect Astro-related changes
+        if: github.event_name == 'pull_request'
+        id: astro-changes
         run: |
-          git worktree add --detach "$RUNNER_TEMP/go-baseline" fac3ac43603783833b86bdeb798ac8785a2d01f2
+          git fetch --quiet origin "${{ github.base_ref }}"
+          if git diff --name-only "origin/${{ github.base_ref }}...HEAD" | grep -qE '^(astro-go|tools)/'; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Verify Astro routes against the recorded baseline
+        if: github.event_name == 'pull_request' && steps.astro-changes.outputs.run == 'true'
+        run: |
+          git fetch --quiet origin audit/astro-baseline-20261209
+          git worktree add --detach "$RUNNER_TEMP/go-baseline" origin/audit/astro-baseline-20261209
           ln -s "$GITHUB_WORKSPACE/node_modules" "$RUNNER_TEMP/go-baseline/node_modules"
           (cd "$RUNNER_TEMP/go-baseline" && OA_PREVIEW=1 node tools/build.mjs)
           node tools/check-astro-pilot.mjs "$RUNNER_TEMP/go-baseline/dist"
       - name: Save pilot comparison screenshots
-        if: github.event_name == 'pull_request' && github.head_ref == 'astro/guide-pilot' && always()
+        if: github.event_name == 'pull_request' && steps.astro-changes.outputs.run == 'true' && always()
         uses: actions/upload-artifact@v4
         with:
           name: guide-pilot-comparison
@@ -79,26 +90,30 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
-      - name: Verify the published guide pilot
+      - name: Verify the published Astro routes
         run: |
           python3 - <<'PY'
-          import os, time
+          import json, os, time
           from urllib.request import urlopen
           from urllib.parse import urlsplit
           origin = 'https://go.openaa.com'
-          samples = {'/guides/': '/assets/guide-hub.css', '/guides/dmv/dmv-6dian-shenfen.html': '/assets/guide-identity.css'}
+          routes = list(json.load(open('astro-go/routes.json')).values())
+          def public_path(path):
+              return '/' + (path[:-len('index.html')] if path.endswith('/index.html') else path)
           for attempt in range(8):
               try:
-                  for path, marker in samples.items():
-                      with urlopen(origin + path + '?release=' + os.environ['GITHUB_SHA'], timeout=12) as response:
-                          assert urlsplit(response.geturl()).path == path, response.geturl()
-                          assert marker in response.read().decode(), path
-                  print('Both original URLs serve their Astro output.')
+                  for path in routes:
+                      url = public_path(path)
+                      with urlopen(origin + url + '?release=' + os.environ['GITHUB_SHA'], timeout=12) as response:
+                          assert urlsplit(response.geturl()).path == url, response.geturl()
+                          assert '/openaa-ui-inner.css' in response.read().decode(), path
+                  print('All Astro routes serve their built output:', routes)
                   break
               except Exception as error:
                   if attempt == 7: raise

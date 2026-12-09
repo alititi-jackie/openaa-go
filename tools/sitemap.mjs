@@ -27,10 +27,31 @@ function xmlEscape(value) {
   return String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 }
 
-const guideSources = new Map([
-  ['guides/index.html', 'astro-go/src/content/hub.json'],
-  ['guides/dmv/dmv-6dian-shenfen.html', 'astro-go/src/content/identity.json'],
-]);
+// Astro-migrated pages take their sitemap lastmod from the git history of
+// their content file. The page -> content-file map is derived automatically
+// from the canonical URL declared in each Astro content JSON, so a newly
+// migrated article registers itself; no per-page entries are kept here.
+function listFiles(dir, suffix) {
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) return listFiles(full, suffix);
+    return entry.isFile() && entry.name.endsWith(suffix) ? [full] : [];
+  });
+}
+const guideSources = new Map();
+// This script also runs from inside dist/ during the build, where the
+// astro-go sources live one level up; scan whichever location exists.
+for (const root of [repoRoot, path.dirname(repoRoot)]) {
+  for (const file of listFiles(path.join(root, "astro-go", "src", "content"), ".json")) {
+    let data;
+    try { data = JSON.parse(fs.readFileSync(file, "utf8")); } catch { continue; }
+    if (typeof data.canonical !== "string" || !data.canonical.startsWith(baseUrl + "/")) continue;
+    let pagePath = data.canonical.slice(baseUrl.length + 1);
+    if (pagePath.endsWith("/")) pagePath += "index.html";
+    guideSources.set(pagePath, path.relative(root, file).split(path.sep).join("/"));
+  }
+}
 
 function gitLastModified(relativePath) {
   const source = guideSources.get(relativePath) || relativePath;

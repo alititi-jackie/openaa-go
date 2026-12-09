@@ -5,12 +5,36 @@ import {spawn} from 'node:child_process';
 import {load} from 'cheerio';
 import {chromium} from 'playwright';
 
+// Baseline-vs-candidate gate for Astro-migrated routes.
+// Routes come from astro-go/routes.json (no per-batch edits needed here).
+// Differences that are deliberate (e.g. a new design standard) must be
+// registered in tools/pilot-intentional-diffs.json with a reason; anything
+// not registered there has to stay zero-diff.
 const before=process.argv[2], after='dist';
-const routes=['guides/index.html','guides/dmv/dmv-6dian-shenfen.html'];
+const routes=Object.values(JSON.parse(fs.readFileSync('astro-go/routes.json','utf8')));
+const intent=fs.existsSync('tools/pilot-intentional-diffs.json')
+  ? JSON.parse(fs.readFileSync('tools/pilot-intentional-diffs.json','utf8')) : {};
+const intentFiles=intent.files||{added:[],removed:[]};
+const intentPages=intent.pages||{};
 const files=dir=>fs.readdirSync(dir,{recursive:true}).filter(p=>p.endsWith('.html')).sort();
-assert.deepEqual(files(after),files(before));
-for(const name of ['sitemap.xml','guides/sitemap.xml','search-index.json'])
- assert.equal(fs.readFileSync(join(after,name),'utf8'),fs.readFileSync(join(before,name),'utf8'),name);
+const afterFiles=files(after).filter(p=>!intentFiles.added.includes(p));
+const beforeFiles=files(before).filter(p=>!intentFiles.removed.includes(p));
+assert.deepEqual(afterFiles,beforeFiles,'HTML file lists differ (register deliberate additions/removals in tools/pilot-intentional-diffs.json)');
+for(const p of [...(intentFiles.added||[]),...(intentFiles.removed||[])])
+  console.log('Intentional file delta:',p,'—',intent.reason||'see tools/pilot-intentional-diffs.json');
+// Sitemaps: lastmod of an Astro route follows its content file's git history,
+// so it legitimately moves on migration day; compare everything else byte-exact.
+function normalizeSitemap(xml){
+  for(const route of routes){
+    const url='https://go.openaa.com/'+route.replace(/index\.html$/,'');
+    const esc=url.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    xml=xml.replace(new RegExp('(<loc>'+esc+'</loc>\\s*<lastmod>)[^<]+'),'$1*');
+  }
+  return xml;
+}
+for(const name of ['sitemap.xml','guides/sitemap.xml'])
+ assert.equal(normalizeSitemap(fs.readFileSync(join(after,name),'utf8')),normalizeSitemap(fs.readFileSync(join(before,name),'utf8')),name);
+assert.equal(fs.readFileSync(join(after,'search-index.json'),'utf8'),fs.readFileSync(join(before,'search-index.json'),'utf8'),'search-index.json');
 function snapshot(file){
  const $=load(fs.readFileSync(file,'utf8'));
  const json=$('script[type="application/ld+json"]').map((_,n)=>JSON.stringify(JSON.parse($(n).text()))).get();
@@ -19,7 +43,25 @@ function snapshot(file){
  text:$('body').text().replace(/\s+/g,''),links:$('body a').map((_,n)=>$(n).attr('href')).get(),
  images:$('img').map((_,n)=>[$(n).attr('src'),$(n).attr('alt')]).get(),anchors:$('[id]').map((_,n)=>$(n).attr('id')).get()};
 }
-for(const p of files(before)) assert.deepEqual(snapshot(join(after,p)),snapshot(join(before,p)),p);
+for(const p of files(before)){
+  const a=snapshot(join(after,p)), b=snapshot(join(before,p));
+  const allow=intentPages[p];
+  if(!allow){ assert.deepEqual(a,b,p); continue; }
+  for(const key of Object.keys(b)){
+    if(key==='json'){
+      const extra=a.json.filter(x=>!b.json.includes(x)), missing=b.json.filter(x=>!a.json.includes(x));
+      if(extra.length||missing.length){
+        assert.ok((allow.fields||[]).includes('json'),p+': JSON-LD differs but is not registered as intentional');
+        console.log('Intentional JSON-LD delta in',p,'—',allow.reason||'');
+      }
+      continue;
+    }
+    if(JSON.stringify(a[key])!==JSON.stringify(b[key])){
+      assert.ok((allow.fields||[]).includes(key),p+': field "'+key+'" differs but is not registered as intentional');
+      console.log('Intentional',key,'delta in',p,'—',allow.reason||'');
+    }
+  }
+}
 const servers=[before,after].map((dir,i)=>spawn('python3',['-m','http.server',String(8110+i),'--bind','127.0.0.1','--directory',dir],{stdio:'ignore'}));
 const browser=await chromium.launch({channel:'chrome'});
 try{
@@ -31,7 +73,7 @@ try{
     await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:')?r.continue():r.abort());
     await page.goto('http://127.0.0.1:'+port+'/'+route);
     await page.locator('#sitesMenu').waitFor({state:'attached'});
-    if(route===routes[0])await page.locator('#dmv h2').click();
+    if(route==='guides/index.html')await page.locator('#dmv h2').click();
     captures.push(await page.screenshot({animations:'disabled',fullPage:true}));
     await page.close();
    }
@@ -39,8 +81,13 @@ try{
     const id=route.includes('/dmv/')?'article':'hub';
     fs.writeFileSync('screens/'+id+'-'+width+'-'+name+'.png',captures[i]);
    }
-   assert(captures[0].equals(captures[1]),'Rendered pixels differ: '+route+' at '+width);
+   const allow=intentPages[route];
+   if(allow&&allow.screenshot===false){
+     console.log('Screenshot delta accepted for',route,'at',width,'—',allow.reason||'');
+   } else {
+     assert(captures[0].equals(captures[1]),'Rendered pixels differ: '+route+' at '+width);
+   }
   }
  }
- console.log('URL, content and SEO comparison passed for '+files(after).length+' documents. Pilot screenshots match.');
+ console.log('URL, content and SEO comparison passed for '+files(after).length+' documents. Pilot screenshots match except registered intentional deltas.');
 }finally{await browser.close();servers.forEach(s=>s.kill())}

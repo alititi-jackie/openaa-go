@@ -1,6 +1,6 @@
 ---
 import { renderHeader, renderFooter, sections } from '../lib/shell';
-interface Props { page: { title:string;meta:Record<string,string>[];canonical:string;structured:unknown[] }; kind:'hub'|'identity' }
+interface Props { page: { title:string;meta:Record<string,string>[];canonical:string;structured:unknown[] }; kind:'hub'|'article' }
 const {page,kind}=Astro.props;
 const navigation=sections.filter(section=>section.order).sort((a,b)=>a.order!-b.order!);
 const resources=['install','floating-navigation','toast','progress','progress-reading'];
@@ -11,7 +11,7 @@ const resources=['install','floating-navigation','toast','progress','progress-re
 {page.meta.map(attrs=><meta {...attrs} />)}
 <title>{page.title}</title><link rel="canonical" href={page.canonical}/>
 {page.structured.map(item=><script type="application/ld+json" set:html={JSON.stringify(item).replaceAll('<','\\u003c')}/>)}
-<link rel="stylesheet" href={'/assets/guide-'+kind+'.css'}/>
+<link rel="stylesheet" href={kind==='hub'?'/assets/guide-hub.css':'/assets/guide-article.css'}/>
 {kind==='hub' && <script is:inline src="/assets/guide-hub.js"></script>}
 <link rel="manifest" href="/site.webmanifest"/><link rel="stylesheet" href="/openaa-ui-inner.css"/>
 <link rel="stylesheet" href="/assets/openaa-ui/theme.css"/>
