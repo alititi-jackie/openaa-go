@@ -1,8 +1,10 @@
 /* Go-owned inner-page frame override (loaded after openaa-ui-inner.css).
-   Trial per site owner 2026-12-08: inner pages drop the tinted surround —
-   page background matches the white pillar and the pillar is separated by
-   hairline borders instead of the shared box-shadow. Scoped to
-   html.oa-layout so the home page (no oa-layout) is unaffected. If the
+   Trial per site owner 2026-12-08: classic-blue theme base — full-page pale
+   blue #eaf2fe surround, white pillar separated by brand-blue hairlines
+   instead of the shared box-shadow, header and footer take the same base
+   color. Scoped to html.oa-layout so the home page (no oa-layout) is
+   unaffected. Pure-white base belongs to the minimal theme only. If the
    trial is approved, this moves into openaa-ui and this file goes away. */
-html.oa-layout{--oa-surround:#ffffff}
+html.oa-layout{--oa-surround:#eaf2fe;--oa-header-bg:#eaf2fe}
 html.oa-layout body{border-left:1px solid #1976d2;border-right:1px solid #1976d2;box-shadow:none}
+html.oa-layout .oa-footer{background:#eaf2fe}
