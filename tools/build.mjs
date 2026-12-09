@@ -14,7 +14,7 @@ function build(sync){
  process.chdir(root);fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');
  for(const p of files){
   if(/^(\.github\/|dist\/|node_modules\/)|\.md$/i.test(p))continue;
-  if(p.startsWith('astro-go/')||astroPages.has(p))continue;
+  if(p==='package.json'||p==='package-lock.json'||p.startsWith('astro-go/')||astroPages.has(p))continue;
   if(sections.some(s=>s.build&&p.startsWith(s.id+'/')&&p.endsWith('.html')))continue;
   fs.cpSync(p,'dist/'+p);
  }
