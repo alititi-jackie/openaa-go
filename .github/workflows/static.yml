@@ -56,6 +56,14 @@ jobs:
           ln -s "$GITHUB_WORKSPACE/node_modules" "$RUNNER_TEMP/go-baseline/node_modules"
           (cd "$RUNNER_TEMP/go-baseline" && OA_PREVIEW=1 node tools/build.mjs)
           node tools/check-astro-pilot.mjs "$RUNNER_TEMP/go-baseline/dist"
+      - name: Save pilot comparison screenshots
+        if: github.event_name == 'pull_request' && github.head_ref == 'astro/guide-pilot' && always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: guide-pilot-comparison
+          path: |
+            screens/*-baseline.png
+            screens/*-astro.png
       - name: Upload artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
@@ -76,3 +84,24 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
+      - name: Verify the published guide pilot
+        run: |
+          python3 - <<'PY'
+          import os, time
+          from urllib.request import urlopen
+          from urllib.parse import urlsplit
+          origin = 'https://go.openaa.com'
+          samples = {'/guides/': '/assets/guide-hub.css', '/guides/dmv/dmv-6dian-shenfen.html': '/assets/guide-identity.css'}
+          for attempt in range(8):
+              try:
+                  for path, marker in samples.items():
+                      with urlopen(origin + path + '?release=' + os.environ['GITHUB_SHA'], timeout=12) as response:
+                          assert urlsplit(response.geturl()).path == path, response.geturl()
+                          assert marker in response.read().decode(), path
+                  print('Both original URLs serve their Astro output.')
+                  break
+              except Exception as error:
+                  if attempt == 7: raise
+                  print(error, flush=True)
+                  time.sleep(8)
+          PY

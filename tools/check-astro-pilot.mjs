@@ -35,6 +35,10 @@ try{
     captures.push(await page.screenshot({animations:'disabled',fullPage:true}));
     await page.close();
    }
+   for(const [i,name] of ['baseline','astro'].entries()) {
+    const id=route.includes('/dmv/')?'article':'hub';
+    fs.writeFileSync('screens/'+id+'-'+width+'-'+name+'.png',captures[i]);
+   }
    assert(captures[0].equals(captures[1]),'Rendered pixels differ: '+route+' at '+width);
   }
  }
