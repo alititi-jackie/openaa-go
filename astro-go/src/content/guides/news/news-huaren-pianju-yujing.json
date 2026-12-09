@@ -1,0 +1,238 @@
+{
+  "title": "华人社区最新骗局预警去哪看？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "冒充大使馆、包裹异常、杀猪盘……华人是电信诈骗的重灾区。本文整理FTC、FBI IC3等官方预警渠道，教你第一时间看到骗局预警、被骗后正确处理。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "华人社区最新骗局预警去哪看？"
+    },
+    {
+      "property": "og:description",
+      "content": "冒充大使馆、包裹异常、杀猪盘……华人是电信诈骗的重灾区。本文整理FTC、FBI IC3等官方预警渠道，教你第一时间看到骗局预警、被骗后正确处理。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-huaren-pianju-yujing.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-huaren-pianju-yujing.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "华人社区最新骗局预警去哪看？",
+  "description": "冒充大使馆、包裹异常、杀猪盘……华人是电信诈骗的重灾区。本文整理FTC、FBI IC3等官方预警渠道，教你第一时间看到骗局预警、被骗后正确处理。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-huaren-pianju-yujing",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>“你有一份大使馆的紧急文件”“你的包裹涉嫌违法”“IRS要逮捕你”——这些中文诈骗电话，几乎每个在美华人都接到过。华人社区是电信诈骗的重灾区：语言相通、怕惹官司、不懂美国执法流程，都是骗子利用的弱点。知道去哪看骗局预警，能帮你和家人躲过一劫。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "FTC官网：诈骗预警和举报中心"
+    },
+    {
+      "t": "p",
+      "html": "<strong>美国联邦贸易委员会</strong>（ftc.gov）是反消费欺诈的主力机构：官网的<strong>消费者预警</strong>栏目会发布最新骗局手法，很多针对的就是华人社区高发的类型（冒充政府、包裹诈骗、换汇诈骗）。更重要的是它的举报网站 <strong>reportfraud.ftc.gov</strong>：被骗或遇到诈骗未遂都可以在线举报，你的举报会进入执法数据库，帮助警方串并案件。举报是匿名的，不用担心身份问题。建议把这两个网址都收藏，定期看一眼预警栏目。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "FBI IC3：网络犯罪举报"
+    },
+    {
+      "t": "p",
+      "html": "涉及网络的诈骗——杀猪盘（婚恋投资诈骗）、网购诈骗、邮件钓鱼——向 <strong>FBI网络犯罪投诉中心</strong>（ic3.gov）举报。IC3是FBI专门处理网络犯罪的入口，填表时尽量提供骗子的账号、网址、聊天记录截图，信息越全越有助于调查。杀猪盘是近年来华人社区损失最惨重的骗局，特点是“高富帅/白富美”加微信谈感情，然后引诱投资虚拟货币或外汇，记住：<strong>网友介绍的投资，天上不会掉馅饼</strong>。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "华人媒体的曝光报道"
+    },
+    {
+      "t": "p",
+      "html": "<strong>世界日报</strong>（worldjournal.com）和各地华人资讯网经常报道社区里发生的真实被骗案例：法拉盛老人被骗养老钱、留学生被“换汇”骗走学费。这些报道的价值在于<strong>细节真实</strong>——骗子的话术、转账路径、受害人是怎么上当的，看多了自然有免疫力。建议家里有老人的，定期把这类报道转到家庭群，老人是骗局最高危人群，提前打预防针比事后补救强一百倍。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "华人社区最高发的5种骗局"
+    },
+    {
+      "t": "p",
+      "html": "根据FTC和华人媒体的曝光，在美华人最常遇到的是这5种："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>冒充大使馆/公检法</strong>：说你涉嫌犯罪、要配合调查，诱导转账“保证金”——中国公检法不会越洋电话办案",
+        "<strong>包裹/海关骗局</strong>：说你有包裹涉毒涉走私，要交罚款解冻——快递公司不会让你转账给个人",
+        "<strong>换汇诈骗</strong>：微信群“高汇率换汇”，钱转过去人消失——换汇只走银行等正规渠道",
+        "<strong>杀猪盘</strong>：网友谈感情+介绍投资——凡是网友让你投钱的都是骗局",
+        "<strong>冒充IRS/社保局</strong>：威胁逮捕或停福利——美国政府机构不会电话索要转账"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>不转账、不点链接、不透露验证码</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "被骗了怎么办：三步止损"
+    },
+    {
+      "t": "p",
+      "html": "万一已经转了钱，别慌，按这三步做："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>第一步</strong>：立刻联系银行，申请止付或争议交易，越快越好",
+        "<strong>第二步</strong>：报警（911或当地警局非紧急电话），拿到报案号",
+        "<strong>第三步</strong>：到 reportfraud.ftc.gov 和 ic3.gov 举报，附上所有证据"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>二次行骗</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "骗子说一口流利中文，还知道我名字，是真的吗？",
+          "a": "个人信息泄露很普遍，骗子买到你的信息不难。判断标准只有一个：真警察/真使馆不会在电话里让你转账。让转账的就是骗子。"
+        },
+        {
+          "q": "被骗后钱能追回来吗？",
+          "a": "要看情况：银行转账有时可止付，加密货币和现金基本追不回。重点是立刻行动：联系银行、报警、到FTC和IC3举报。"
+        },
+        {
+          "q": "举报诈骗需要提供身份吗？",
+          "a": "FTC的ReportFraud可以匿名举报。不用担心身份问题，执法机构鼓励所有人举报。"
+        },
+        {
+          "q": "怎么提醒家里老人防骗？",
+          "a": "定期把世界日报等媒体的真实被骗案例转到家庭群；跟老人约定：任何让转账的电话，先挂掉打给你核实。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.ftc.gov",
+          "label": "美国联邦贸易委员会 FTC"
+        },
+        {
+          "href": "https://reportfraud.ftc.gov",
+          "label": "FTC诈骗举报 ReportFraud"
+        },
+        {
+          "href": "https://www.ic3.gov",
+          "label": "FBI网络犯罪投诉中心 IC3"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻去哪看？5个渠道"
+      },
+      {
+        "href": "news-yimin-zhengce-guanfang.html",
+        "label": "美国移民政策去哪看官方消息？"
+      },
+      {
+        "href": "news-niuyue-shequ.html",
+        "label": "纽约华人社区新闻在哪看？"
+      },
+      {
+        "href": "news-tianqi-yujing.html",
+        "label": "在美国天气预警去哪看最准？"
+      },
+      {
+        "href": "news-shuiwu-xinzheng.html",
+        "label": "美国税务新政华人去哪看解读？"
+      },
+      {
+        "href": "news-xiaofei-tousu.html",
+        "label": "在美国消费被坑去哪投诉？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-fangjia-zoushi.html",
+        "label": "美国房价走势去哪看靠谱数据？"
+      },
+      {
+        "href": "news-huaren-zhinan.html",
+        "label": "在美华人新闻资讯全指南（2026版）"
+      }
+    ]
+  }
+}

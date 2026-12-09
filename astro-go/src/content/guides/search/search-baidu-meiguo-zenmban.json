@@ -1,0 +1,185 @@
+{
+  "title": "百度在美国能用吗？打不开、速度慢的解决办法｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "百度在美国一般能直接打开 baidu.com，偶尔慢或打不开多是网络问题。这篇讲排查办法：换网络、清缓存、稍后再试，以及搜中文的替代方案。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "百度在美国能用吗？打不开、速度慢的解决办法"
+    },
+    {
+      "property": "og:description",
+      "content": "百度在美国一般能直接打开 baidu.com，偶尔慢或打不开多是网络问题。这篇讲排查办法：换网络、清缓存、稍后再试，以及搜中文的替代方案。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/search/search-baidu-meiguo-zenmban.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/search/search-baidu-meiguo-zenmban.html",
+  "category": {
+    "id": "search",
+    "label": "搜索与上网指南",
+    "section": "搜索技巧"
+  },
+  "tag": "🔍 搜索技巧",
+  "accent": "#1a73e8",
+  "heading": "百度在美国能用吗？打不开、速度慢的解决办法",
+  "description": "百度在美国一般能直接打开 baidu.com，偶尔慢或打不开多是网络问题。这篇讲排查办法：换网络、清缓存、稍后再试，以及搜中文的替代方案。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "搜索与上网指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://go.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=search-guides&utm_content=search-baidu-meiguo-zenmban",
+    "ariaLabel": "打开 OpenAA 搜索入口",
+    "emoji": "🔍",
+    "title": "打开 OpenAA 搜索入口",
+    "sub": "Google / 百度 / Bing 一键切换，添加到桌面打开即搜"
+  },
+  "lead": "刚来美国的华人最常问的问题之一：百度在美国还能用吗？答案是：<strong>一般能</strong>，baidu.com 在美国通常可以直接打开，不用任何特殊手段。但确实有人会遇到打开慢、图片加载不出来、偶尔打不开的情况。这篇讲清楚原因和排查办法。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "百度在美国一般能直接用"
+    },
+    {
+      "t": "p",
+      "html": "先说结论：百度在美国没有被封，baidu.com 和百度 App 在美国一般都能直接访问。百度的服务器虽然主要在国内，但它在海外有 CDN 节点，日常搜中文、看资讯基本没问题。"
+    },
+    {
+      "t": "p",
+      "html": "感觉“百度不能用”的人，多半是遇到了网络问题，而不是百度本身被限制。先别急着下结论，按下面的步骤排查一遍，多数情况都能解决。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "为什么有时候慢或打不开"
+    },
+    {
+      "t": "p",
+      "html": "最常见的原因是<strong>跨境网络</strong>：中美之间的国际带宽在高峰期容易拥堵，数据要跨太平洋绕一圈，延迟天然比在国内高，表现就是页面打开慢、图片半天加载不出来。"
+    },
+    {
+      "t": "p",
+      "html": "其次是自家网络问题：WiFi 信号差、路由器太老、DNS 解析慢，都会让你觉得“百度打不开了”，其实换个网站也一样慢。另外百度偶尔服务器维护或区域性故障，会短时间访问异常，一般等一会儿自己就好。"
+    },
+    {
+      "t": "p",
+      "html": "还有一种情况是 DNS 问题：表现为百度首页能开、一点搜索就转圈，或者被跳转到奇怪页面。换个公共 DNS（比如 8.8.8.8）一般能解决，路由器后台或手机 WiFi 设置里都能改。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "排查步骤：从简单到复杂"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "先分清是百度的问题还是网络的问题：打开 google.com 试试，如果谷歌也慢，那就是你家网络的问题，重启一下路由器",
+        "换网络试试：WiFi 切换到手机流量，或者反过来，看是不是运营商线路的问题",
+        "清浏览器缓存：陈旧的缓存和 Cookie 有时会导致页面加载异常，清掉再刷新",
+        "错峰使用：中美跨境线路在美东时间上午相对空，特别慢的时候换个时间再试",
+        "换浏览器或开无痕模式：排除浏览器插件干扰",
+        "试试手机百度 App：如果网页版一直有问题，换 App 客户端试试。App 的网络通道和网页版不完全一样，有时 App 反而更稳"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "一步一步来，多数“打不开”都是网络小毛病，犯不着重装系统。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "实在不行：搜中文的替代方案"
+    },
+    {
+      "t": "p",
+      "html": "如果百度实在不顺手，搜中文还有这些替代：<strong>搜狗搜索</strong>的中文结果不错，微信文章搜得全；<strong>Bing 中文</strong>（bing.com 切中文语言）也能应付日常中文搜索；<strong>谷歌中文</strong>虽然口语化查询差一点，但新闻和学术类中文内容覆盖很好。"
+    },
+    {
+      "t": "p",
+      "html": "懒得记这么多网址的话，用 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-baidu-meiguo-zenmban\">OpenAA 搜索入口</a>，百度、谷歌、Bing 一个框里一键切换，哪个顺手点哪个。也可以把 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-baidu-meiguo-zenmban\">OpenAA 加到手机桌面</a>，搜中文、搜英文都在一个入口解决。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "百度在美国被墙了吗？",
+          "a": "没有。baidu.com 在美国一般可以直接访问，不需要任何特殊手段。"
+        },
+        {
+          "q": "百度 App 在美区 App Store 能下载吗？",
+          "a": "一般能。如果美区搜不到，可以直接用网页版 baidu.com，功能一样。"
+        },
+        {
+          "q": "为什么百度图片经常加载不出来？",
+          "a": "多半是跨境网络慢或高峰拥堵，换网络、错峰再试，一般能解决。"
+        },
+        {
+          "q": "搜中文除了百度还有什么好用的？",
+          "a": "搜狗搜索、必应中文、谷歌中文都可以，OpenAA 搜索入口里也能一键切换这几个引擎。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 搜索技巧更多指南",
+    "links": [
+      {
+        "href": "search-baidu-vs-google.html",
+        "label": "在美国用百度还是谷歌？在美华人搜索习惯解析"
+      },
+      {
+        "href": "search-bing-vs-google.html",
+        "label": "Bing国际版和谷歌哪个好？在美华人搜英文对比"
+      },
+      {
+        "href": "search-yige-sousuokuang.html",
+        "label": "一个搜索框切换百度谷歌Bing：中英文搜索全搞定"
+      }
+    ]
+  }
+}

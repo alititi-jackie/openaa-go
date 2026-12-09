@@ -1,0 +1,190 @@
+{
+  "title": "Bing国际版和谷歌哪个好？在美华人搜英文对比｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国搜英文除了谷歌还有 Bing 国际版。这篇对比两者在英文搜索、图片、视频上的差异，帮在美华人选。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "Bing国际版和谷歌哪个好？在美华人搜英文对比"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国搜英文除了谷歌还有 Bing 国际版。这篇对比两者在英文搜索、图片、视频上的差异，帮在美华人选。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/search/search-bing-vs-google.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/search/search-bing-vs-google.html",
+  "category": {
+    "id": "search",
+    "label": "搜索与上网指南",
+    "section": "搜索技巧"
+  },
+  "tag": "🔍 搜索技巧",
+  "accent": "#1a73e8",
+  "heading": "Bing国际版和谷歌哪个好？在美华人搜英文对比",
+  "description": "在美国搜英文除了谷歌还有 Bing 国际版。这篇对比两者在英文搜索、图片、视频上的差异，帮在美华人选。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "搜索与上网指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://go.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=search-guides&utm_content=search-bing-vs-google",
+    "ariaLabel": "打开 OpenAA 搜索入口",
+    "emoji": "🔍",
+    "title": "打开 OpenAA 搜索入口",
+    "sub": "Google / 百度 / Bing 一键切换，添加到桌面打开即搜"
+  },
+  "lead": "在美国搜英文，默认就是谷歌。但很多人没注意，Windows 自带的 Edge 浏览器地址栏，默认搜索引擎是 Bing。在美华人搜英文到底该用哪个？这篇对比 Bing 国际版和谷歌在英文搜索、图片、视频上的差异，帮你选。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "美国搜英文的现状：谷歌占大头，Bing 是老二"
+    },
+    {
+      "t": "p",
+      "html": "在美国，谷歌是绝对主流，桌面搜索份额长期占八九成；Bing 排第二，主要靠 Windows 和 Edge 的预装带来流量。对在美华人来说，两个都是英文搜索的好手，差别在细节。"
+    },
+    {
+      "t": "p",
+      "html": "先澄清“国际版”这个说法：bing.com 本身就是国际版，在美国访问自动就是美区结果，不用特别设置。搜英文时它和谷歌是同一起跑线。"
+    },
+    {
+      "t": "p",
+      "html": "手机上情况不太一样：iPhone 的 Safari 默认是谷歌，安卓 Chrome 默认也是谷歌，Bing 在手机端的存在感比桌面弱不少。所以这篇对比主要说桌面场景，手机党直接看结论就行。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "Bing 的优势：图片视频和系统集成"
+    },
+    {
+      "t": "p",
+      "html": "Bing 有几个实在的优点。一是<strong>图片和视频搜索</strong>做得好，筛选条件细，找图找视频很多人更喜欢用 Bing；二是和 Windows、Edge、Office 深度集成，电脑上用 Edge 地址栏一敲就是 Bing，不用来回切。"
+    },
+    {
+      "t": "p",
+      "html": "三是有 <strong>Microsoft Rewards 奖励计划</strong>，每天搜一搜能攒积分换礼品卡，薅羊毛党的最爱。另外 Bing 首页每天一张壁纸，不少人是冲着壁纸去的。"
+    },
+    {
+      "t": "p",
+      "html": "Bing 的视频搜索有个小优点：鼠标悬停直接预览播放，不用点进去，找教程、找预告片时很省时间。它的图片搜索还支持按颜色、版式筛选，做设计、找配图的人会觉得顺手。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "谷歌的优势：结果相关性和生态"
+    },
+    {
+      "t": "p",
+      "html": "谷歌的优势在于搜索本身：英文结果的相关性排序通常更准，长尾的、口语化的查询理解更好；学术搜索、地图、翻译整个生态打通，查资料、认路、翻单词一条龙。"
+    },
+    {
+      "t": "p",
+      "html": "对英文不太好的华人，谷歌的拼写纠错更宽容，输错一两个字母一般也能找到想要的结果。搜国际新闻、多语言资料，谷歌基本没有对手。"
+    },
+    {
+      "t": "p",
+      "html": "谷歌还有个隐性优势是账号生态：手机上搜过的东西，电脑上接着搜，历史记录自动同步。对中英文来回切的华人来说，搜索历史里中英文关键词混在一起，谷歌的跨设备同步做得更顺。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "在美华人怎么选"
+    },
+    {
+      "t": "p",
+      "html": "怎么选：<strong>日常搜英文、查资料、办事，用谷歌</strong>，省心；<strong>找图片、找视频、薅积分，试试 Bing</strong>，可能有惊喜。用 Edge 的朋友其实不用纠结，地址栏默认就是 Bing，顺手用就行。"
+    },
+    {
+      "t": "p",
+      "html": "另外提醒一句：Microsoft Rewards 需要登录微软账号才能攒积分，不登录就是个普通搜索引擎。这点先说清楚，免得期望落差。"
+    },
+    {
+      "t": "p",
+      "html": "想两个都留着、按需切换的，用 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-bing-vs-google\">OpenAA 搜索入口</a>，下拉一键换 Google 或 Bing，关键词不用重输。把 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-bing-vs-google\">OpenAA 加到手机桌面</a>，打开就是搜索框，两个引擎随手换。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "Bing 在美国要翻墙吗？",
+          "a": "不用。bing.com 在美国直接访问，自动就是美区结果。"
+        },
+        {
+          "q": "Bing 搜中文怎么样？",
+          "a": "一般。中文内容不如百度，英文才是它的主场，搜中文建议还是用百度。"
+        },
+        {
+          "q": "Edge 能把默认搜索改成谷歌吗？",
+          "a": "能。Edge 设置 → 隐私、搜索和服务 → 地址栏和搜索，把默认搜索引擎改成 Google 就行。"
+        },
+        {
+          "q": "Microsoft Rewards 在美国能用吗？",
+          "a": "能。美区微软账号可参与，攒积分换礼品卡，细则以微软官网为准。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 搜索技巧更多指南",
+    "links": [
+      {
+        "href": "search-baidu-vs-google.html",
+        "label": "在美国用百度还是谷歌？在美华人搜索习惯解析"
+      },
+      {
+        "href": "search-baidu-meiguo-zenmban.html",
+        "label": "百度在美国能用吗？打不开、速度慢的解决办法"
+      },
+      {
+        "href": "search-yige-sousuokuang.html",
+        "label": "一个搜索框切换百度谷歌Bing：中英文搜索全搞定"
+      }
+    ]
+  }
+}

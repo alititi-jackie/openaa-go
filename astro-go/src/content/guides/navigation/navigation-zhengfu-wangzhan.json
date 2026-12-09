@@ -1,0 +1,202 @@
+{
+  "title": "美国政府常用网站：报税/社安/DMV｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "报税、社安号、移民局查件、DMV办事，到底该上哪个官网？本文整理美国华人最常用的政府网站清单，附2026年新上线的一站式平台America.gov，并教你认准.gov防诈骗。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国政府常用网站：报税/社安/DMV"
+    },
+    {
+      "property": "og:description",
+      "content": "报税、社安号、移民局查件、DMV办事，到底该上哪个官网？本文整理美国华人最常用的政府网站清单，附2026年新上线的一站式平台America.gov，并教你认准.gov防诈骗。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-zhengfu-wangzhan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-zhengfu-wangzhan.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "美国政府常用网站：报税/社安/DMV",
+  "description": "报税、社安号、移民局查件、DMV办事，到底该上哪个官网？本文整理美国华人最常用的政府网站清单，附2026年新上线的一站式平台America.gov，并教你认准.gov防诈骗。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-zhengfu-wangzhan",
+    "ariaLabel": "进入美国华人常用网站导航",
+    "emoji": "🧭",
+    "title": "美国华人常用网站导航",
+    "sub": "点击即可进入查看OpenAA导航信息"
+  },
+  "lead": "在美国办事，认对官网是第一步：报税、社安号、移民案件、驾照，每个都有对应的政府网站，进错了轻则白跑、重则被骗走个人信息。本文整理华人最常用的政府网站清单，再介绍2026年新上线的一站式平台，收藏备用。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "四个最常用的.gov网站"
+    },
+    {
+      "t": "p",
+      "html": "<strong>ssa.gov（社安局）</strong>：SSN社安号相关业务、查社保收入记录、估算退休金，工作、报税、开户都离不开SSN；<strong>irs.gov（国税局）</strong>：报税、查退税进度、申请ITIN税号，官网有免费报税通道；<strong>uscis.gov（移民局）</strong>：查各类移民案件进度、下载表格，输入receipt number实时追踪；<strong>各州DMV官网</strong>（如纽约dmv.ny.gov、加州dmv.ca.gov）：驾照考试预约、车辆注册、Real ID办理。"
+    },
+    {
+      "t": "p",
+      "html": "铁律：<strong>只认.gov后缀</strong>。仿冒政府网站的诈骗很多，凡是让你先交钱、给 gift card 的“政府网站”，一律是骗子。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "2026新变化：America.gov一站式平台"
+    },
+    {
+      "t": "p",
+      "html": "2026年9月，联邦政府推出了全新的<strong>America.gov</strong>一站式服务平台，目标是把分散在各机构的办事入口整合到一起，并配了<strong>AI聊天机器人</strong>，用对话的方式告诉你“这件事该怎么办、去哪办”。目前已接入社安、护照、国家公园预订等服务，未来会整合更多。"
+    },
+    {
+      "t": "p",
+      "html": "对华人来说，这个平台最大的价值是<strong>不用再猜“这事归哪个部门管”</strong>：直接问AI，它会把你指到正确的.gov页面。不过涉及填表交钱的环节，跳转后还是要核对域名，AI指路、.gov办事，两步都别省。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "办事前的准备清单"
+    },
+    {
+      "t": "p",
+      "html": "和美国政府部门打交道，记住三件套：<strong>1）身份文件</strong>（护照、签证/I-94、SSN或ITIN）；<strong>2）地址证明</strong>（租房合同、水电账单）；<strong>3）预约</strong>（SSA、DMV很多业务必须官网先预约，walk-in可能白跑）。"
+    },
+    {
+      "t": "p",
+      "html": "语言方面：联邦政府网站基本是英文的，ssa.gov和irs.gov有部分西班牙语页面，中文页面很少。建议用浏览器翻译插件辅助，关键表格（如报税）看不懂就找<strong>IRS认证的免费报税点（VITA）</strong>，有中文志愿者的站点不少，irs.gov上能查到具体网点。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "怎么分辨政府网站真假？",
+          "a": "认准.gov后缀。社安局ssa.gov、国税局irs.gov、移民局uscis.gov，仿冒网站多用.com或.net，填个人信息前先看域名。"
+        },
+        {
+          "q": "社安号SSN能在网上申请吗？",
+          "a": "可以。ssa.gov支持在线申请SSN（部分情况）、查收入记录；很多业务仍需线下SSA办公室办理，去之前官网预约。"
+        },
+        {
+          "q": "在美国报税去哪个网站？",
+          "a": "irs.gov官网有免费报税入口（Free File），收入符合条件可用；也可以用TurboTax、H&amp;R Block等报税软件。"
+        },
+        {
+          "q": "移民局案件进度在哪查？",
+          "a": "uscis.gov查案件状态最准，输入 receipt number 就能看进度。也可以注册账号收案件更新通知。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.chineseinla.com/hotnews/3154548.html",
+          "label": "America.gov一站式平台上线报道"
+        },
+        {
+          "href": "https://www.ssa.gov",
+          "label": "美国社安局官网"
+        },
+        {
+          "href": "https://www.irs.gov",
+          "label": "美国国税局官网"
+        },
+        {
+          "href": "https://www.uscis.gov",
+          "label": "美国移民局官网"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🧭 导航板块更多指南",
+    "links": [
+      {
+        "href": "navigation-yinhang-kaihu.html",
+        "label": "在美国银行开户要带什么？2026教程"
+      },
+      {
+        "href": "navigation-kuaidi-zhuanyun.html",
+        "label": "美国转运公司怎么选？海淘转运教程"
+      },
+      {
+        "href": "navigation-changyong-wangzhan.html",
+        "label": "在美华人常用网站大全（分类整理）"
+      },
+      {
+        "href": "navigation-shouji-ka.html",
+        "label": "在美国办手机卡选哪家？华人对比"
+      },
+      {
+        "href": "navigation-huaren-gouwu.html",
+        "label": "美国华人购物网站有哪些？"
+      },
+      {
+        "href": "navigation-jipiao-pianyi.html",
+        "label": "中美机票怎么买便宜？3个技巧"
+      },
+      {
+        "href": "navigation-ditu-app.html",
+        "label": "在美国导航用哪个APP最好？"
+      },
+      {
+        "href": "navigation-kanbing-guahao.html",
+        "label": "在美国看病怎么挂号？流程"
+      },
+      {
+        "href": "navigation-huaren-zhinan.html",
+        "label": "在美华人网站导航全指南（2026版）"
+      }
+    ]
+  }
+}

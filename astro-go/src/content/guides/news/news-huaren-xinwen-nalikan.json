@@ -1,0 +1,224 @@
+{
+  "title": "美国华人新闻去哪看？5个渠道｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国想看中文新闻？本文整理5个靠谱渠道：世界日报、纽约华人资讯网、文学城、万维读者网、OpenAA新闻板块，以及如何辨别微信群消息真假，附避坑提醒。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国华人新闻去哪看？5个渠道"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国想看中文新闻？本文整理5个靠谱渠道：世界日报、纽约华人资讯网、文学城、万维读者网、OpenAA新闻板块，以及如何辨别微信群消息真假，附避坑提醒。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-huaren-xinwen-nalikan.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-huaren-xinwen-nalikan.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "美国华人新闻去哪看？5个渠道",
+  "description": "在美国想看中文新闻？本文整理5个靠谱渠道：世界日报、纽约华人资讯网、文学城、万维读者网、OpenAA新闻板块，以及如何辨别微信群消息真假，附避坑提醒。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-huaren-xinwen-nalikan",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>来美国后很多人发现：英文新闻看不懂，国内新闻APP有时差还老推送国内的事，美国本地发生的事反而不知道。看中文新闻，渠道选对很重要——有的是正规媒体，有的是自媒体，有的就是营销号。本文把在美华人最常用的6个中文新闻渠道一次讲清，帮你快速找到靠谱信源。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "世界日报：北美发行量最大的中文日报"
+    },
+    {
+      "t": "p",
+      "html": "<strong>世界日报</strong>（worldjournal.com）是北美华人社区最有影响力的中文日报之一，在纽约、洛杉矶、旧金山等华人聚居城市都有地方版。它的优势是<strong>本地新闻深</strong>：纽约法拉盛的社区新闻、华人被骗案例、移民政策解读，报道都比较及时。网站有免费内容，也有电子报订阅。习惯看报纸的长辈很多还订纸质版，报箱在华人超市门口很常见。需要注意的是，世界日报是繁体字为主，简体中文读者刚开始可能需要适应一下。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "地方华人资讯网：你所在城市的社区新闻"
+    },
+    {
+      "t": "p",
+      "html": "美国每个华人聚居的城市基本都有自己的华人资讯网，比如<strong>纽约华人资讯网</strong>（nychinaren.com）、芝加哥华人资讯网等。这类网站的特点是<strong>极度本地化</strong>：哪条街修路、哪个学区有新政策、本地中餐馆开业、社区活动通知，甚至还有效仿分类广告的租房、二手、招聘板块。对刚落地的新移民来说，先收藏自己城市的华人资讯网，比看全国性新闻实用得多。内容多为社区投稿和转载，重大消息建议再到官方渠道核实。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "文学城和万维：新闻聚合加论坛"
+    },
+    {
+      "t": "p",
+      "html": "<strong>文学城</strong>（wenxuecity.com）和<strong>万维读者网</strong>（news.creaders.net）是老牌华文新闻聚合站，把中文媒体的新闻抓到一起，分类展示。优点是<strong>信息量极大</strong>，一天刷一遍基本知道发生了什么；缺点是来源混杂，标题党不少，评论区戾气重。建议把它们当“新闻线索”用：看到感兴趣的，点进原链接看全文，重要消息去英文主流媒体或官网二次确认。文学城的论坛也是华人讨论美国大事的老阵地，适合看多方观点。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "OpenAA新闻板块：纽约华人本地资讯"
+    },
+    {
+      "t": "p",
+      "html": "<strong>OpenAA新闻板块</strong>（openaa.com/news）聚焦纽约华人关心的本地新闻：社区政策、移民动态、生活服务信息，中文编写、分类清晰。它的定位是<strong>实用型资讯</strong>，不追热点标题党，适合当作日常信息源之一。你可以把它和上面的渠道搭配使用：大事看世界日报和主流媒体，生活办事类信息来OpenAA查，效率最高。遇到不懂的政策名词，也可以对照着英文原文一起看。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "微信群和公众号：方便但要会辨真假"
+    },
+    {
+      "t": "p",
+      "html": "很多华人获取新闻靠微信群和公众号，速度确实快，但<strong>谣言重灾区</strong>也是这里。辨别方法有三条："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>看有没有原文链接</strong>：只说“据消息人士”却不给来源的，先打个问号",
+        "<strong>看发布时间</strong>：很多“突发”其实是几年前的旧闻翻炒",
+        "<strong>交叉验证</strong>：同一件事，世界日报、文学城、英文媒体都没报，只有小群在传，大概率是假的"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>.gov官方网站</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "世界日报看新闻要收费吗？",
+          "a": "网站大部分新闻免费，电子报和纸质版订阅收费。具体以官网公布的订阅方案为准。"
+        },
+        {
+          "q": "只看中文新闻够吗？",
+          "a": "日常生活够用，但涉及移民、税务、法律等重大事项，建议对照英文官方来源（如uscis.gov、irs.gov）核实，中文自媒体解读可能有偏差。"
+        },
+        {
+          "q": "微信群里的突发新闻能信吗？",
+          "a": "先别急着转。按正文里的三步验证：查来源、查时间、交叉验证。政策类消息以.gov官网为准。"
+        },
+        {
+          "q": "有没有中文新闻APP推荐？",
+          "a": "世界日报、文学城都有手机版和APP；也可以把nychinaren这类本地资讯网加到手机主屏幕，打开就是本地新闻。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.worldjournal.com",
+          "label": "世界日报"
+        },
+        {
+          "href": "https://www.nychinaren.com",
+          "label": "纽约华人资讯网"
+        },
+        {
+          "href": "https://www.wenxuecity.com",
+          "label": "文学城"
+        },
+        {
+          "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-huaren-xinwen-nalikan",
+          "label": "OpenAA新闻板块"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-yimin-zhengce-guanfang.html",
+        "label": "美国移民政策去哪看官方消息？"
+      },
+      {
+        "href": "news-niuyue-shequ.html",
+        "label": "纽约华人社区新闻在哪看？"
+      },
+      {
+        "href": "news-tianqi-yujing.html",
+        "label": "在美国天气预警去哪看最准？"
+      },
+      {
+        "href": "news-shuiwu-xinzheng.html",
+        "label": "美国税务新政华人去哪看解读？"
+      },
+      {
+        "href": "news-huaren-pianju-yujing.html",
+        "label": "华人社区最新骗局预警去哪看？"
+      },
+      {
+        "href": "news-xiaofei-tousu.html",
+        "label": "在美国消费被坑去哪投诉？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-fangjia-zoushi.html",
+        "label": "美国房价走势去哪看靠谱数据？"
+      },
+      {
+        "href": "news-huaren-zhinan.html",
+        "label": "在美华人新闻资讯全指南（2026版）"
+      }
+    ]
+  }
+}

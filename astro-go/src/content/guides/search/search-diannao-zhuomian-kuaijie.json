@@ -1,0 +1,166 @@
+{
+  "title": "电脑桌面创建网站快捷方式：Chrome/Edge/Safari教程｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "把常用网站放到电脑桌面，双击直达。Chrome/Edge 用“创建快捷方式”，Safari 拖地址栏图标，步骤全在这。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "电脑桌面创建网站快捷方式：Chrome/Edge/Safari教程"
+    },
+    {
+      "property": "og:description",
+      "content": "把常用网站放到电脑桌面，双击直达。Chrome/Edge 用“创建快捷方式”，Safari 拖地址栏图标，步骤全在这。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/search/search-diannao-zhuomian-kuaijie.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/search/search-diannao-zhuomian-kuaijie.html",
+  "category": {
+    "id": "search",
+    "label": "搜索与上网指南",
+    "section": "搜索技巧"
+  },
+  "tag": "🔍 搜索技巧",
+  "accent": "#1a73e8",
+  "heading": "电脑桌面创建网站快捷方式：Chrome/Edge/Safari教程",
+  "description": "把常用网站放到电脑桌面，双击直达。Chrome/Edge 用“创建快捷方式”，Safari 拖地址栏图标，步骤全在这。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "搜索与上网指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://go.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=search-guides&utm_content=search-diannao-zhuomian-kuaijie",
+    "ariaLabel": "打开 OpenAA 搜索入口",
+    "emoji": "🔍",
+    "title": "打开 OpenAA 搜索入口",
+    "sub": "Google / 百度 / Bing 一键切换，添加到桌面打开即搜"
+  },
+  "lead": "每天都要打开的网站，每次都得先开浏览器、再点收藏夹？其实可以把它<strong>“钉”到电脑桌面</strong>，双击图标直达。Windows 用 Chrome / Edge 的“创建快捷方式”，Mac 用 Safari 拖一下地址栏就行，半分钟搞定，连软件都不用装。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "Windows + Chrome：创建快捷方式"
+    },
+    {
+      "t": "p",
+      "html": "步骤固定：<strong>第一步</strong>，用 Chrome 打开要放桌面的网站；<strong>第二步</strong>，点右上角<strong>三个点菜单</strong> → <strong>“更多工具”</strong> → <strong>“创建快捷方式”</strong>；<strong>第三步</strong>，在弹窗里改个名字，想更像独立应用就勾选<strong>“在窗口中打开”</strong>；<strong>第四步</strong>，点“创建”，桌面出现带网站图标的快捷方式，双击直达。"
+    },
+    {
+      "t": "p",
+      "html": "“在窗口中打开”这个勾很值得打：勾上之后点开是<strong>独立窗口</strong>，没有浏览器地址栏和工具条，跟装了个桌面 App 似的，任务栏也是独立图标。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "Windows + Edge：操作几乎一样"
+    },
+    {
+      "t": "p",
+      "html": "Edge 和 Chrome 是同源浏览器，操作几乎一模一样：<strong>第一步</strong>，用 Edge 打开网站；<strong>第二步</strong>，点右上角三个点 → <strong>“更多工具”</strong> → <strong>“创建快捷方式”</strong>；<strong>第三步</strong>，改名确认，桌面生成图标。"
+    },
+    {
+      "t": "p",
+      "html": "用哪个浏览器顺手就用哪个，效果没区别。如果你主力是 Edge，直接在 Edge 里做，不用为了个快捷方式换浏览器。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "macOS + Safari：拖一下就行"
+    },
+    {
+      "t": "p",
+      "html": "Mac 用户更简单，连菜单都不用找：<strong>第一步</strong>，用 Safari 打开网站；<strong>第二步</strong>，把鼠标移到地址栏，<strong>按住地址栏左侧的小图标</strong>（网站 logo 或小地球图标）；<strong>第三步</strong>，直接<strong>拖到桌面空白处松手</strong>。桌面生成带网站图标的快捷方式，双击用默认浏览器打开。简单到不像个教程，但很多人真不知道。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "小技巧：让它更像一个“应用”"
+    },
+    {
+      "t": "p",
+      "html": "三招提升体验：<strong>一是勾“在窗口中打开”</strong>（Chrome / Edge），独立窗口、无地址栏，最像原生应用；<strong>二是名字改短</strong>，“搜索”两个字比网站全称在桌面上好认；<strong>三是放顺手的位置</strong>，每天用的拖到桌面左上角或固定到任务栏。"
+    },
+    {
+      "t": "p",
+      "html": "举个例子：把 <a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-diannao-zhuomian-kuaijie\" target=\"_blank\" rel=\"noopener\">OpenAA 搜索入口</a>放桌面，想搜东西双击即达，一个框里能切换 Google、百度、Bing 和 AI 搜索。<a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-diannao-zhuomian-kuaijie\" target=\"_blank\" rel=\"noopener\">打开 OpenAA 试试</a>，顺手就按上面步骤钉到桌面。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "快捷方式删不掉怎么办？",
+          "a": "它就是个普通快捷方式，在桌面上右键 → 删除即可。删掉不影响浏览器里的书签，想用随时重建。"
+        },
+        {
+          "q": "“在窗口中打开”和普通快捷方式有什么区别？",
+          "a": "勾上“在窗口中打开”，点开是独立窗口、没有地址栏，像个桌面 App；不勾则是在浏览器新标签页里打开。搜索、工具这类入口型网站建议勾上。"
+        },
+        {
+          "q": "Mac 用 Chrome 怎么操作？",
+          "a": "和 Windows 版 Chrome 完全一样：右上角三个点 → 更多工具 → 创建快捷方式。Safari 的拖拽法是 Safari 独有的。"
+        },
+        {
+          "q": "快捷方式图标显示不正常？",
+          "a": "删掉重建一个即可。如果重建还是异常，检查网址是否输对、网络是否正常，图标是联网加载的。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔍 搜索技巧更多指南",
+    "links": [
+      {
+        "href": "search-iphone-tianjia-zhumian.html",
+        "label": "iPhone如何把网站添加到主屏幕？三步变成App"
+      },
+      {
+        "href": "search-anzhuo-fangdao-zhuomian.html",
+        "label": "安卓手机把网站放到桌面：一键添加教程"
+      }
+    ]
+  }
+}

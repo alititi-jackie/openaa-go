@@ -1,0 +1,183 @@
+{
+  "title": "OpenAA 网站导航：生活服务、招聘、新闻与会员入口｜OpenAA 生活指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "theme-color",
+      "content": "#ffffff"
+    },
+    {
+      "name": "description",
+      "content": "按使用场景整理 OpenAA 官方网站与服务入口，帮助用户快速找到招聘、房屋、二手市场、生活指南以及 App、会员、新闻等相关域名。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "OpenAA 网站导航：生活服务、招聘、新闻与会员入口"
+    },
+    {
+      "property": "og:description",
+      "content": "按使用场景整理 OpenAA 官方网站与服务入口，帮助用户快速找到招聘、房屋、二手市场、生活指南以及 App、会员、新闻等相关域名。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/openaa/openaa-site-navigation.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/openaa/openaa-site-navigation.html",
+  "category": {
+    "id": "openaa",
+    "label": "OpenAA 品牌专题",
+    "section": "OpenAA 品牌指南"
+  },
+  "tag": "网站导航 · 服务入口",
+  "accent": "#1a73e8",
+  "heading": "OpenAA 网站导航：找到你需要的服务",
+  "description": "按使用场景整理 OpenAA 官方网站与服务入口，帮助用户快速找到招聘、房屋、二手市场、生活指南以及 App、会员、新闻等相关域名。",
+  "publishedAt": "2026-10-17",
+  "updatedAt": "2026-10-17",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "OpenAA 品牌专题",
+      "current": true
+    }
+  ],
+  "lead": "<p>OpenAA 相关域名和服务入口较多时，可以先按使用目的选择：需要综合服务就从主网站进入，需要查找指南和网站目录则使用 OpenAA Go 导航。</p>",
+  "blocks": [
+    {
+      "t": "toc",
+      "title": "本文目录"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "常用 OpenAA 服务入口"
+    },
+    {
+      "t": "table",
+      "html": "<table><thead><tr><th>使用目的</th><th>入口</th><th>可以查找什么</th></tr></thead><tbody><tr><td>综合生活服务</td><td><a href=\"https://openaa.com/\">OpenAA.com</a></td><td>平台首页与主要服务板块</td></tr><tr><td>找工作 / 招聘</td><td><a href=\"https://openaa.com/jobs\">招聘板块</a> · <a href=\"https://openaa.work/\">OpenAA.work</a></td><td>工作与招聘相关信息</td></tr><tr><td>租房 / 房屋</td><td><a href=\"https://openaa.com/housing\">房屋板块</a></td><td>房屋及租住相关信息</td></tr><tr><td>二手买卖</td><td><a href=\"https://openaa.com/marketplace\">二手市场</a></td><td>二手物品和闲置信息</td></tr><tr><td>生活指南与网站导航</td><td><a href=\"https://go.openaa.com/\">OpenAA Go</a> · <a href=\"https://go.openaa.com/guides/\">生活指南</a></td><td>实用教程、网站目录与服务入口</td></tr><tr><td>App / 手机访问</td><td><a href=\"https://openaa.app/\">OpenAA.app</a></td><td>App 相关及手机访问入口</td></tr><tr><td>会员相关</td><td><a href=\"https://openaa.vip/\">OpenAA.vip</a></td><td>会员相关入口</td></tr><tr><td>新闻资讯</td><td><a href=\"https://openaa.news/\">OpenAA.news</a></td><td>新闻与资讯相关入口</td></tr></tbody></table>"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "如何选择正确的入口？"
+    },
+    {
+      "t": "p",
+      "html": "如果你要查找某一项具体生活服务，先从 OpenAA.com 的对应板块进入通常最直接。如果你要了解如何办理某件事、寻找网站或查看教程，可以使用 OpenAA Go 的生活指南。若你通过搜索结果打开了某个域名，请先核对地址栏中的域名和页面内容。"
+    },
+    {
+      "t": "p",
+      "html": "OpenAA 的 openaa.cn、openaa.us、openaa.app、openaa.vip、openaa.news、openaa.work、openaa.top 等域名均属于 OpenAA 品牌。不同域名当前展示的具体功能以实际页面为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "常见使用场景"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "找工作：进入招聘板块，查看职位信息及发布规则。",
+        "找房：进入房屋板块，按实际页面提供的条件浏览房源。",
+        "买卖二手：进入二手市场，交易前核对物品、价格与对方信息。",
+        "学习生活办事流程：在生活指南中查找 DMV、证件和日常生活相关内容。",
+        "寻找相关网站：从 OpenAA Go 导航进入对应服务或专题页面。"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "建议收藏的两个入口"
+    },
+    {
+      "t": "p",
+      "html": "<strong><a href=\"https://openaa.com/\">OpenAA.com</a></strong>：主网站，适合直接使用主要生活服务。"
+    },
+    {
+      "t": "p",
+      "html": "<strong><a href=\"https://go.openaa.com/\">OpenAA Go</a></strong>：网站导航和生活指南入口，适合不确定该去哪个页面时使用。"
+    },
+    {
+      "t": "faq",
+      "id": "faq",
+      "items": [
+        {
+          "q": "OpenAA 的导航入口是哪个？",
+          "a": "OpenAA Go（https://go.openaa.com/）是网站导航与生活指南入口。"
+        },
+        {
+          "q": "OpenAA.work 和招聘板块有什么关系？",
+          "a": "OpenAA.work 是 OpenAA 的工作与招聘相关域名入口；招聘板块也可从 OpenAA.com/jobs 进入。具体内容以页面实际显示为准。"
+        },
+        {
+          "q": "怎样找到 OpenAA 的新闻或会员入口？",
+          "a": "可以分别访问 openaa.news 和 openaa.vip，查看对应页面当前提供的功能。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "plain": "域名及功能说明以各官方网站当前页面为准。"
+    }
+  ],
+  "related": {
+    "heading": "继续了解 OpenAA",
+    "links": [
+      {
+        "href": "./openaa-official-domains.html",
+        "label": "官方域名大全"
+      },
+      {
+        "href": "./what-is-openaa.html",
+        "label": "OpenAA 是什么"
+      },
+      {
+        "href": "./openaa-app-guide.html",
+        "label": "App 与手机使用"
+      },
+      {
+        "href": "./openaa-site-navigation.html",
+        "label": "网站导航"
+      },
+      {
+        "href": "./openaa-brand-and-services.html",
+        "label": "品牌与服务介绍"
+      }
+    ]
+  }
+}

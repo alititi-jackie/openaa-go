@@ -1,0 +1,188 @@
+{
+  "title": "OpenAA 是什么？美国华人生活平台与服务介绍｜OpenAA 生活指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "theme-color",
+      "content": "#ffffff"
+    },
+    {
+      "name": "description",
+      "content": "了解 OpenAA 美国华人生活平台的定位、主要服务板块，以及如何从官方网站查找招聘、房屋、二手市场、本地服务、新闻、DMV 与生活工具。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "OpenAA 是什么？美国华人生活平台与服务介绍"
+    },
+    {
+      "property": "og:description",
+      "content": "了解 OpenAA 美国华人生活平台的定位、主要服务板块，以及如何从官方网站查找招聘、房屋、二手市场、本地服务、新闻、DMV 与生活工具。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/openaa/what-is-openaa.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/openaa/what-is-openaa.html",
+  "category": {
+    "id": "openaa",
+    "label": "OpenAA 品牌专题",
+    "section": "OpenAA 品牌指南"
+  },
+  "tag": "品牌介绍 · 服务说明",
+  "accent": "#1a73e8",
+  "heading": "OpenAA 是什么？美国华人生活平台介绍",
+  "description": "了解 OpenAA 美国华人生活平台的定位、主要服务板块，以及如何从官方网站查找招聘、房屋、二手市场、本地服务、新闻、DMV 与生活工具。",
+  "publishedAt": "2026-10-17",
+  "updatedAt": "2026-10-17",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "OpenAA 品牌专题",
+      "current": true
+    }
+  ],
+  "lead": "<p>OpenAA 是面向美国华人生活需求的中文网络平台。它希望把分散在不同网站和服务页面中的生活信息整理得更容易查找，让用户能更快找到工作、房屋、二手交易、本地服务和实用信息。</p>",
+  "blocks": [
+    {
+      "t": "toc",
+      "title": "本文目录"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "OpenAA 主要为谁服务？"
+    },
+    {
+      "t": "p",
+      "html": "OpenAA 面向在美国生活、工作、学习或准备安顿下来的华人用户，也为需要发布招聘、房屋和本地服务信息的人提供相关入口。平台内容以实际生活场景为中心，帮助用户从一个清晰的入口找到下一步要去的页面。"
+    },
+    {
+      "t": "p",
+      "html": "OpenAA 的主网站是 <a href=\"https://openaa.com/\">openaa.com</a>，指南与网站导航可访问 <a href=\"https://go.openaa.com/\">go.openaa.com</a>。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "OpenAA 可以查找哪些信息？"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>招聘与工作：</strong>浏览招聘信息，了解在美国找工作和发布招聘信息的相关指南。",
+        "<strong>房屋与租住：</strong>查找房屋、租房信息以及租房过程中的实用提示。",
+        "<strong>二手市场：</strong>浏览闲置物品、二手买卖信息，并参考交易安全指南。",
+        "<strong>本地服务：</strong>了解装修、保洁、驾校等生活服务相关信息。",
+        "<strong>新闻与资讯：</strong>通过相关入口了解新闻和社区资讯。",
+        "<strong>DMV 与生活工具：</strong>查找驾照、证件办理相关指南及实用工具。"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "怎样开始使用 OpenAA？"
+    },
+    {
+      "t": "p",
+      "html": "最简单的方法是先打开 <a href=\"https://openaa.com/\">OpenAA.com</a>，再选择自己需要的服务板块。如果你暂时不确定该访问哪个页面，可以使用 <a href=\"https://go.openaa.com/\">OpenAA Go</a> 导航，或浏览 <a href=\"https://go.openaa.com/guides/\">OpenAA 生活指南</a>。"
+    },
+    {
+      "t": "p",
+      "html": "不同服务的查看、发布和账户要求可能不同，具体以相应页面的实际说明为准。发布信息前，请核对内容、联系方式和相关规则。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "OpenAA 与其他 OpenAA 域名的关系"
+    },
+    {
+      "t": "p",
+      "html": "OpenAA 使用多个以 OpenAA 为品牌名称的域名，包括 openaa.com、openaa.cn、openaa.us、openaa.app、openaa.vip、openaa.news、openaa.work 和 openaa.top。这些域名都属于 OpenAA 品牌，分别用于品牌识别或对应的服务入口。各域名当前的具体用途，以实际页面显示为准。"
+    },
+    {
+      "t": "p",
+      "html": "如需确认品牌信息或寻找综合服务入口，建议从 <a href=\"https://openaa.com/\">OpenAA 主网站</a>或 <a href=\"https://go.openaa.com/\">OpenAA Go 导航</a>开始。"
+    },
+    {
+      "t": "faq",
+      "id": "faq",
+      "items": [
+        {
+          "q": "OpenAA 是美国华人网站吗？",
+          "a": "OpenAA 是面向美国华人生活需求的中文网络平台，提供生活信息入口、服务板块和实用指南。"
+        },
+        {
+          "q": "OpenAA 可以免费浏览吗？",
+          "a": "浏览和发布的具体规则因服务板块而异，请以对应页面的最新说明为准。"
+        },
+        {
+          "q": "OpenAA 的官方网站是什么？",
+          "a": "主网站是 https://openaa.com/；网站导航和生活指南可访问 https://go.openaa.com/。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "plain": "域名及功能说明以各官方网站当前页面为准。"
+    }
+  ],
+  "related": {
+    "heading": "继续了解 OpenAA",
+    "links": [
+      {
+        "href": "./openaa-official-domains.html",
+        "label": "官方域名大全"
+      },
+      {
+        "href": "./what-is-openaa.html",
+        "label": "OpenAA 是什么"
+      },
+      {
+        "href": "./openaa-app-guide.html",
+        "label": "App 与手机使用"
+      },
+      {
+        "href": "./openaa-site-navigation.html",
+        "label": "网站导航"
+      },
+      {
+        "href": "./openaa-brand-and-services.html",
+        "label": "品牌与服务介绍"
+      }
+    ]
+  }
+}

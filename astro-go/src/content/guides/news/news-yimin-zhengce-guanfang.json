@@ -1,0 +1,221 @@
+{
+  "title": "美国移民政策去哪看官方消息？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "移民政策微信群天天“重磅”，一半是谣言。本文教你认准3个官方渠道：USCIS官网、联邦公报、国务院签证官网，并附微信群谣言辨别方法。附微信群谣言四步辨别法，帮你避开假消息。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国移民政策去哪看官方消息？"
+    },
+    {
+      "property": "og:description",
+      "content": "移民政策微信群天天“重磅”，一半是谣言。本文教你认准3个官方渠道：USCIS官网、联邦公报、国务院签证官网，并附微信群谣言辨别方法。附微信群谣言四步辨别法，帮你避开假消息。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-yimin-zhengce-guanfang.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-yimin-zhengce-guanfang.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "美国移民政策去哪看官方消息？",
+  "description": "移民政策微信群天天“重磅”，一半是谣言。本文教你认准3个官方渠道：USCIS官网、联邦公报、国务院签证官网，并附微信群谣言辨别方法。附微信群谣言四步辨别法，帮你避开假消息。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-yimin-zhengce-guanfang",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>在美华人最焦虑的消息就是移民政策：H-1B、绿卡排期、OPT、入籍，哪一项变了都牵动全家。但微信群里的“内部消息”十有八九是夸大或旧闻，跟着谣言做决定可能误大事。记住一个原则：<strong>政策只认.gov官方网站</strong>。本文把三个必收藏的官方渠道讲清楚。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "USCIS官网：移民政策第一手来源"
+    },
+    {
+      "t": "p",
+      "html": "<strong>美国公民及移民服务局官网</strong>（uscis.gov）是所有移民政策变化的首发地：政策备忘录、表格更新、审理进度、新闻稿都在这里发布。建议收藏它的<strong>News</strong>和<strong>Policy Manual</strong>栏目，重大变化USCIS会先发新闻稿再更新政策手册。网站主要是英文，但有部分中文指引页面。查自己案件进度用Case Status在线工具，排期查国务院的签证公告牌。凡是微信群说“USCIS出新规了”却不给uscis.gov链接的，先别信。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "联邦公报：法规原文在这里"
+    },
+    {
+      "t": "p",
+      "html": "美国所有联邦法规的提案和最终版本，都必须登在<strong>联邦公报</strong>（federalregister.gov）上。这是法律效力的源头：某项移民新规到底怎么写的、什么时候生效、公众评议期到哪天，原文都在这里。虽然全是英文法律文本，读起来费劲，但关键信息（生效日期、适用人群）可以对照着看。华人律所的公众号解读，通常就是翻译这里的内容——你可以直接看原文，避免被二手解读带偏。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "国务院官网：签证和排期专用"
+    },
+    {
+      "t": "p",
+      "html": "<strong>美国国务院官网</strong>（travel.state.gov）负责签证事务：每月<strong>签证公告牌</strong>（Visa Bulletin）公布各类移民排期，这是查排期唯一官方口径；使领馆的签证预约、政策通知也在这里发。需要特别提醒：排期表要看懂“表A”和“表B”的区别，很多人把两者搞混，白白焦虑。USCIS每月会公布当月该用哪张表递交I-485，以uscis.gov的说明为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "微信群谣言四步辨别法"
+    },
+    {
+      "t": "p",
+      "html": "看到群里转发的“重磅政策”，按这四步验证："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>第一步看链接</strong>：有没有uscis.gov、federalregister.gov或travel.state.gov的原文链接？没有就先存疑",
+        "<strong>第二步看日期</strong>：很多是把几年前的旧闻改个日期重发，注意核对原文发布时间",
+        "<strong>第三步看措辞</strong>：官方文件用词严谨，“所有人必须立即离境”这种绝对化表述基本是自媒体编的",
+        "<strong>第四步交叉验证</strong>：去上述三个官网搜关键词，搜不到就是假的"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>真正的政策变化，官网一定有；官网没有的，都是谣言</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "重大决定前先问移民律师"
+    },
+    {
+      "t": "p",
+      "html": "官网能告诉你政策是什么，但不能告诉你政策对<strong>你个人</strong>意味着什么。涉及身份转换、出境、申请策略等重大决定，务必咨询有执照的移民律师，而不是听微信群“过来人”的经验——每个人的案件情况不同，别人的经验可能是错的。找律师时查一下对方是否有州律师执照，警惕“咨询费超低、包过”的中介。美国移民律师协会（aila.org）官网可查询会员律师。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "USCIS官网有中文版吗？",
+          "a": "有少量中文指引页面，但政策文件、表格说明以英文为准。关键内容建议找律师或可信的中文解读对照着看。"
+        },
+        {
+          "q": "移民排期去哪查最准？",
+          "a": "国务院官网travel.state.gov每月发布的签证公告牌（Visa Bulletin）是唯一官方口径，再对照USCIS当月说明看用表A还是表B。"
+        },
+        {
+          "q": "微信群说的“内部消息”能信吗？",
+          "a": "不能。USCIS没有“内部消息”渠道，所有政策都公开发布。以官网为准是铁律。"
+        },
+        {
+          "q": "政策变化后多久生效？",
+          "a": "以联邦公报或USCIS公告写的生效日期为准，有的有缓冲期，有的立即生效。不要轻信自媒体的倒计时。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.uscis.gov",
+          "label": "美国公民及移民服务局 USCIS"
+        },
+        {
+          "href": "https://www.federalregister.gov",
+          "label": "联邦公报 Federal Register"
+        },
+        {
+          "href": "https://travel.state.gov",
+          "label": "美国国务院签证官网"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻去哪看？5个渠道"
+      },
+      {
+        "href": "news-niuyue-shequ.html",
+        "label": "纽约华人社区新闻在哪看？"
+      },
+      {
+        "href": "news-tianqi-yujing.html",
+        "label": "在美国天气预警去哪看最准？"
+      },
+      {
+        "href": "news-shuiwu-xinzheng.html",
+        "label": "美国税务新政华人去哪看解读？"
+      },
+      {
+        "href": "news-huaren-pianju-yujing.html",
+        "label": "华人社区最新骗局预警去哪看？"
+      },
+      {
+        "href": "news-xiaofei-tousu.html",
+        "label": "在美国消费被坑去哪投诉？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-fangjia-zoushi.html",
+        "label": "美国房价走势去哪看靠谱数据？"
+      },
+      {
+        "href": "news-huaren-zhinan.html",
+        "label": "在美华人新闻资讯全指南（2026版）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "title": "美国华人购物网站有哪些？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国想买中国零食、调料、生鲜去哪？本文盘点华人最常用的购物网站：Weee!、亚米网、饭团外卖，附满减门槛、配送范围和新人优惠，买菜囤货一篇搞定。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国华人购物网站有哪些？"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国想买中国零食、调料、生鲜去哪？本文盘点华人最常用的购物网站：Weee!、亚米网、饭团外卖，附满减门槛、配送范围和新人优惠，买菜囤货一篇搞定。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-huaren-gouwu.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-huaren-gouwu.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "美国华人购物网站有哪些？",
+  "description": "在美国想买中国零食、调料、生鲜去哪？本文盘点华人最常用的购物网站：Weee!、亚米网、饭团外卖，附满减门槛、配送范围和新人优惠，买菜囤货一篇搞定。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-huaren-gouwu",
+    "ariaLabel": "进入美国华人常用网站导航",
+    "emoji": "🧭",
+    "title": "美国华人常用网站导航",
+    "sub": "点击即可进入查看OpenAA导航信息"
+  },
+  "lead": "在美国的华人胃，靠美国超市是喂不饱的：老干妈、火锅底料、新鲜韭菜，这些都要去华人渠道买。好在现在华人电商很发达，手机下单、次日送到家。本文把华人用得最多的几个购物网站盘一遍：卖什么、多少钱免运费、新人有啥优惠。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "Weee!：北美最大华人生鲜网超"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Weee!（sayweee.com）</strong>是北美最大的线上华人超市，蔬菜水果、肉类海鲜、调料零食全都有，很多在本地华超都难找的 regional 小吃它也有。<strong>大部分地区满35美元免运费，最快次日送达</strong>，App下单、送货上门，不用开车去华超抢菜了。"
+    },
+    {
+      "t": "p",
+      "html": "新人福利常年有：<strong>注册一般能领20美元左右的新人红包</strong>（分两单用），多看看App里的秒杀和周三特价。华人家庭每周买一次菜，一个月能比去实体华超省下不少油钱和时间。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "亚米网、饭团：零食美妆和外卖"
+    },
+    {
+      "t": "p",
+      "html": "<strong>亚米网（Yamibuy）</strong>主打零食、美妆、日韩进口货，螺蛳粉、卫龙、花西子这些网红款上新快，经常有满减活动，囤零食党的最爱。<strong>饭团（Fantuan）</strong>是北美最大的华人外卖平台，中餐馆覆盖比DoorDash、Uber Eats更全，华人区深夜想吃烧烤、小龙虾就靠它。"
+    },
+    {
+      "t": "p",
+      "html": "这三家App都建议装上：<strong>Weee!管买菜、亚米管零食、饭团管外卖</strong>，分工明确。促销节点（春节、中秋、黑五）三家都会放券，提前加购物车等大促再下单最划算。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "线下华超和通用电商"
+    },
+    {
+      "t": "p",
+      "html": "线上再方便，<strong>大华99、H Mart、亚超</strong>这类实体华人超市还是要去：现场挑海鲜、买活鱼、称散装调料是线上替代不了的，而且周末常有特价。大华99在东西海岸分店最多，H Mart韩国货更全。"
+    },
+    {
+      "t": "p",
+      "html": "日用品家电走<strong>Amazon、Target、Walmart</strong>，大包装囤货去<strong>Costco</strong>（会员制，量大便宜，适合一家人）。记住一个原则：<strong>中国胃走华人渠道，日用品走美国电商</strong>，两边比价着买，一个月伙食费能差出几百美元。"
+    },
+    {
+      "t": "p",
+      "html": "付款小贴士：这几家基本都支持美国信用卡，部分支持支付宝微信；Weee!和亚米经常有新人红包和邀请返现，拉家人一起下单更划算。另外记得看<strong>配送时间段</strong>：生鲜一般要选送货上门的时间窗，家里没人时可以备注放门口，美国治安好的社区丢件概率很低。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "Weee!满多少免运费？",
+          "a": "Weee!大部分地区满35美元免运费，次日送达；具体以你邮编下单页显示为准，偏远地区可能门槛更高或不支持。"
+        },
+        {
+          "q": "Weee!和亚米网哪个更好？",
+          "a": "Weee!品类最全（生鲜+零食+日用），亚米网强在零食美妆和日韩货。买菜做饭用Weee!，囤零食美妆可以比价亚米网。"
+        },
+        {
+          "q": "在国内能帮美国的家人下单吗？",
+          "a": "可以，两个平台都支持国际信用卡，部分支持支付宝微信。下单时收货地址填美国地址即可。"
+        },
+        {
+          "q": "小城市能用这些华人购物网站吗？",
+          "a": "Weee!、亚米都有“免税州仓库”概念的自提点或合作点，大城市华人区最方便，具体覆盖以App内邮编查询为准。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.youtube.com/watch?v=CYm8Vwwc5mY",
+          "label": "Weee! 华人生鲜网购分享"
+        },
+        {
+          "href": "http://discover.snrtv.com/discover_world/a/2024/07/11/22688942.html",
+          "label": "北美亚裔 online grocery 发展报道"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🧭 导航板块更多指南",
+    "links": [
+      {
+        "href": "navigation-yinhang-kaihu.html",
+        "label": "在美国银行开户要带什么？2026教程"
+      },
+      {
+        "href": "navigation-kuaidi-zhuanyun.html",
+        "label": "美国转运公司怎么选？海淘转运教程"
+      },
+      {
+        "href": "navigation-changyong-wangzhan.html",
+        "label": "在美华人常用网站大全（分类整理）"
+      },
+      {
+        "href": "navigation-shouji-ka.html",
+        "label": "在美国办手机卡选哪家？华人对比"
+      },
+      {
+        "href": "navigation-jipiao-pianyi.html",
+        "label": "中美机票怎么买便宜？3个技巧"
+      },
+      {
+        "href": "navigation-ditu-app.html",
+        "label": "在美国导航用哪个APP最好？"
+      },
+      {
+        "href": "navigation-kanbing-guahao.html",
+        "label": "在美国看病怎么挂号？流程"
+      },
+      {
+        "href": "navigation-zhengfu-wangzhan.html",
+        "label": "美国政府常用网站：报税/社安/DMV"
+      },
+      {
+        "href": "navigation-huaren-zhinan.html",
+        "label": "在美华人网站导航全指南（2026版）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "title": "纽约华人社区新闻在哪看？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "住纽约，想知道法拉盛、布鲁克林、日落公园发生了什么？本文整理纽约华人社区新闻的5个渠道：世界日报地方版、纽约华人资讯网、OpenAA新闻、市政府中文服务。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约华人社区新闻在哪看？"
+    },
+    {
+      "property": "og:description",
+      "content": "住纽约，想知道法拉盛、布鲁克林、日落公园发生了什么？本文整理纽约华人社区新闻的5个渠道：世界日报地方版、纽约华人资讯网、OpenAA新闻、市政府中文服务。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-niuyue-shequ.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-niuyue-shequ.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "纽约华人社区新闻在哪看？",
+  "description": "住纽约，想知道法拉盛、布鲁克林、日落公园发生了什么？本文整理纽约华人社区新闻的5个渠道：世界日报地方版、纽约华人资讯网、OpenAA新闻、市政府中文服务。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-niuyue-shequ",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>纽约是美国华人最集中的城市，法拉盛、曼哈顿华埠、布鲁克林八大道、日落公园，每个社区都有自己的事：地铁改道、学区政策、社区活动、治安提醒。全国性新闻不会报这些，你得有专门的社区新闻渠道。本文整理5个纽约华人最常用的社区新闻来源。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "世界日报纽约地方版"
+    },
+    {
+      "t": "p",
+      "html": "<strong>世界日报</strong>（worldjournal.com）在纽约有专门的地方新闻版面，覆盖大纽约地区的华人社区：市议会涉华政策、华人商会活动、社区案件、法拉盛和布鲁克林的民生新闻。它的记者常年跑华人社区，消息比英文媒体更贴近华人视角。建议每天扫一眼地方版标题，遇到与自己相关的（如所在学区、所在社区）再点进去细读。纸质版在华人超市、餐馆门口免费取阅点很常见。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "纽约华人资讯网"
+    },
+    {
+      "t": "p",
+      "html": "<strong>纽约华人资讯网</strong>（nychinaren.com）是纽约华人最活跃的本地门户之一：新闻、论坛、租房、二手、美食全都有。它的<strong>新闻板块</strong>更新快，经常第一时间转社区里发生的事；<strong>论坛</strong>则是看本地人真实讨论的地方——哪个区治安变差、哪家店跑路，论坛里往往比新闻更快。但论坛内容是网友发言，真实性要自己判断，重要消息以正规媒体报道为准。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "OpenAA新闻板块"
+    },
+    {
+      "t": "p",
+      "html": "<strong>OpenAA新闻板块</strong>（openaa.com/news）聚焦纽约华人关心的本地资讯：社区政策解读、生活服务信息、实用办事指南。与论坛不同，这里的内容经过整理，信息密度高、广告少，适合当作<strong>日常信息源</strong>固定浏览，遇到社区大事不会错过。建议和上面的社区网站搭配使用：突发看资讯网和论坛，系统性了解看OpenAA。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "纽约市政府中文服务"
+    },
+    {
+      "t": "p",
+      "html": "很多人不知道，<strong>纽约市政府官网</strong>（nyc.gov）有完整的中文版：311市政服务、公立学校、房屋局、选举投票信息都有中文页面。社区层面的官方通知——比如你家那条街要施工、地铁站改造、免费疫苗点——最准的来源其实是市政府。nyc.gov可以按邮编查社区委员会（Community Board）的会议议程，关心社区事务的华人值得定期看看。语言不通不是障碍，中文页面覆盖了主要服务。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "社区微信群和公众号"
+    },
+    {
+      "t": "p",
+      "html": "法拉盛妈妈群、八大道吃喝群、留学生群……纽约华人社区的微信群是信息流转最快的地方：停水停电、警察临检、哪里有免费食物，群里 often 比新闻快半天。但同样要警惕谣言，<strong>涉及政策、案件的消息先看有没有媒体链接</strong>。加群渠道：华人超市布告栏、教会和同乡会、朋友拉群。公众号方面，认准有固定采编、注明来源的大号，营销号的“震惊体”标题可以直接无视。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "纽约华人社区新闻哪个更新最快？",
+          "a": "突发类消息通常是社区微信群和nychinaren论坛最快，但准确性要打折；想确认去看世界日报地方版或英文主流媒体。"
+        },
+        {
+          "q": "市政府的中文服务去哪找？",
+          "a": "nyc.gov 右上角可切换中文，311、教育局、房屋局等主要服务都有中文页面和中文电话服务。"
+        },
+        {
+          "q": "怎么知道我所在社区的官方通知？",
+          "a": "上 nyc.gov 按邮编查你所属的 Community Board，会议议程和社区通知都在上面公开。"
+        },
+        {
+          "q": "社区微信群怎么加？",
+          "a": "华人超市布告栏、同乡会、教会、朋友介绍是最常见的渠道。进群后先观察一段时间，判断信息质量再决定留不留。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.worldjournal.com",
+          "label": "世界日报"
+        },
+        {
+          "href": "https://www.nychinaren.com",
+          "label": "纽约华人资讯网"
+        },
+        {
+          "href": "https://www.nyc.gov",
+          "label": "纽约市政府官网"
+        },
+        {
+          "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-niuyue-shequ",
+          "label": "OpenAA新闻板块"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻去哪看？5个渠道"
+      },
+      {
+        "href": "news-yimin-zhengce-guanfang.html",
+        "label": "美国移民政策去哪看官方消息？"
+      },
+      {
+        "href": "news-tianqi-yujing.html",
+        "label": "在美国天气预警去哪看最准？"
+      },
+      {
+        "href": "news-shuiwu-xinzheng.html",
+        "label": "美国税务新政华人去哪看解读？"
+      },
+      {
+        "href": "news-huaren-pianju-yujing.html",
+        "label": "华人社区最新骗局预警去哪看？"
+      },
+      {
+        "href": "news-xiaofei-tousu.html",
+        "label": "在美国消费被坑去哪投诉？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-fangjia-zoushi.html",
+        "label": "美国房价走势去哪看靠谱数据？"
+      },
+      {
+        "href": "news-huaren-zhinan.html",
+        "label": "在美华人新闻资讯全指南（2026版）"
+      }
+    ]
+  }
+}

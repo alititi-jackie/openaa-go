@@ -1,0 +1,191 @@
+{
+  "title": "文件翻译公证去哪办？流程详解｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "移民、入学、考驾照经常要交翻译公证件。本文讲USCIS对翻译件的要求、翻译认证和公证的区别、纽约州公证人怎么找，以及流程费用。公证的区别、纽约州公证人怎么找，以及全流程和费用区间。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "文件翻译公证去哪办？流程详解"
+    },
+    {
+      "property": "og:description",
+      "content": "移民、入学、考驾照经常要交翻译公证件。本文讲USCIS对翻译件的要求、翻译认证和公证的区别、纽约州公证人怎么找，以及流程费用。公证的区别、纽约州公证人怎么找，以及全流程和费用区间。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/services/services-fanyi-gongzheng.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/services/services-fanyi-gongzheng.html",
+  "category": {
+    "id": "services",
+    "label": "本地服务指南",
+    "section": "纽约本地服务"
+  },
+  "tag": "🔧 本地服务",
+  "accent": "#d97706",
+  "heading": "文件翻译公证去哪办？流程详解",
+  "description": "移民、入学、考驾照经常要交翻译公证件。本文讲USCIS对翻译件的要求、翻译认证和公证的区别、纽约州公证人怎么找，以及流程费用。公证的区别、纽约州公证人怎么找，以及全流程和费用区间。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "本地服务指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/services?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=services-fanyi-gongzheng",
+    "ariaLabel": "进入纽约本地服务",
+    "emoji": "🔧",
+    "title": "纽约本地服务",
+    "sub": "点击即可进入查看OpenAA本地服务信息"
+  },
+  "lead": "办绿卡要交出生公证，孩子入学要交成绩单翻译，考驾照要交中国驾照翻译件……“翻译公证”四个字，华人办事绕不开。但翻译认证和公证是两回事，很多人花冤枉钱。这篇把USCIS的要求、两者区别、去哪办、多少钱一次讲清。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "USCIS对翻译件的硬性要求"
+    },
+    {
+      "t": "p",
+      "html": "向移民局递交的非英文文件，必须附<strong>完整英文翻译+翻译认证声明（certification）</strong>。声明里要写：译者具备翻译能力、译文完整准确，并署名、写日期。这是USCIS的明文规定，缺了会被要求补件（RFE）。注意：<strong>认证声明不需要公证</strong>，译者本人签字即可；申请人自己不能给自己翻译，找第三方翻译。要求虽不高，但格式要对，移民局官网上有说明。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "翻译认证 vs 公证：别搞混"
+    },
+    {
+      "t": "p",
+      "html": "<strong>翻译认证（certified translation）</strong>：翻译公司或译者出的译文+认证声明，用于移民局、学校、DMV等，证明“翻得对”。<strong>公证（notarization）</strong>：公证人见证签字真实，证明“签的是本人”，不审核内容对错。两者经常一起做（“翻译公证件”），但法律效力不同：移民局要的是前者；国内寄来的公证书是另一套体系。在美国，<strong>公证人（notary public）不是律师</strong>，不能提供法律建议，别被忽悠。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "去哪办：4个渠道"
+    },
+    {
+      "t": "p",
+      "html": "一是<strong>华人翻译公证行</strong>：法拉盛、华埠到处都是，出生公证、驾照翻译立等可取，中文沟通最省事。二是<strong>UPS Store等连锁店</strong>：很多门店有驻店公证人，适合单纯需要公证签字的。三是<strong>网上公证（RON）</strong>：纽约州允许远程视频公证，适合人不在本地的。四是<strong>银行</strong>：不少银行给本行客户提供免费公证服务，去之前先打电话确认。纽约州公证人由州务卿办公室（Department of State）授权，可上 dos.ny.gov 查验。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "流程、时间和费用"
+    },
+    {
+      "t": "p",
+      "html": "以最常见的<strong>出生公证/驾照翻译</strong>为例：带上原件（或清晰扫描件）→ 说明用途（移民/DMV/入学，不同用途格式略有差异）→ 付费 → 当天或1-3天取件。费用参考：<strong>普通文件翻译认证约30-80美元/份，纽约州公证人法定收费为每次2美元</strong>（上门、加急、远程公证可能另收费）。以上是2026年左右的市场区间，具体以各商家报价为准。提醒：凡是漫天要价、声称“没有公证办不成移民”的，先换一家问问价。重要文件的翻译件自己留一份扫描存档。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "移民局一定要公证过的翻译件吗？",
+          "a": "不一定。USCIS要求的是译文+翻译认证声明（certification），认证声明本身不需要公证。很多华人习惯做“翻译公证”双保险，也可以，但别被商家忽悠说“不公证移民局不收”。"
+        },
+        {
+          "q": "中国驾照在纽约开车，翻译件就行吗？",
+          "a": "短期访客可用中国驾照+英文翻译件开车；长期居住的需考纽约驾照。翻译件找华人公证行当天可取，约30-50美元。具体以DMV最新规定为准。"
+        },
+        {
+          "q": "公证人（notary）和律师有什么区别？",
+          "a": "在纽约州，公证人只见证签字真实，不审核文件内容、不能给法律建议；律师才能提供法律意见。办移民、打官司必须找持照律师，别把公证人当律师用。"
+        },
+        {
+          "q": "人不在纽约，能办远程公证吗？",
+          "a": "纽约州允许远程视频公证（RON），通过有资质的平台视频连线完成，效力与面签公证相同。找提供RON服务的公证人或平台即可，费用比面签略高。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.uscis.gov",
+          "label": "美国移民局 USCIS"
+        },
+        {
+          "href": "https://dos.ny.gov",
+          "label": "纽约州州务卿办公室（公证人）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔧 本地服务板块更多指南",
+    "links": [
+      {
+        "href": "services-huaren-lvshi.html",
+        "label": "纽约华人律师怎么找？5类常办业务"
+      },
+      {
+        "href": "services-kuaiji-baoshui.html",
+        "label": "在美华人会计报税怎么找？4个避坑"
+      },
+      {
+        "href": "services-yuesao-jiage.html",
+        "label": "在美国请月嫂多少钱？2026行情"
+      },
+      {
+        "href": "services-zhuangxiu-fangpian.html",
+        "label": "在美找华人装修队怎么防坑？"
+      },
+      {
+        "href": "services-baojie-ayi.html",
+        "label": "纽约华人保洁阿姨怎么找？"
+      },
+      {
+        "href": "services-jiaxiao-peilian.html",
+        "label": "纽约华人驾校陪练怎么找？"
+      },
+      {
+        "href": "services-yimin-lvshi.html",
+        "label": "移民律师咨询流程和费用详解"
+      },
+      {
+        "href": "services-baoxian-daili.html",
+        "label": "在美国买保险找华人代理靠谱吗"
+      },
+      {
+        "href": "services-huaren-zhinan.html",
+        "label": "纽约华人本地服务全指南（2026版）"
+      }
+    ]
+  }
+}

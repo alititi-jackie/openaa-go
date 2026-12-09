@@ -1,0 +1,191 @@
+{
+  "title": "在美华人会计报税怎么找？4个避坑｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国报税找华人会计，图的是中文沟通和懂华人税务情况。本文讲W2、1099、留学生、小生意等场景怎么选CPA还是报税店，以及幽灵报税人等4个大坑。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美华人会计报税怎么找？4个避坑"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国报税找华人会计，图的是中文沟通和懂华人税务情况。本文讲W2、1099、留学生、小生意等场景怎么选CPA还是报税店，以及幽灵报税人等4个大坑。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/services/services-kuaiji-baoshui.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/services/services-kuaiji-baoshui.html",
+  "category": {
+    "id": "services",
+    "label": "本地服务指南",
+    "section": "纽约本地服务"
+  },
+  "tag": "🔧 本地服务",
+  "accent": "#d97706",
+  "heading": "在美华人会计报税怎么找？4个避坑",
+  "description": "在美国报税找华人会计，图的是中文沟通和懂华人税务情况。本文讲W2、1099、留学生、小生意等场景怎么选CPA还是报税店，以及幽灵报税人等4个大坑。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "本地服务指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/services?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=services-kuaiji-baoshui",
+    "ariaLabel": "进入纽约本地服务",
+    "emoji": "🔧",
+    "title": "纽约本地服务",
+    "sub": "点击即可进入查看OpenAA本地服务信息"
+  },
+  "lead": "每年1到4月报税季，华人微信群里问得最多的就是“靠谱的报税会计推荐”。自己英文报税怕报错，找会计又怕被坑。这篇讲清什么情况需要找CPA、报税店和CPA的区别，以及国税局（IRS）点名的几种报税骗局，帮你安心过税季。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "先看你是哪种报税情况"
+    },
+    {
+      "t": "p",
+      "html": "<strong>打工族（W-2）</strong>：情况简单，有中文服务的报税店或TurboTax中文版就能处理。<strong>接散活、开Uber、做代购（1099）</strong>：涉及自雇税和抵扣，建议找懂小生意的会计。<strong>留学生（F-1/J-1）</strong>：前5年算非居民，用1040-NR，别被按居民报错了。<strong>有出租房、小公司、跨境收入</strong>：一定要找有执照的CPA，省的税可能远超会计费。记住：收入越复杂，越值得为专业付费。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "CPA、报税店、自己报怎么选"
+    },
+    {
+      "t": "p",
+      "html": "<strong>CPA（注册会计师）</strong>：有州执照，能代理你应对IRS审计，适合情况复杂或想做税务规划的人，收费一般几百美元起。<strong>连锁报税店</strong>（如H&amp;R Block）：有中文店员的门店不少，适合中等复杂度，按表收费、明码标价。<strong>自己用软件报</strong>：W-2单身无房一族，IRS Free File或软件中文版足够。无论选哪种，经手人必须有IRS颁发的 <strong>PTIN（报税师识别号）</strong>，并在税表上签名，这是硬性规定。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "4个大坑一定要避开"
+    },
+    {
+      "t": "p",
+      "html": "第一，<strong>幽灵报税人</strong>：IRS点名警告的骗局——对方收了钱、报了税，但在税表上不签名不留PTIN，出了问题你找不到人。第二，<strong>退税分成收费</strong>：按退税额比例收费的，多半会虚报抵扣把你退税做大，IRS查出来责任全是你背。第三，<strong>退税先打到对方账户</strong>：正规做法是退税直接进你自己的银行账户。第四，<strong>承诺“退税比别人多”</strong>：退税多少是税法规定的，不是会计变出来的，凡是打包票多退的都要警惕。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "签约前问清这5句话"
+    },
+    {
+      "t": "p",
+      "html": "你的PTIN是多少？今年报税总共收费多少、包含哪些表？我的情况有没有容易被IRS盯上的抵扣项？电子报税后多久能收到确认？如果被IRS抽查，你管不管后续？另外，所有给会计的文件自己留一份复印件，报完税索要完整的税表副本存档至少三年。每年4月15日是常规截止日，需要延期可申请到10月，但欠的税要在4月15日前先交，否则有利息和罚款。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "华人会计和美国人会计，选哪个？",
+          "a": "看沟通。税务概念复杂，能用中文把“为什么这么抵”讲明白的会计更适合大多数华人。但关键还是看执照（CPA/EA）和口碑，会中文但无执照的“会计”风险更大。"
+        },
+        {
+          "q": "什么是幽灵报税人（ghost preparer）？",
+          "a": "指收钱帮人报税却不在税表上签名、不提供PTIN的人。IRS明确要求所有收费报税人都必须签名并填写PTIN。遇到不肯签名的，扭头就走，并可向IRS举报。"
+        },
+        {
+          "q": "报税一般多少钱？",
+          "a": "简单的W-2报税，报税店约100-200美元；CPA处理中等复杂度的约300-800美元；有公司、出租房等复杂情况可能上千。具体以当地报价为准，签约前问清是否一口价。"
+        },
+        {
+          "q": "留学生没有收入也要报税吗？",
+          "a": "F-1/J-1等非居民即使没有收入，每年也一般要提交8843表；有收入的还要报1040-NR。学校国际学生办公室通常有免费指导， deadline 前别错过。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.irs.gov/zh-hans",
+          "label": "美国国税局 IRS（中文）"
+        },
+        {
+          "href": "https://www.nyc.gov/dcwp",
+          "label": "纽约市消费者保护局报税提示"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🔧 本地服务板块更多指南",
+    "links": [
+      {
+        "href": "services-huaren-lvshi.html",
+        "label": "纽约华人律师怎么找？5类常办业务"
+      },
+      {
+        "href": "services-yuesao-jiage.html",
+        "label": "在美国请月嫂多少钱？2026行情"
+      },
+      {
+        "href": "services-zhuangxiu-fangpian.html",
+        "label": "在美找华人装修队怎么防坑？"
+      },
+      {
+        "href": "services-baojie-ayi.html",
+        "label": "纽约华人保洁阿姨怎么找？"
+      },
+      {
+        "href": "services-jiaxiao-peilian.html",
+        "label": "纽约华人驾校陪练怎么找？"
+      },
+      {
+        "href": "services-yimin-lvshi.html",
+        "label": "移民律师咨询流程和费用详解"
+      },
+      {
+        "href": "services-baoxian-daili.html",
+        "label": "在美国买保险找华人代理靠谱吗"
+      },
+      {
+        "href": "services-fanyi-gongzheng.html",
+        "label": "文件翻译公证去哪办？流程详解"
+      },
+      {
+        "href": "services-huaren-zhinan.html",
+        "label": "纽约华人本地服务全指南（2026版）"
+      }
+    ]
+  }
+}

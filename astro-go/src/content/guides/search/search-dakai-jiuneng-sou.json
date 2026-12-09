@@ -1,0 +1,194 @@
+{
+  "title": "打开就能搜：适合在美华人的中英文搜索入口｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "给在美华人做的搜索入口：打开就是搜索框，Google、百度、Bing、AI 搜索随手切换，还能添加到手机桌面。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "打开就能搜：适合在美华人的中英文搜索入口"
+    },
+    {
+      "property": "og:description",
+      "content": "给在美华人做的搜索入口：打开就是搜索框，Google、百度、Bing、AI 搜索随手切换，还能添加到手机桌面。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/search/search-dakai-jiuneng-sou.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/search/search-dakai-jiuneng-sou.html",
+  "category": {
+    "id": "search",
+    "label": "搜索与上网指南",
+    "section": "搜索技巧"
+  },
+  "tag": "🔍 搜索技巧",
+  "accent": "#1a73e8",
+  "heading": "打开就能搜：适合在美华人的中英文搜索入口",
+  "description": "给在美华人做的搜索入口：打开就是搜索框，Google、百度、Bing、AI 搜索随手切换，还能添加到手机桌面。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-05",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "搜索与上网指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://go.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=search-guides&utm_content=search-dakai-jiuneng-sou",
+    "ariaLabel": "打开 OpenAA 搜索入口",
+    "emoji": "🔍",
+    "title": "打开 OpenAA 搜索入口",
+    "sub": "Google / 百度 / Bing 一键切换，添加到桌面打开即搜"
+  },
+  "lead": "在美华人每天搜的东西很“分裂”：查英文资料用 Google，搜中文菜谱、中文新闻切回百度，问个复杂问题还想用 AI。在浏览器里来回换搜索引擎，或者开三四个标签页，实在麻烦。其实一个搜索框就能全搞定——选好引擎再搜，中英文通吃。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "在美华人每天的搜索场景"
+    },
+    {
+      "t": "p",
+      "html": "早上搜“纽约今天天气”用英文，中午搜“红烧肉做法”切中文，晚上帮孩子查作业用英文，周末看中文新闻又切回来。在美华人的搜索需求天然就是双语的，但浏览器默认的搜索引擎只有一个，一般是 Google 或 Bing。搜中文内容时，Google 的结果常常不如百度全；搜英文资料时，百度又不够用。来回切换的成本单次不高，但一天几十次下来就很烦人，还容易打断思路。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "一个搜索框，五种搜法"
+    },
+    {
+      "t": "p",
+      "html": "<a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-dakai-jiuneng-sou\" target=\"_blank\" rel=\"noopener\">OpenAA 搜索入口（go.openaa.com）</a>打开就是一个大搜索框，旁边有个下拉菜单，Google、Bing、百度、AI 搜索、OpenAA 五种随手切换。搜“DMV 中文题库”切百度，搜“IRS tax deadline”切 Google，不用跳出去换网站。关键词输一次，换引擎直接重搜，省掉了复制粘贴的麻烦，对中英文混着搜的人特别友好。"
+    },
+    {
+      "t": "p",
+      "html": "OpenAA 这个选项是站内搜索，直接搜 OpenAA 生态里的内容：DMV 题库、招聘、二手、租房、新闻，想找华人生活服务时比通用搜索引擎更准，少翻很多无关结果。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "AI 搜索选项是干嘛的"
+    },
+    {
+      "t": "p",
+      "html": "这两年用 AI 问答查资料的人越来越多，AI 搜索适合“一句话问清楚”的问题，比如“纽约考驾照要几步”“红烧肉要炖多久”，直接给整理好的答案，还能接着追问，不用自己一条条点开网页拼凑。不过要提醒一句：AI 的回答记得交叉验证，签证、税务、法律这类重要事项一定要以官网为准。"
+    },
+    {
+      "t": "p",
+      "html": "把 AI 搜索和传统搜索放在一个框里，实际用起来是：简单问题问 AI 要答案，查资料、比价格、看评价用 Google、Bing 或百度，各取所长。<a href=\"https://go.openaa.com/?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=search-guides&amp;utm_content=search-dakai-jiuneng-sou\" target=\"_blank\" rel=\"noopener\">打开 OpenAA 搜索入口</a>试一次就知道，问答和搜索来回切，比开两个网站顺手得多。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "添加到手机桌面，一键直达"
+    },
+    {
+      "t": "p",
+      "html": "再好用的搜索入口，藏在浏览器书签第三层也白搭。iPhone 用 Safari 打开后点“分享”→“添加到主屏幕”，安卓用 Chrome 点菜单→“添加到主屏幕”，桌面上就多了个图标，点开就是搜索框。每天搜几十次的人，花一分钟做这个设置，之后每次搜索省好几步，值回票价。"
+    },
+    {
+      "t": "p",
+      "html": "添加到桌面后它本质上还是网页，不占手机存储，点开全屏显示，体验接近 App。把最常用的搜索入口放在手机第一屏，找东西就再也不用先想“该开哪个 App”了。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "切换搜索引擎要重新输入关键词吗？",
+          "a": "不用。关键词会保留在搜索框里，换个引擎后直接按搜索就行，一次输入、随手切换。"
+        },
+        {
+          "q": "百度在美国能打开吗？",
+          "a": "一般能直接打开使用，速度可能不如国内快，搜中文内容的结果和国内基本一致，日常用没问题。"
+        },
+        {
+          "q": "添加到桌面后跟 App 有什么区别？",
+          "a": "本质是网页快捷方式，点开还是走浏览器，但全屏打开、体验接近 App，而且不占手机存储空间，删起来也方便。"
+        },
+        {
+          "q": "搜中文和搜英文分别推荐用哪个？",
+          "a": "一般中文内容用百度、英文内容用 Google，Bing 可以作补充，复杂问题或想直接要答案时可以试试 AI 搜索，但重要事项要以官网为准。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "../dmv/dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "../dmv/dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "../dmv/dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "../dmv/dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "../dmv/dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "../dmv/dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "../dmv/dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "../dmv/dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "../dmv/dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}

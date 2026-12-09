@@ -1,0 +1,255 @@
+{
+  "title": "美国税务新政华人去哪看解读？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "每年税法都在变，华人最怕报错税漏报税。本文整理IRS官网、华人会计师解读、免费报税资源，教你第一时间看懂税务新政，别被退税中介忽悠。附免费报税资源和防诈骗提醒。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国税务新政华人去哪看解读？"
+    },
+    {
+      "property": "og:description",
+      "content": "每年税法都在变，华人最怕报错税漏报税。本文整理IRS官网、华人会计师解读、免费报税资源，教你第一时间看懂税务新政，别被退税中介忽悠。附免费报税资源和防诈骗提醒。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/news/news-shuiwu-xinzheng.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/news/news-shuiwu-xinzheng.html",
+  "category": {
+    "id": "news",
+    "label": "新闻资讯指南",
+    "section": "纽约华人新闻"
+  },
+  "tag": "📰 新闻",
+  "accent": "#7c3aed",
+  "heading": "美国税务新政华人去哪看解读？",
+  "description": "每年税法都在变，华人最怕报错税漏报税。本文整理IRS官网、华人会计师解读、免费报税资源，教你第一时间看懂税务新政，别被退税中介忽悠。附免费报税资源和防诈骗提醒。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "新闻资讯指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-shuiwu-xinzheng",
+    "ariaLabel": "进入纽约华人新闻",
+    "emoji": "📰",
+    "title": "纽约华人新闻",
+    "sub": "点击即可进入查看OpenAA新闻信息"
+  },
+  "lead": "<p>美国税法几乎年年有变化：税率、抵扣额、申报截止日期，变一项就可能影响你退税几千美元。华人报税还有语言和身份的特殊问题（F-1、H-1B、绿卡的税务身份都不同）。想第一时间看懂税务新政，渠道很重要——本文把官方和靠谱的解读渠道整理出来。</p>",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "IRS官网：一切税务消息的源头"
+    },
+    {
+      "t": "p",
+      "html": "<strong>美国国税局官网</strong>（irs.gov）是税务新政的首发地：税率表、标准抵扣额、申报截止日期、各类通知都在 <strong>Newsroom</strong> 栏目发布。IRS还有<strong>多语言服务</strong>，官网提供中文版的常用表格说明和帮助页面，电话也有中文服务。每年1月左右，IRS会公布新一年的报税季安排，4月15日（遇节假日顺延）是常规截止日。凡是自媒体说“今年退税新规”，先去irs.gov的Newsroom搜一下，搜不到就是编的。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "华人会计师和CPA的解读"
+    },
+    {
+      "t": "p",
+      "html": "税法原文是英文法律文本，普通人读不懂，这时就需要<strong>华人会计师/CPA</strong>的中文解读。靠谱的解读来源：有执照的华人会计师事务所的公众号、YouTube频道，他们每年报税季都会出新政解读视频。判断靠不靠谱看三点："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>有没有执照</strong>：CPA或EA（注册税务师）执照是硬门槛",
+        "<strong>讲不讲原文</strong>：好的解读会引用IRS原文条款，而不是只喊“重大利好”",
+        "<strong>收不收“解读费”</strong>：正规会计师靠做账收费，不靠卖焦虑"
+      ]
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "免费报税资源：IRS Free File和VITA"
+    },
+    {
+      "t": "p",
+      "html": "收入不高的话，美国有官方的<strong>免费报税</strong>渠道，不用花钱找人报："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>IRS Free File</strong>（irs.gov/freefile）：年收入在IRS公布线以下的纳税人可免费使用合作报税软件",
+        "<strong>VITA/TCE</strong>：社区里的免费报税志愿者服务，很多华人社区中心在报税季设点，有中文志愿者"
+      ]
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "警惕“退税中介”和诈骗"
+    },
+    {
+      "t": "p",
+      "html": "每年报税季都是税务诈骗高峰期，华人社区常见套路："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>“包退税”中介</strong>：收高额手续费，用虚假抵扣帮你“多退税”，被IRS查出来责任全是你自己的",
+        "<strong>冒充IRS电话</strong>：IRS<strong>永远不会</strong>打电话或发短信让你转账交税，接到就是诈骗",
+        "<strong>买报税软件被钓鱼</strong>：只从官网下载，别点邮件里的链接"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>纸质信件</strong>"
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "收到IRS信件怎么办"
+    },
+    {
+      "t": "p",
+      "html": "收到IRS的信先别慌："
+    },
+    {
+      "t": "ul",
+      "items": [
+        "<strong>第一步</strong>：看信上的编号（Notice Number），去irs.gov搜这个编号，看官方解释",
+        "<strong>第二步</strong>：核对信上说的金额和年份，翻出当年的报税记录对照",
+        "<strong>第三步</strong>：如果看不懂，拿着信去找你的会计师，不要自己瞎回复"
+      ]
+    },
+    {
+      "t": "p",
+      "html": ""
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "IRS官网有中文服务吗？",
+          "a": "有。irs.gov提供中文版常用表格说明和帮助页面，电话客服也有中文选项。政策原文以英文为准。"
+        },
+        {
+          "q": "美国报税截止日期是几号？",
+          "a": "通常是每年4月15日，遇周末或节假日顺延，具体以IRS当年公布为准。需要延期可申请到10月，但欠税仍要先缴。"
+        },
+        {
+          "q": "留学生报税和普通人一样吗？",
+          "a": "不一样。F-1前5年通常是税务上的非居民，用1040-NR表，很多商业报税软件不支持，建议找懂留学生报税的会计师或学校国际办公室咨询。"
+        },
+        {
+          "q": "接到自称IRS的电话让转账怎么办？",
+          "a": "挂掉，这是诈骗。IRS从不打电话、发短信或微信联系纳税人，只通过纸质信件。可向FTC举报。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.irs.gov",
+          "label": "美国国税局 IRS"
+        },
+        {
+          "href": "https://www.irs.gov/freefile",
+          "label": "IRS免费报税 Free File"
+        },
+        {
+          "href": "https://openaa.com/news?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=news-shuiwu-xinzheng",
+          "label": "OpenAA新闻板块"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "📰 新闻板块更多指南",
+    "links": [
+      {
+        "href": "news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻去哪看？5个渠道"
+      },
+      {
+        "href": "news-yimin-zhengce-guanfang.html",
+        "label": "美国移民政策去哪看官方消息？"
+      },
+      {
+        "href": "news-niuyue-shequ.html",
+        "label": "纽约华人社区新闻在哪看？"
+      },
+      {
+        "href": "news-tianqi-yujing.html",
+        "label": "在美国天气预警去哪看最准？"
+      },
+      {
+        "href": "news-huaren-pianju-yujing.html",
+        "label": "华人社区最新骗局预警去哪看？"
+      },
+      {
+        "href": "news-xiaofei-tousu.html",
+        "label": "在美国消费被坑去哪投诉？"
+      },
+      {
+        "href": "news-liuxue-zhengce.html",
+        "label": "留学生政策变化去哪看？"
+      },
+      {
+        "href": "news-fangjia-zoushi.html",
+        "label": "美国房价走势去哪看靠谱数据？"
+      },
+      {
+        "href": "news-huaren-zhinan.html",
+        "label": "在美华人新闻资讯全指南（2026版）"
+      }
+    ]
+  }
+}

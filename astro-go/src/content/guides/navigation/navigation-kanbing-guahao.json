@@ -1,0 +1,194 @@
+{
+  "title": "在美国看病怎么挂号？流程｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国第一次看病别慌。本文讲清完整流程：先找家庭医生PCP、认准保险网络内诊所、Urgent Care和急诊怎么选，以及Copay、Deductible这些费用名词，华人看病不求人。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国看病怎么挂号？流程"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国第一次看病别慌。本文讲清完整流程：先找家庭医生PCP、认准保险网络内诊所、Urgent Care和急诊怎么选，以及Copay、Deductible这些费用名词，华人看病不求人。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-kanbing-guahao.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-kanbing-guahao.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "在美国看病怎么挂号？流程",
+  "description": "在美国第一次看病别慌。本文讲清完整流程：先找家庭医生PCP、认准保险网络内诊所、Urgent Care和急诊怎么选，以及Copay、Deductible这些费用名词，华人看病不求人。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-kanbing-guahao",
+    "ariaLabel": "进入美国华人常用网站导航",
+    "emoji": "🧭",
+    "title": "美国华人常用网站导航",
+    "sub": "点击即可进入查看OpenAA导航信息"
+  },
+  "lead": "在美国看病和国内完全两个系统：没有挂号处排队这一说，先找家庭医生；费用也不是看完就结，账单几周后才寄到。第一次看病的新移民最容易懵。本文把美国看病全流程、三个就医入口、费用名词一次讲清，看完心里有数。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "第一步：先找家庭医生PCP"
+    },
+    {
+      "t": "p",
+      "html": "在美国看病，<strong>先找初级保健医生（PCP，家庭医生）</strong>，而不是直接冲专科。PCP负责体检、开药、处理常见病，需要看专科时由他写转诊单（referral）。找医生时务必确认两点：<strong>1）是否接收新病人</strong>；<strong>2）是否在你的保险网络内（in-network）</strong>，网络外的账单可能贵好几倍。"
+    },
+    {
+      "t": "p",
+      "html": "英文不好可以找<strong>华人医生</strong>：保险公司官网的找医生工具（Find a Doctor）一般能按语言筛选，选中文就行。预约方式有电话、诊所官网、MyChart等患者App，第一次去提前15分钟到，带上<strong>身份证件+保险卡</strong>提前填表，省得现场手忙脚乱。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "三个就医入口：别跑错地方"
+    },
+    {
+      "t": "p",
+      "html": "<strong>1）PCP/远程问诊</strong>：日常不舒服、慢病复查、开药，用这个；<strong>2）Urgent Care（即时门诊）</strong>：感冒发烧、扭伤、需要缝针这类“等不了但不致命”的情况，不用预约、等的时间短、比急诊便宜得多；<strong>3）急诊室ER / 打911</strong>：胸痛、大出血、昏迷等危及生命的情况，<strong>别管保险先去</strong>，美国法律保护急诊不被拒收。"
+    },
+    {
+      "t": "p",
+      "html": "记住顺序：<strong>不致命找PCP或Urgent Care，致命打911</strong>。把家附近的Urgent Care和ER地址提前存在手机里，真到用时不抓瞎。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "费用：Copay、Deductible怎么算"
+    },
+    {
+      "t": "p",
+      "html": "即使有保险，看病也要自己掏一部分：<strong>Copay</strong>是每次就诊的固定费用，比如看PCP付25美元；<strong>Deductible（免赔额）</strong>是每年自付满一定金额（比如2000美元）后，保险才开始按比例报销；<strong>Coinsurance</strong>是之后你和保险分摊的比例（如你付20%）。"
+    },
+    {
+      "t": "p",
+      "html": "看完病别急着付款：<strong>账单几周后才寄到</strong>，先核对保险结算单（EOB），确认金额无误再付，有疑问直接打账单上的电话argue，医院常有折扣。医生开的处方药去<strong>CVS、Walgreens</strong>等药房取，报姓名生日即可，保险自动结算，省心。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "在美国第一次看病找谁？",
+          "a": "先找初级保健医生PCP（家庭医生），做检查、开药、转专科都先找他。语言担心的话可以找华人医生，保险公司名录里能按语言筛选。"
+        },
+        {
+          "q": "Urgent Care和急诊有什么区别？",
+          "a": "急诊（ER）是救命用的，账单最贵；Urgent Care处理感冒发烧、扭伤这类“等不了但不致命”的问题，便宜快捷。分不清就先打保险公司护士热线问。"
+        },
+        {
+          "q": "Copay、Deductible是什么意思？",
+          "a": "Copay是每次看病的固定挂号费（如25美元）；Deductible是每年自付满一定额度保险才开始报；Coinsurance是之后按比例分摊。具体看你的保险计划。"
+        },
+        {
+          "q": "看完病去哪里拿药？",
+          "a": "医生开处方后去CVS、Walgreens等药房取，报上姓名和生日即可。有保险直接按保险价结算，记得带保险卡。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://api.isoa.org/docs/general/2025/chinese_insurance_guide_2025.pdf",
+          "label": "美国看病流程与保险指南（ISOA）"
+        },
+        {
+          "href": "https://github.com/gjimzhou/us-china-life-playbook/blob/HEAD/book/04-美国医疗系统怎么用.md",
+          "label": "美国医疗系统使用手册"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🧭 导航板块更多指南",
+    "links": [
+      {
+        "href": "navigation-yinhang-kaihu.html",
+        "label": "在美国银行开户要带什么？2026教程"
+      },
+      {
+        "href": "navigation-kuaidi-zhuanyun.html",
+        "label": "美国转运公司怎么选？海淘转运教程"
+      },
+      {
+        "href": "navigation-changyong-wangzhan.html",
+        "label": "在美华人常用网站大全（分类整理）"
+      },
+      {
+        "href": "navigation-shouji-ka.html",
+        "label": "在美国办手机卡选哪家？华人对比"
+      },
+      {
+        "href": "navigation-huaren-gouwu.html",
+        "label": "美国华人购物网站有哪些？"
+      },
+      {
+        "href": "navigation-jipiao-pianyi.html",
+        "label": "中美机票怎么买便宜？3个技巧"
+      },
+      {
+        "href": "navigation-ditu-app.html",
+        "label": "在美国导航用哪个APP最好？"
+      },
+      {
+        "href": "navigation-zhengfu-wangzhan.html",
+        "label": "美国政府常用网站：报税/社安/DMV"
+      },
+      {
+        "href": "navigation-huaren-zhinan.html",
+        "label": "在美华人网站导航全指南（2026版）"
+      }
+    ]
+  }
+}

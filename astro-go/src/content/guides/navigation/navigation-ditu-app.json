@@ -1,0 +1,198 @@
+{
+  "title": "在美国导航用哪个APP最好？｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "在美国开车用哪个导航APP？本文对比Google Maps、Waze、苹果地图：谁路况最准、谁能报测速、谁中文最好用，附华人找中餐馆、华超的实用技巧。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "在美国导航用哪个APP最好？"
+    },
+    {
+      "property": "og:description",
+      "content": "在美国开车用哪个导航APP？本文对比Google Maps、Waze、苹果地图：谁路况最准、谁能报测速、谁中文最好用，附华人找中餐馆、华超的实用技巧。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-ditu-app.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-ditu-app.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "在美国导航用哪个APP最好？",
+  "description": "在美国开车用哪个导航APP？本文对比Google Maps、Waze、苹果地图：谁路况最准、谁能报测速、谁中文最好用，附华人找中餐馆、华超的实用技巧。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-ditu-app",
+    "ariaLabel": "进入美国华人常用网站导航",
+    "emoji": "🧭",
+    "title": "美国华人常用网站导航",
+    "sub": "点击即可进入查看OpenAA导航信息"
+  },
+  "lead": "在美国没车寸步难行，有车不会用导航也白搭。美国人开车导航主要就三个App：Google Maps、Waze、苹果地图，各有各的绝活。本文一次对比清楚：谁路况最准、谁能提醒测速、找中餐馆用谁，帮你选对主力导航。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "Google Maps：万能主力"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Google Maps是大多数人的首选</strong>：路况数据量最大，商家信息、用户评论、营业时间、街景全都有。在美国找中餐馆、华人超市、停车场，看Google上的评分和评论基本不会踩雷，还能直接看街景认门脸。"
+    },
+    {
+      "t": "p",
+      "html": "它的另一个杀手功能是<strong>离线地图</strong>：提前下载好一片区域，没信号的山区、国家公园里也能照常用导航。公交、步行、骑行路线也全，偶尔不开车时照样靠它。结论：<strong>不纠结就用Google Maps当主力</strong>，错不了。"
+    },
+    {
+      "t": "p",
+      "html": "还有个华人高频场景：<strong>找中餐和亚洲超市</strong>。在Google Maps里直接搜中文关键词如“川菜”“大华”，按评分排序，再看带照片的评论，基本不会踩雷。去之前顺手看一眼街景，认准门脸和停车场入口，第一次去也不慌。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "Waze：通勤躲堵神器"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Waze专为开车而生</strong>，最大特点是司机们实时上报：前方拥堵、车祸、修路、测速摄像头、甚至警察蹲点，都会语音提醒，还会自动给你绕开堵车路段。每天上下班通勤、跑长途上高速，Waze能帮你省下大量时间。"
+    },
+    {
+      "t": "p",
+      "html": "缺点也很明显：<strong>只支持开车</strong>，没有步行公交模式；商家信息和评论很弱，找饭馆还得切回Google Maps；重度依赖实时网络，隧道、山区信号差就抓瞎。建议：<strong>日常用Google Maps，通勤跑高速切Waze</strong>，两个都装不冲突。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "苹果地图：iPhone用户备用"
+    },
+    {
+      "t": "p",
+      "html": "iPhone自带的<strong>苹果地图</strong>这几年进步很大：语音播报自然、和Apple Watch联动（转弯时手表震动提醒）、CarPlay整合最好。商家信息不如Google全，但在美国本土用完全够用。"
+    },
+    {
+      "t": "p",
+      "html": "华人实用技巧：<strong>导航目的地直接搜中文</strong>，比如“法拉盛 新世界超市”，Google Maps对中文地名识别很好；去不熟的中餐馆前先看街景找停车入口；重要行程提前一天查好路线+下载离线包。最后提醒：开车别手持看手机，支架+语音播报才是安全操作。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "刚来美国先装哪个导航？",
+          "a": "Google Maps。商家信息、评论、街景最全，找中餐馆、华超、停车场都靠它，还支持离线地图。"
+        },
+        {
+          "q": "躲避拥堵用哪个最准？",
+          "a": "Waze。用户实时上报拥堵、事故、测速点和警察，通勤躲堵车最强，但只适合开车用。"
+        },
+        {
+          "q": "没信号的地方导航怎么办？",
+          "a": "Google Maps支持提前下载离线地图，没信号的山区也能导航。Waze重度依赖实时数据，离线基本不可用。"
+        },
+        {
+          "q": "导航有中文语音吗？",
+          "a": "三个都支持中文语音。在设置里把语言和语音都切成中文，报路名时更清楚。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://pcrookie.com/amap-privacy-risk-alternatives-2026/",
+          "label": "导航App隐私与替代选择（2026）"
+        },
+        {
+          "href": "https://blog.csdn.net/std86021/article/details/154596974",
+          "label": "Waze vs Google Maps 功能全对比"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🧭 导航板块更多指南",
+    "links": [
+      {
+        "href": "navigation-yinhang-kaihu.html",
+        "label": "在美国银行开户要带什么？2026教程"
+      },
+      {
+        "href": "navigation-kuaidi-zhuanyun.html",
+        "label": "美国转运公司怎么选？海淘转运教程"
+      },
+      {
+        "href": "navigation-changyong-wangzhan.html",
+        "label": "在美华人常用网站大全（分类整理）"
+      },
+      {
+        "href": "navigation-shouji-ka.html",
+        "label": "在美国办手机卡选哪家？华人对比"
+      },
+      {
+        "href": "navigation-huaren-gouwu.html",
+        "label": "美国华人购物网站有哪些？"
+      },
+      {
+        "href": "navigation-jipiao-pianyi.html",
+        "label": "中美机票怎么买便宜？3个技巧"
+      },
+      {
+        "href": "navigation-kanbing-guahao.html",
+        "label": "在美国看病怎么挂号？流程"
+      },
+      {
+        "href": "navigation-zhengfu-wangzhan.html",
+        "label": "美国政府常用网站：报税/社安/DMV"
+      },
+      {
+        "href": "navigation-huaren-zhinan.html",
+        "label": "在美华人网站导航全指南（2026版）"
+      }
+    ]
+  }
+}
