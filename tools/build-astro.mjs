@@ -12,5 +12,6 @@ execFileSync(process.execPath,[resolve(root,'node_modules/astro/astro.js'),'buil
 });
 const routes=JSON.parse(readFileSync(join(project,'routes.json'),'utf8'));
 for(const [generated,publicPath] of Object.entries(routes)) cpSync(join(output,generated),join(dist,publicPath));
-for(const kind of ['hub','identity']) cpSync(join(project,'src/styles',kind+'.css'),join(dist,'assets','guide-'+kind+'.css'));
+cpSync(join(project,'src/styles/hub.css'),join(dist,'assets','guide-hub.css'));
+cpSync(join(project,'src/styles/guide-article.css'),join(dist,'assets','guide-article.css'));
 cpSync(join(project,'src/scripts/hub.js'),join(dist,'assets/guide-hub.js'));

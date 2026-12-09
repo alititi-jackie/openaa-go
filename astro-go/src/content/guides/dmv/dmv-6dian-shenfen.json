@@ -1,0 +1,219 @@
+{
+  "title": "DMV 6点身份证明怎么凑？清单｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "纽约DMV要求6点身份证明，华人最常用的是中国护照（4分）加社安卡（2分）。这篇列出ID-44表格的分值规则、几种常见凑分组合，以及最容易被拒的四个原因。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "DMV 6点身份证明怎么凑？清单"
+    },
+    {
+      "property": "og:description",
+      "content": "纽约DMV要求6点身份证明，华人最常用的是中国护照（4分）加社安卡（2分）。这篇列出ID-44表格的分值规则、几种常见凑分组合，以及最容易被拒的四个原因。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/dmv/dmv-6dian-shenfen.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/dmv/dmv-6dian-shenfen.html",
+  "category": {
+    "id": "dmv",
+    "label": "DMV 指南",
+    "section": "美国 DMV 驾照题库"
+  },
+  "tag": "🚗 DMV",
+  "accent": "#dc2626",
+  "heading": "DMV 6点身份证明怎么凑？清单",
+  "description": "纽约DMV要求6点身份证明，华人最常用的是中国护照（4分）加社安卡（2分）。这篇列出ID-44表格的分值规则、几种常见凑分组合，以及最容易被拒的四个原因。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "DMV 指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://dmv.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=dmv-6dian-shenfen",
+    "ariaLabel": "进入美国 DMV 驾照题库",
+    "emoji": "🚗",
+    "title": "美国 DMV 驾照题库",
+    "sub": "点击即可进入查看OpenAADMV信息"
+  },
+  "lead": "去DMV考permit之前，第一关不是考试，而是<strong>证明你是谁</strong>。纽约州用“6点制”：你出示的文件按ID-44表格计分，加起来满6点才行。很多华人第一次去DMV就是被文件打回来的，白排两小时队。这篇把分值规则和最稳的凑分组合一次列清。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "6点规则是什么"
+    },
+    {
+      "t": "p",
+      "html": "纽约DMV的ID-44表格给每种证件定了分值，<strong>所有文件加起来要满6点</strong>，同时还要单独证明出生日期和纽约州居住地址。核心规则：必须是<strong>原件</strong>（复印件、手机照片一律不收）；文件不能过期（除特别注明外）；所有文件上的姓名拼写必须一致。"
+    },
+    {
+      "t": "p",
+      "html": "常见分值记住这几个：<strong>外国护照4分</strong>（同时可证明出生日期）、美国护照4分、社安卡2分、工卡EAD 3分、绿卡3分、银行账单1分（一年内）、信用卡1分。DMV官网有完整的ID-44分值表，出发前可以对照查。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "华人最常用的凑分组合"
+    },
+    {
+      "t": "p",
+      "html": "<strong>组合一（最常见）：中国护照（4分）＋社安卡（2分）＝6分。</strong>留学生、H1B、有工卡的人基本都用这个，一次带两样就够。再补一份三个月内的银行账单或水电账单做居住证明。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>组合二：护照（4分）＋工卡EAD（3分）</strong>，已经7分了，超了没关系，多不退少要补。组合三（没SSN）：护照4分＋外国驾照4分（有效或过期不超过24个月），或者护照4分＋领事身份证4分。没有社安号的人记得在DMV签一份宣誓书，声明从未获发SSN。"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "出生日期证明：护照上有出生日期，直接搞定",
+        "居住证明：银行账单、水电账单、租房合同，三个月到一年内的都行",
+        "名字一致：护照、SSN卡、账单上的拼音必须一模一样"
+      ]
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "最容易被拒的四个原因"
+    },
+    {
+      "t": "p",
+      "html": "<strong>一是带复印件。</strong>DMV只收原件，公证件也要看原件，打印的银行账单现在部分办公室也不认，最好带银行寄来的纸质版。<strong>二是名字不一致。</strong>护照上是“WANG XIAO MING”，账单上写成“XIAOMING WANG”可能被挑，建议提前把账单名字改成和护照一致。"
+    },
+    {
+      "t": "p",
+      "html": "<strong>三是文件过期。</strong>护照过期一天都不行，过期护照直接0分。<strong>四是翻译件问题。</strong>非英文文件需要大使馆或认证机构的英文翻译，中文驾照、中国身份证都不能直接当身份证明用。出发前用DMV官网的在线文件指南（Document Guide）自查一遍，最保险。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "出发前自查清单"
+    },
+    {
+      "t": "p",
+      "html": "去DMV前一晚，按这个清单装文件袋：<strong>护照原件</strong>（检查有效期）＋<strong>社安卡原件</strong>（别带复印件，SSN卡薄薄一张容易忘）＋<strong>两份居住证明</strong>（银行账单、水电账单，三个月内的）＋<strong>填好的MV-44表</strong>。所有文件上的名字拼音核对一遍，必须完全一致。"
+    },
+    {
+      "t": "p",
+      "html": "另外DMV官网有个<strong>在线文件指南小工具</strong>，输入你的身份类型，它会列出你需要带的文件清单，出发前花三分钟过一遍。纽约市建议去Flushing或Brooklyn的办公室，有中文工作人员，沟通顺畅。工作日早上8点开门就去，排队最短，材料有问题也有时间补救。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "没有SSN怎么凑6点？",
+          "a": "可以。中国护照4分加其他4分文件（如外国驾照、领事身份证）即可。没有SSN的人在申请时签一份宣誓书声明从未获发社安号，纽约绿灯法案保障无身份者也能申请标准驾照。"
+        },
+        {
+          "q": "中国身份证能用吗？",
+          "a": "不能。中国二代身份证不在ID-44认可名单上，0分。能用的是护照、外国驾照、领事身份证这些，记得都要带原件。"
+        },
+        {
+          "q": "银行账单必须是纸质的吗？",
+          "a": "建议带纸质版。部分DMV办公室不接受自己打印的电子账单，最稳的是银行邮寄来的纸质账单，或者去银行柜台打一份盖章的。"
+        },
+        {
+          "q": "IDNYC（纽约市民卡）算几分？",
+          "a": "IDNYC算1分，同时可以作为居住证明。虽然分值不高，但没有其他文件的人可以拿它凑分，配合护照4分使用。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://dmv.ny.gov",
+          "label": "纽约州DMV官网"
+        },
+        {
+          "href": "https://zh.dmv.ny.gov",
+          "label": "纽约州DMV中文官网"
+        },
+        {
+          "href": "https://www.nyc.gov/assets/immigrants/downloads/pdf/drivers-licences-for-all-simplified-chinese.pdf",
+          "label": "纽约市绿灯法案中文说明（nyc.gov）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "dmv-zhongguo-jiazhao.html",
+        "label": "中国驾照在美国能用吗？各州规则"
+      },
+      {
+        "href": "dmv-5xiaoshi-kecheng.html",
+        "label": "纽约5小时课程是什么？在哪上"
+      },
+      {
+        "href": "dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}
