@@ -1,0 +1,220 @@
+{
+  "title": "中国驾照在美国能用吗？各州规则｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "中国驾照在纽约不能直接换证，短期访客各州政策不一。这篇讲纽约州的具体规则、中国驾照能当4点身份证明用、哪些州相对宽松，以及国际驾照IDP的常见骗局。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "中国驾照在美国能用吗？各州规则"
+    },
+    {
+      "property": "og:description",
+      "content": "中国驾照在纽约不能直接换证，短期访客各州政策不一。这篇讲纽约州的具体规则、中国驾照能当4点身份证明用、哪些州相对宽松，以及国际驾照IDP的常见骗局。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/dmv/dmv-zhongguo-jiazhao.html"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/dmv/dmv-zhongguo-jiazhao.html",
+  "category": {
+    "id": "dmv",
+    "label": "DMV 指南",
+    "section": "美国 DMV 驾照题库"
+  },
+  "tag": "🚗 DMV",
+  "accent": "#dc2626",
+  "heading": "中国驾照在美国能用吗？各州规则",
+  "description": "中国驾照在纽约不能直接换证，短期访客各州政策不一。这篇讲纽约州的具体规则、中国驾照能当4点身份证明用、哪些州相对宽松，以及国际驾照IDP的常见骗局。",
+  "publishedAt": "2026-10-04",
+  "updatedAt": "2026-10-04",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "DMV 指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://dmv.openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=dmv-zhongguo-jiazhao",
+    "ariaLabel": "进入美国 DMV 驾照题库",
+    "emoji": "🚗",
+    "title": "美国 DMV 驾照题库",
+    "sub": "点击即可进入查看OpenAADMV信息"
+  },
+  "lead": "很多刚来美国的华人第一反应是：“我有中国驾照，能不能直接换美国驾照？”先说结论：<strong>在纽约州不能直接换</strong>，有中国驾照也得从permit考起。但中国驾照并非一无是处——它能当4点身份证明，还能证明你的驾驶经验。这篇把各州规则和常见坑一次讲清。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "纽约州规则：不能直接换"
+    },
+    {
+      "t": "p",
+      "html": "纽约州DMV明确规定，<strong>不承认中国驾照直接转换</strong>。成为纽约州居民后，州法律要求你在<strong>30天内</strong>考取纽约州驾照，流程和没驾照的人一样：6点身份证明→笔试拿permit→5小时课程→路考，一步都不能少。"
+    },
+    {
+      "t": "p",
+      "html": "但中国驾照有两个用处：<strong>一是当4点身份证明</strong>（有效或过期不超过24个月，可同时证明出生日期），帮你凑6点；<strong>二是证明驾驶经验</strong>，有中国驾照的人练车上手快，路考通过率明显更高。所以来之前别把中国驾照扔了，带上原件。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "短期访客各州不一样"
+    },
+    {
+      "t": "p",
+      "html": "如果你是<strong>短期来访（旅游、探亲）</strong>，不是某州居民，很多州允许你持中国驾照＋英文翻译件短期开车。但各州政策差异很大：有的州给3个月，有的给1年，有的要求必须配IDP（国际驾驶许可证）。<strong>出发前务必查你要去的那个州DMV官网</strong>，别听中介一面之词。"
+    },
+    {
+      "t": "p",
+      "html": "特别提醒：<strong>一旦你成为某州居民</strong>（比如搬来纽约长住、孩子上学），访客规则就失效了，必须按居民规则考本地驾照。拿着中国驾照长期开，被警察查到可能按无照驾驶处理。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "国际驾照IDP的骗局"
+    },
+    {
+      "t": "p",
+      "html": "网上很多“代办国际驾照”的广告，专割华人韭菜。事实是：<strong>中国不是《联合国道路交通公约》缔约国，中国大陆根本不签发IDP</strong>，那些淘宝、微信上卖的“国际驾照”全是假的，在美国不被承认，拿出来用反而惹麻烦。"
+    },
+    {
+      "t": "p",
+      "html": "唯一合法的路径是：如果你有香港或澳门驾照，可以通过正规渠道申请IDP。中国大陆驾照持有者想在美国合法开车，要么短期访客用翻译件（看州政策），要么老老实实考当地驾照。别花冤枉钱买假证。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "有中国驾照的人怎么最快拿下"
+    },
+    {
+      "t": "p",
+      "html": "有中国驾照的华人考纽约驾照，最大的优势是<strong>车感已经有了</strong>。建议路线：第一周刷中文题库过笔试拿permit（交规差异不大，重点看纽约特殊规则）；同步报名5小时课程；然后找华人教练练3到5次，重点纠正国内带来的坏习惯（比如变道不看盲区、STOP不停稳）；直接约路考。"
+    },
+    {
+      "t": "p",
+      "html": "有经验的人从permit到拿驾照，<strong>一个月内搞定很常见</strong>。反而是完全没开过车的新手，建议老老实实练够20小时以上再约路考，纽约路考对观察动作的要求比国内严得多。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "翻译件怎么做才有效"
+    },
+    {
+      "t": "p",
+      "html": "短期访客用中国驾照开车，<strong>必须配英文翻译件</strong>。最稳的是去有资质的翻译机构做认证翻译，附上翻译员声明；也可以找AAA等机构咨询。注意翻译件只是辅助，警察临检时还是要看中国驾照原件，两者缺一不可。"
+    },
+    {
+      "t": "p",
+      "html": "千万别用网上随便找的模板自己翻译打印，出了事故保险公司可能不认。长期方案还是考本地驾照：在纽约，拿permit、考笔试（有中文卷）、上5小时课、约路考，有中国驾照的人通常一个月内就能拿下，一劳永逸，比每次提心吊胆强得多。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "中国驾照在纽约能开车吗？",
+          "a": "短期访客可以凭中国驾照加英文翻译件短期驾驶，但成为纽约州居民后，必须在30天内考取纽约州驾照，长期用中国驾照开车属于无照驾驶。"
+        },
+        {
+          "q": "中国驾照过期了还能当身份证明吗？",
+          "a": "能。纽约DMV接受过期不超过24个月的外国驾照作为4点身份证明，同时可证明出生日期。记得带原件。"
+        },
+        {
+          "q": "淘宝上卖的国际驾照是真的吗？",
+          "a": "假的。中国不是联合国道路交通公约缔约国，不签发IDP，所有声称代办的基本都是伪造证件，在美国使用可能面临法律风险。"
+        },
+        {
+          "q": "有中国驾照考纽约驾照能免考笔试吗？",
+          "a": "不能。纽约州对中国驾照没有免考政策，笔试、5小时课程、路考一个都不能少。中国驾照的唯一优惠是能当4点身份证明用。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://dmv.ny.gov",
+          "label": "纽约州DMV官网"
+        },
+        {
+          "href": "https://www.nyc.gov/assets/immigrants/downloads/pdf/drivers-licences-for-all-simplified-chinese.pdf",
+          "label": "纽约市绿灯法案中文说明（nyc.gov）"
+        }
+      ],
+      "disclaimer": "仅供参考，以官方为准。"
+    }
+  ],
+  "related": {
+    "heading": "🚗 DMV板块更多指南",
+    "links": [
+      {
+        "href": "dmv-niuyue-kaojiazhao-liucheng.html",
+        "label": "纽约考驾照要几步？2026华人版流程"
+      },
+      {
+        "href": "dmv-bishi-zhongwen.html",
+        "label": "纽约驾照笔试有中文吗？怎么考"
+      },
+      {
+        "href": "dmv-6dian-shenfen.html",
+        "label": "DMV 6点身份证明怎么凑？清单"
+      },
+      {
+        "href": "dmv-lukao-jiqiao.html",
+        "label": "纽约路考怎么预约？一次通过技巧"
+      },
+      {
+        "href": "dmv-realid-buban.html",
+        "label": "Real ID是什么？在美华人要办吗"
+      },
+      {
+        "href": "dmv-permit-zenme-na.html",
+        "label": "纽约学车permit怎么拿？第一步"
+      },
+      {
+        "href": "dmv-5xiaoshi-kecheng.html",
+        "label": "纽约5小时课程是什么？在哪上"
+      },
+      {
+        "href": "dmv-kaojiazhao-huafei.html",
+        "label": "在纽约考驾照一共要花多少钱？"
+      },
+      {
+        "href": "dmv-huaren-zhinan.html",
+        "label": "华人在纽约考驾照全指南（2026版）"
+      }
+    ]
+  }
+}

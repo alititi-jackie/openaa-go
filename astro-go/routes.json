@@ -1,4 +1,13 @@
 {
   "guides/index.html": "guides/index.html",
-  "guides/dmv/dmv-6dian-shenfen/index.html": "guides/dmv/dmv-6dian-shenfen.html"
+  "guides/dmv/dmv-6dian-shenfen/index.html": "guides/dmv/dmv-6dian-shenfen.html",
+  "guides/dmv/dmv-5xiaoshi-kecheng/index.html": "guides/dmv/dmv-5xiaoshi-kecheng.html",
+  "guides/dmv/dmv-bishi-zhongwen/index.html": "guides/dmv/dmv-bishi-zhongwen.html",
+  "guides/dmv/dmv-huaren-zhinan/index.html": "guides/dmv/dmv-huaren-zhinan.html",
+  "guides/dmv/dmv-kaojiazhao-huafei/index.html": "guides/dmv/dmv-kaojiazhao-huafei.html",
+  "guides/dmv/dmv-lukao-jiqiao/index.html": "guides/dmv/dmv-lukao-jiqiao.html",
+  "guides/dmv/dmv-niuyue-kaojiazhao-liucheng/index.html": "guides/dmv/dmv-niuyue-kaojiazhao-liucheng.html",
+  "guides/dmv/dmv-permit-zenme-na/index.html": "guides/dmv/dmv-permit-zenme-na.html",
+  "guides/dmv/dmv-realid-buban/index.html": "guides/dmv/dmv-realid-buban.html",
+  "guides/dmv/dmv-zhongguo-jiazhao/index.html": "guides/dmv/dmv-zhongguo-jiazhao.html"
 }
