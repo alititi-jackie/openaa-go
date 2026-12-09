@@ -14,7 +14,7 @@
     .top-action:disabled{color:#9aa0a6;cursor:default}
     .top-action svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
     .nav-wrap{position:relative}
-    #navMenu{position:absolute;right:0;top:44px;width:max-content;min-width:0;padding:6px;background:#fff;border:1px solid #e4e4e7;border-radius:12px;box-shadow:0 4px 14px rgba(32,33,36,.12);z-index:30;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif}
+    #navMenu{position:absolute;right:0;top:44px;width:max-content;min-width:0;padding:6px;background:#fff;border:1px solid #d5dce6;border-radius:12px;box-shadow:0 4px 14px rgba(32,33,36,.12);z-index:30;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif}
     .nav-menu[hidden]{display:none}
     #navMenu a{display:flex;align-items:center;justify-content:flex-start;min-height:38px;padding:0 16px;border-radius:8px;color:#27272a;font-size:13px;line-height:1.4;text-decoration:none;white-space:nowrap}
     #navMenu a:hover,#navMenu a:focus-visible{background:#f4f4f5;outline:none}
