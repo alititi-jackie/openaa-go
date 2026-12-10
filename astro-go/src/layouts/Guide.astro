@@ -3,7 +3,7 @@ import { renderHeader, renderFooter, sections } from '../lib/shell';
 interface Props { page: { title:string;meta:Record<string,string>[];canonical:string;structured:unknown[] }; kind:'hub'|'article' }
 const {page,kind}=Astro.props;
 const navigation=sections.filter(section=>section.order).sort((a,b)=>a.order!-b.order!);
-const resources=['install','floating-navigation','toast','progress','progress-reading'];
+const resources=['install','floating-navigation','toast','progress'];
 ---
 <!doctype html>
 <html lang="zh-CN" class="oa-layout" data-oa-preview={process.env.OA_PREVIEW==='1' ? '' : undefined}>

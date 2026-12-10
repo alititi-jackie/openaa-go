@@ -77,7 +77,6 @@ function build(sync){
    $('head').append('<script defer src="'+base+'.js"></script>');
   }
   if(s.id==='nav')$('head').append('<link rel="stylesheet" href="/assets/openaa-ui/subnav.css">');
-  if(s.id==='guides')$('head').append('<link rel="stylesheet" href="/assets/openaa-ui/progress-reading.css"><script defer src="/assets/openaa-ui/progress-reading.js"></script>');
   $('head').append('<script defer src="/assets/go-shell.js"></script>');
   }
   for(const sel of ['.oa-header','.oa-footer','nav[aria-label="全站导航"]','#sitesMenu','#share-page'])assert.equal($(sel).length,1,p+' '+sel);

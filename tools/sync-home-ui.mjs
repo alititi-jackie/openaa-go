@@ -28,7 +28,7 @@ let install=(await get('scripts/install.js')).toString();
 
 await fs.writeFile('assets/openaa-ui/install.js',install);
 await fs.writeFile('assets/openaa-ui/install.css',await get('install.css'));
-for(const name of ['floating-navigation.css','floating-navigation.js','progress.css','progress.js','toast.js','subnav.css','progress-reading.css','progress-reading.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
+for(const name of ['floating-navigation.css','floating-navigation.js','progress.css','progress.js','toast.js','subnav.css'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
 
 let nf=(await get('templates/404.html')).toString().replaceAll('{{SITE_NAME}}','OpenAA Go');
 nf=nf.replace('<a class="oa-404-btn" href="https://go.openaa.com/" target="_blank" rel="noopener">GO 首页</a>','<a class="oa-404-btn" href="/">GO 首页</a>');
