@@ -27,16 +27,12 @@ const CSS = `
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{min-height:100dvh;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;color:#111827;line-height:1.8}
 a{color:#1a73e8}.wrap{max-width:var(--oa-content);margin:0 auto;padding:0 var(--oa-gutter)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;font-weight:800;flex:none}
-.brand img{width:34px;height:34px;border-radius:50%;flex:none;display:block}.brand-name{display:flex;align-items:center;gap:7px}.brand-name b{font-size:19px;color:#111;font-weight:800;letter-spacing:-.5px}.brand-name b em{font-style:normal;color:#1a73e8}.brand-name .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}.brand-name small{font-size:13px;color:#6b7280;font-weight:400}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:8px 0;margin:0 auto 2px}
 .subnav a{white-space:nowrap;padding:6px 12px;border-radius:999px;text-decoration:none;color:#4b5563;font-size:14px}
 .subnav a:hover,.subnav a.on{background:#eff6ff;color:#1765cc}
 /* Unified sticky OpenAA header actions */
 .share-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:120;max-width:calc(100vw - 32px);padding:10px 14px;border-radius:10px;background:#202124;color:#fff;font-size:14px;line-height:1.5;box-shadow:0 8px 28px rgba(0,0,0,.16);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,visibility .18s}
 .share-toast.is-visible{opacity:1;visibility:visible}
-@media(max-width:640px){.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}
-}
 .hero{padding:28px 0 16px}.hero h1{font-size:26px;margin:0 0 8px}.hero .lede{color:#4b5563;font-size:16px;margin:0}
 .article h1{font-size:26px;margin:20px 0 8px}.article .meta{color:#6b7280;font-size:13px;margin-bottom:16px}
 .article h2{font-size:20px;margin:28px 0 12px;padding-bottom:6px;border-bottom:2px solid #eff6ff}
@@ -54,12 +50,11 @@ a{color:#1a73e8}.wrap{max-width:var(--oa-content);margin:0 auto;padding:0 var(--
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
 .card{border:1px solid #d5dce6;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;display:block}
 .card:hover{border-color:#1a73e8}.card img{width:100%;height:150px;object-fit:cover;display:block}
-.card .pad{padding:12px 14px}.card .zh{font-weight:700;font-size:16px}.card .en{color:#6b7280;font-size:13px}
+.card .pad{padding:12px 14px}.card .zh{font-weight:700;font-size:16px}
 .card .desc{font-size:13px;color:#4b5563;margin-top:6px}
 
 .sources{font-size:13px;color:#6b7280;border-top:1px solid #d5dce6;margin-top:32px;padding-top:12px}
 .sources a{color:#6b7280}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(max-width:640px){.hero h1,.article h1{font-size:22px}}
 `;
 
@@ -173,7 +168,6 @@ function renderArticle(a) {
 
 /* ---------------- 构建 ---------------- */
 D('new-york');
-let sitemapUrls = ['https://go.openaa.com/travel/', 'https://go.openaa.com/travel/new-york/'];
 
 // 旅游首页
 {
@@ -214,7 +208,6 @@ let sitemapUrls = ['https://go.openaa.com/travel/', 'https://go.openaa.com/trave
 for (const a of articles) {
   D(`new-york/${a.slug}`);
   writeFileSync(out(`new-york/${a.slug}/index.html`), renderArticle(a));
-  sitemapUrls.push(`https://go.openaa.com/travel/new-york/${a.slug}/`);
 }
 
 console.log('构建完成');

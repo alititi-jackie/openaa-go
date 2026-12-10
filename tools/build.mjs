@@ -38,10 +38,6 @@ function build(sync){
   html=html.replace(/<link\b[^>]*href="(\/assets\/openaa-ui\/[^"]+)"[^>]*>|<script\b[^>]*src="(\/assets\/openaa-ui\/[^"]+)"[^>]*><\/script>/gi,(tag,a,b)=>{const k=a||b;if(seen.has(k))return '';seen.add(k);return tag});
   if(s.id==='home'){
    html=html.replace('<html lang="zh-CN">','<html lang="zh-CN" data-oa-home>').replace('</head>','<link rel="stylesheet" href="/assets/openaa-ui/theme.css"><link rel="stylesheet" href="/assets/openaa-ui/go-home.css"><script src="/assets/openaa-ui/config.js"></script><script src="/assets/openaa-ui/theme.js"></script></head>');
-   /* /install.js retired: the home page registers its SW inline and binds its
-      sites menu via assets/home-actions.js (OpenAAUI.bindMenu), so the legacy
-      tag is dead weight here. Source index.html stays untouched. */
-   html=html.replace(/<script src="\/install\.js" defer=""><\/script>|<script src="\/install\.js" defer><\/script>/,'');
    assert(html.includes('data-oa-home')&&!html.includes('const festivals='));
    assert(!html.includes('src="/install.js"')&&html.includes('serviceWorker')&&html.includes('home-actions.js'));
    write(p,html);continue
@@ -95,7 +91,7 @@ function build(sync){
  for(const [p,t] of targets)assert(fs.existsSync(t||'index.html'),p+' missing '+t);
  const preview=load(read('index.html'));
  preview('html').attr('data-oa-preview','');
- preview('meta[name=robots],script[src*="analytics"],link[rel=manifest],script[src="/install.js"]').remove();
+ preview('meta[name=robots],script[src*="analytics"],link[rel=manifest]').remove();
  preview('head').prepend('<meta name="robots" content="noindex,nofollow">');
  write('home-preview.html',preview.html().replace('if("serviceWorker" in navigator','if(false && "serviceWorker" in navigator'));
  const hash=createHash('sha256');

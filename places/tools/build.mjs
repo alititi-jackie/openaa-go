@@ -25,14 +25,11 @@ const CSS = `
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{min-height:100dvh;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;color:#111827;line-height:1.75}
 a{color:#1a73e8}.wrap{max-width:var(--oa-content);margin:0 auto;padding:0 var(--oa-gutter)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;font-weight:800;flex:none}
-.brand img{width:34px;height:34px;border-radius:50%;flex:none;display:block}.brand-name{display:flex;align-items:center;gap:7px}.brand-name b{font-size:19px;color:#111;font-weight:800;letter-spacing:-.5px}.brand-name b em{font-style:normal;color:#1a73e8}.brand-name .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}.brand-name small{font-size:13px;color:#6b7280;font-weight:400}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:8px 0;margin:0 auto 2px}
 .subnav a{white-space:nowrap;padding:6px 12px;border-radius:999px;text-decoration:none;color:#4b5563;font-size:14px}
 .subnav a:hover,.subnav a.on{background:#eff6ff;color:#1765cc}
 .share-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:120;max-width:calc(100vw - 32px);padding:10px 14px;border-radius:10px;background:#202124;color:#fff;font-size:14px;line-height:1.5;box-shadow:0 8px 28px rgba(0,0,0,.16);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,visibility .18s}
 .share-toast.is-visible{opacity:1;visibility:visible}
-@media(max-width:640px){.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}}
 
 .hero{text-align:center;padding:36px 0 24px}
 .hero h1{font-size:28px;margin:0 0 8px}.hero p{color:#4b5563;margin:0}
@@ -51,11 +48,11 @@ h2.sec{font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:2px so
 .info dt{color:#6b7280}.info dd{margin:0}
 .btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 .btn{display:inline-block;padding:8px 16px;border:1px solid #d5dce6;border-radius:8px;background:#fff;color:#111827;text-decoration:none;font-size:14px;cursor:pointer}
-.btn:hover{border-color:#1a73e8;color:#1765cc}.btn.primary{background:#1a73e8;border-color:#1a73e8;color:#fff}
+.btn:hover{border-color:#1a73e8;color:#1765cc}
 .faq{margin:16px 0}.faq details{border:1px solid #d5dce6;border-radius:8px;margin-bottom:8px;padding:12px 16px}
 .faq summary{font-weight:700;cursor:pointer}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media(max-width:640px){.hero h1{font-size:22px}.info{grid-template-columns:100px 1fr}.brand{gap:8px}.brand img{width:32px;height:32px}.brand-name{gap:7px}.brand-name b{font-size:18px}.brand-name small{font-size:12px}}
+@media(max-width:640px){.hero h1{font-size:22px}.info{grid-template-columns:100px 1fr}}
 `;
 
 function layout({ title, desc, canon, nav, body, jsonld }) {
@@ -191,12 +188,6 @@ D('states');
 }
 
 /* ---------------- 州详情 ---------------- */
-let sitemapUrls = [
-  'https://go.openaa.com/places/',
-  'https://go.openaa.com/places/states/',
-  'https://go.openaa.com/places/chinese-names/',
-  'https://go.openaa.com/places/faq/',
-];
 for (const s of states) {
   const slug = s.usps === 'DC' ? 'district-of-columbia' : slugOf(s.englishName);
   D(`states/${slug}`);
@@ -226,7 +217,6 @@ ${!inState.length ? `<p>本州的城市和社区内容正在陆续收录中，�
     canon: `https://go.openaa.com/places/states/${slug}/`,
     nav: 'states', body, jsonld,
   }));
-  sitemapUrls.push(`https://go.openaa.com/places/states/${slug}/`);
 }
 
 /* ---------------- 地点详情 ---------------- */
@@ -234,7 +224,6 @@ const typeZh = { city: '城市', town: '镇', township: '镇区', borough: '区'
 for (const p of curated) {
   const st = stateByUsps[p.stateCode];
   D(`us/${p.stateCode.toLowerCase()}/${p.slug}`);
-  const gq = `${p.latitude},${p.longitude}`;
   const jsonld = JSON.stringify({
     '@context': 'https://schema.org', '@type': 'Place',
     name: p.englishName, alternateName: p.chineseName,
@@ -272,7 +261,6 @@ ${siblings.length ? `<h2 class="sec">同州相关地区</h2><div class="cards">$
     canon: `https://go.openaa.com/places/us/${p.stateCode.toLowerCase()}/${p.slug}/`,
     nav: '', body, jsonld,
   }));
-  sitemapUrls.push(`https://go.openaa.com/places/us/${p.stateCode.toLowerCase()}/${p.slug}/`);
 }
 
 /* ---------------- 华人常用地名 ---------------- */
@@ -386,7 +374,6 @@ D('faq');
       canon: `https://go.openaa.com/places/faq/${slug}/`,
       nav: '', body: b,
     }));
-    sitemapUrls.push(`https://go.openaa.com/places/faq/${slug}/`);
   });
 }
 

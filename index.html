@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="./logo.png" />
   <link rel="manifest" href="./site.webmanifest" />
   <style>
-    :root{--bg:#fff;--text:#202124;--muted:#70757a;--line:#dfe1e5;--soft:#f1f3f4;--soft-hover:#e8eaed;--brand:#1a73e8;--shadow:0 1px 6px rgba(32,33,36,.22);--content-width:1040px}
+    :root{--bg:#fff;--text:#202124;--muted:#70757a;--line:#dfe1e5;--soft:#f1f3f4;--brand:#1a73e8;--shadow:0 1px 6px rgba(32,33,36,.22);--content-width:1040px}
     *{box-sizing:border-box}html,body{width:100%;min-height:100%;margin:0}body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow-x:hidden;background:var(--bg);color:var(--text);font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}button,input,select{font:inherit}a{color:inherit;text-decoration:none}
     
     .page{width:100%;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:clamp(48px,8vh,92px) 28px 44px}.main{width:min(100%,var(--content-width));text-align:center}.search-wrap,.engine-tabs{width:min(100%,820px);margin-left:auto;margin-right:auto}.brand{margin:0;display:inline-flex;align-items:center;justify-content:center;gap:12px;line-height:1;user-select:none}.brand-logo{width:clamp(56px,5vw,72px);height:clamp(56px,5vw,72px);display:block;object-fit:contain;border-radius:50%}.brand-name{font-family:var(--brand-display-font,Arial,sans-serif);font-size:clamp(50px,5vw,72px);font-weight:var(--brand-display-weight,700);font-style:var(--brand-display-style,normal);letter-spacing:var(--brand-display-spacing,-2.4px);cursor:pointer;-webkit-tap-highlight-color:transparent}.brand-name:active{opacity:.85}.brand-name:focus-visible{outline:2px solid #1a73e8;outline-offset:5px}.brand-name.easter-egg-active{animation:openaa-easter-egg .7s ease-in-out 4;filter:drop-shadow(0 0 8px rgba(26,115,232,.28))}@keyframes openaa-easter-egg{0%,100%{transform:scale(1)}50%{transform:scale(1.055)}}.brand-open{color:#1769ff}.brand-aa{color:#202124}.tagline{margin:12px 0 28px;color:var(--muted);font-size:14px;letter-spacing:.2px;cursor:pointer;display:table;margin-left:auto;margin-right:auto;padding:3px 8px;border-radius:6px;-webkit-tap-highlight-color:transparent;transition:color .15s ease}.tagline:hover{color:#3c4043}.tagline:focus-visible{outline:2px solid #1a73e8;outline-offset:3px}.tagline:active{background:transparent}
@@ -272,7 +272,6 @@
       "use strict";
       const STORAGE_KEY="openaa-go-search-engine";
       const form=document.getElementById("searchForm"),input=document.getElementById("searchInput"),select=document.getElementById("engineSelect"),tabs=Array.from(document.querySelectorAll(".engine-tab"));
-      let deferredInstallPrompt=null;
       const shortcuts=document.getElementById("shortcuts");
       const shortcutItems=Array.from(shortcuts.querySelectorAll(".shortcut"));
       const moreButton=document.createElement("button");
@@ -314,7 +313,6 @@
       function getSavedEngine(){try{return normalizeEngine(localStorage.getItem(STORAGE_KEY))}catch(_){return"google"}}
       function looksLikeUrl(v){return /^(https?:\/\/)/i.test(v)||/^(localhost)(:\d+)?(\/.*)?$/i.test(v)||/^[a-z0-9-]+(\.[a-z0-9-]+)+([/:?#].*)?$/i.test(v)}
       function toUrl(v){return /^https?:\/\//i.test(v)?v:"https://"+v}
-      async function copyText(value){if(navigator.clipboard&&window.isSecureContext){try{await navigator.clipboard.writeText(value);return true}catch(_){}}const ta=document.createElement("textarea");ta.value=value;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.top="-9999px";document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();return ok}
       select.addEventListener("change",()=>setEngine(select.value,true));tabs.forEach(t=>t.addEventListener("click",()=>setEngine(t.dataset.engine,true)));
       form.addEventListener("submit",e=>{e.preventDefault();const q=input.value.trim();if(!q){input.focus();return}const url=looksLikeUrl(q)?toUrl(q):engines[normalizeEngine(select.value)].buildUrl(q);const opened=window.open(url,"_blank","noopener,noreferrer");if(opened)opened.opener=null});
       if("serviceWorker" in navigator&&location.protocol==="https:"){window.addEventListener("load",()=>{navigator.serviceWorker.register("./sw-go.js").catch(()=>{})})}
