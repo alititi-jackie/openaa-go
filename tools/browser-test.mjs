@@ -13,7 +13,7 @@ try{
  assert(response.ok(),path);
  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)) console.log(await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).map(e=>e.tagName+'.'+e.className+' '+e.getBoundingClientRect().right).slice(0,30)));
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path+' overflow '+width);
- if(path==='/')assert.equal(await page.locator('#sitesButton,#shareButton,#navButton,#installButton').count(),4);
+ if(path==='/'){assert.equal(await page.locator('#sitesButton,#shareButton').count(),2);assert.equal(await page.locator('#navButton,#installButton').count(),0);}
  else {
  assert.equal(await page.locator('.oa-header + .oa-sitenav a').count(),5);
  await page.locator('[data-sites-btn]').click({timeout:3000});
