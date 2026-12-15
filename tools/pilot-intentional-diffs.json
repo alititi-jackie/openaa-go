@@ -866,9 +866,10 @@
     },
     "404.html": {
       "fields": [
-        "title"
+        "links",
+        "text"
       ],
-      "reason": "ui 0.20.1: 404 title separator changed to full-width ｜ (页面找不到了｜OpenAA Go).",
+      "reason": "ui 0.21.0 same-window family links: GO button href becomes / and target removed.",
       "screenshot": false
     },
     "index.html": {

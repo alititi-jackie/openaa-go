@@ -1,8 +1,7 @@
 ---
-import { renderHeader, renderFooter, sections } from '../lib/shell';
+import { renderHeader, renderFooter, renderSitenav } from '../lib/shell';
 interface Props { page: { title:string;meta:Record<string,string>[];canonical:string;structured:unknown[] }; kind:'hub'|'article' }
 const {page,kind}=Astro.props;
-const navigation=sections.filter(section=>section.order).sort((a,b)=>a.order!-b.order!);
 const resources=['install','floating-navigation','toast','progress'];
 ---
 <!doctype html>
@@ -20,7 +19,7 @@ const resources=['install','floating-navigation','toast','progress'];
 <script is:inline defer src="/assets/go-shell.js"></script>
 </head><body>
 <Fragment set:html={renderHeader('https://go.openaa.com/guides/','生活指南')}/>
-<nav class="oa-sitenav" aria-label="全站导航"><div class="oa-sitenav-in">{navigation.map(item=><a href={item.href} class={item.id==='guides'?'on':undefined} aria-current={item.id==='guides'?'page':undefined}>{item.label}</a>)}</div></nav>
+<Fragment set:html={renderSitenav('guides')}/>
 <div class={'wrap '+(kind==='hub'?'oa-wrap':'oa-wrap-article')}><slot/></div>
 <Fragment set:html={renderFooter()}/><script is:inline src="/guides/share.js"></script>
 </body></html>
