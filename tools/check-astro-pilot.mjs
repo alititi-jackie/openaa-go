@@ -38,8 +38,8 @@ function snapshot(file){
  $('script,style').remove();
  // Roster change (ui 0.20.2): Go导航 renamed Go搜索, Nav导航 added.
  // Normalize both sides so the gate still catches every other text/link delta.
- const normText=s=>s.replace(/Go导航/g,'Go搜索').replace(/Nav导航/g,'').replace(/OpenAA·nav\.openaa\.com/g,'');
- const normLinks=a=>a.filter(h=>h!=='https://nav.openaa.com/');
+ const normText=s=>s.replace(/Go导航/g,'Go搜索').replace(/Nav导航/g,'').replace(/OpenAA·nav\.openaa\.com/g,'').replace(/常用导航/g,'');
+ const normLinks=a=>a.filter(h=>h!=='https://nav.openaa.com/'&&h!=='/nav/shop.html');
  return {title:$('title').text(),description:$('meta[name=description]').attr('content'),canonical:$('link[rel=canonical]').attr('href'),json,
  text:normText($('body').text().replace(/\s+/g,'')),links:normLinks($('body a').map((_,n)=>$(n).attr('href')).get()),
  images:$('img').map((_,n)=>[$(n).attr('src'),$(n).attr('alt')]).get(),anchors:$('[id]').map((_,n)=>$(n).attr('id')).get()};

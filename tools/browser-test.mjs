@@ -8,27 +8,17 @@ try{
  for(const width of [320,375,390,430,1280,1440]){
  const page=await browser.newPage({viewport:{width,height:860},serviceWorkers:'block'});
  await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:8095/')?r.continue():r.abort());
- for(const path of ['/','/feedback/','/nav/apps.html','/guides/','/travel/','/places/']){
+ for(const path of ['/','/feedback/','/guides/','/travel/','/places/']){
  const response=await page.goto('http://127.0.0.1:8095'+path);
  assert(response.ok(),path);
  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)) console.log(await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).map(e=>e.tagName+'.'+e.className+' '+e.getBoundingClientRect().right).slice(0,30)));
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path+' overflow '+width);
  if(path==='/'){assert.equal(await page.locator('#sitesButton,#shareButton').count(),2);assert.equal(await page.locator('#navButton,#installButton').count(),0);}
  else {
- assert.equal(await page.locator('.oa-header + .oa-sitenav a').count(),5);
+ assert.equal(await page.locator('.oa-header + .oa-sitenav a').count(),4);
  await page.locator('[data-sites-btn]').click({timeout:3000});
  assert(await page.locator('#sitesMenu').isVisible(),path+' menu');
  await page.locator('[data-sites-btn]').click();
- if(path==='/nav/apps.html'){
- for(const store of ['google','apple']){
- await page.locator('[data-store='+store+']').click({timeout:3000});
- for(const q of ['Amazon','zzzz000xyz']){
- await page.fill('#search',q);
- await page.locator('#store-search-link').waitFor({state:'visible',timeout:3000});
- const url=new URL(await page.getAttribute('#store-search-link','href'));
- assert.equal(url.hostname,store==='google'?'play.google.com':'apps.apple.com');
- assert.equal(url.searchParams.get(store==='google'?'q':'term'),q);
- }
  }
  }
  }
@@ -63,11 +53,11 @@ try{
  }
  // Cross-section content alignment: at the 768/1024 breakpoints the main
  // container's content left edge must sit at the same offset from the
- // pillar edge on every section (guides/places/travel/nav/feedback).
+ // pillar edge on every section (guides/places/travel/feedback).
  for(const width of [768,1024]){
  const apage=await browser.newPage({viewport:{width,height:860},serviceWorkers:'block'});
  await apage.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:8095/')?r.continue():r.abort());
- const sels={'/guides/':'.wrap','/places/':'.wrap','/travel/':'.wrap','/nav/apps.html':'.shell','/feedback/':'.wrap'};
+ const sels={'/guides/':'.wrap','/places/':'.wrap','/travel/':'.wrap','/feedback/':'.wrap'};
  const offsets={};
  for(const [path,sel] of Object.entries(sels)){
  await apage.goto('http://127.0.0.1:8095'+path);

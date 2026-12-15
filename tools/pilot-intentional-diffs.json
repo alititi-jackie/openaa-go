@@ -895,6 +895,90 @@
       "fields": [],
       "reason": "ui 0.20.2 roster (Go搜索/Nav导航) changes header menu and footer pixels; text/links normalized in the snapshot comparison and must still match.",
       "screenshot": false
+    },
+    "nav/shop.html": {
+      "fields": [
+        "title",
+        "description",
+        "canonical",
+        "json",
+        "text",
+        "links",
+        "images",
+        "anchors"
+      ],
+      "reason": "Go nav section retired 2026-12-15: page replaced by redirect stub to nav.openaa.com equivalent.",
+      "screenshot": false
+    },
+    "nav/apps.html": {
+      "fields": [
+        "title",
+        "description",
+        "canonical",
+        "json",
+        "text",
+        "links",
+        "images",
+        "anchors"
+      ],
+      "reason": "Go nav section retired 2026-12-15: page replaced by redirect stub to nav.openaa.com equivalent.",
+      "screenshot": false
+    },
+    "nav/ai.html": {
+      "fields": [
+        "title",
+        "description",
+        "canonical",
+        "json",
+        "text",
+        "links",
+        "images",
+        "anchors"
+      ],
+      "reason": "Go nav section retired 2026-12-15: page replaced by redirect stub to nav.openaa.com equivalent.",
+      "screenshot": false
+    },
+    "nav/bank.html": {
+      "fields": [
+        "title",
+        "description",
+        "canonical",
+        "json",
+        "text",
+        "links",
+        "images",
+        "anchors"
+      ],
+      "reason": "Go nav section retired 2026-12-15: page replaced by redirect stub to nav.openaa.com equivalent.",
+      "screenshot": false
+    },
+    "nav/dmv.html": {
+      "fields": [
+        "title",
+        "description",
+        "canonical",
+        "json",
+        "text",
+        "links",
+        "images",
+        "anchors"
+      ],
+      "reason": "Go nav section retired 2026-12-15: page replaced by redirect stub to nav.openaa.com equivalent.",
+      "screenshot": false
+    },
+    "nav/onegobuy.html": {
+      "fields": [
+        "title",
+        "description",
+        "canonical",
+        "json",
+        "text",
+        "links",
+        "images",
+        "anchors"
+      ],
+      "reason": "Go nav section retired 2026-12-15: page replaced by redirect stub to nav.openaa.com equivalent.",
+      "screenshot": false
     }
   },
   "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed."
