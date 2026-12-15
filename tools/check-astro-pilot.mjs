@@ -36,8 +36,12 @@ function snapshot(file){
  const $=load(fs.readFileSync(file,'utf8'));
  const json=$('script[type="application/ld+json"]').map((_,n)=>JSON.stringify(JSON.parse($(n).text()))).get();
  $('script,style').remove();
+ // Roster change (ui 0.20.2): Go导航 renamed Go搜索, Nav导航 added.
+ // Normalize both sides so the gate still catches every other text/link delta.
+ const normText=s=>s.replace(/Go导航/g,'Go搜索').replace(/Nav导航/g,'');
+ const normLinks=a=>a.filter(h=>h!=='https://nav.openaa.com/');
  return {title:$('title').text(),description:$('meta[name=description]').attr('content'),canonical:$('link[rel=canonical]').attr('href'),json,
- text:$('body').text().replace(/\s+/g,''),links:$('body a').map((_,n)=>$(n).attr('href')).get(),
+ text:normText($('body').text().replace(/\s+/g,'')),links:normLinks($('body a').map((_,n)=>$(n).attr('href')).get()),
  images:$('img').map((_,n)=>[$(n).attr('src'),$(n).attr('alt')]).get(),anchors:$('[id]').map((_,n)=>$(n).attr('id')).get()};
 }
 for(const p of files(before)){

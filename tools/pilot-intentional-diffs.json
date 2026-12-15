@@ -863,6 +863,13 @@
       ],
       "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
       "screenshot": false
+    },
+    "404.html": {
+      "fields": [
+        "title"
+      ],
+      "reason": "ui 0.20.1: 404 title separator changed to full-width ｜ (页面找不到了｜OpenAA Go).",
+      "screenshot": false
     }
   },
   "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed."
