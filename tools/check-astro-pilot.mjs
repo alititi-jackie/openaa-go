@@ -25,12 +25,9 @@ for(const p of [...(intentFiles.added||[]),...(intentFiles.removed||[])])
 // Sitemaps: lastmod of an Astro route follows its content file's git history,
 // so it legitimately moves on migration day; compare everything else byte-exact.
 function normalizeSitemap(xml){
-  for(const route of routes){
-    const url='https://go.openaa.com/'+route.replace(/index\.html$/,'');
-    const esc=url.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-    xml=xml.replace(new RegExp('(<loc>'+esc+'</loc>\\s*<lastmod>)[^<]+'),'$1*');
-  }
-  return xml;
+  // lastmod follows each file's git history, so any page touched by the
+  // candidate change legitimately moves; mask all dates, compare the rest.
+  return xml.replace(/(<lastmod>)[^<]+/g,'$1*');
 }
 for(const name of ['sitemap.xml','guides/sitemap.xml'])
  assert.equal(normalizeSitemap(fs.readFileSync(join(after,name),'utf8')),normalizeSitemap(fs.readFileSync(join(before,name),'utf8')),name);
