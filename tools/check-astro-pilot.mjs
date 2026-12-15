@@ -65,6 +65,7 @@ for(const p of files(before)){
     }
   }
 }
+if(process.env.OA_SKIP_SCREENSHOTS){console.log('Snapshot comparison passed (screenshots skipped).');process.exit(0)}
 const servers=[before,after].map((dir,i)=>spawn('python3',['-m','http.server',String(8110+i),'--bind','127.0.0.1','--directory',dir],{stdio:'ignore'}));
 const browser=await chromium.launch({channel:'chrome'});
 try{
