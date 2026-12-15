@@ -62,8 +62,8 @@ jobs:
       - name: Verify Astro routes against the recorded baseline
         if: github.event_name == 'pull_request' && steps.astro-changes.outputs.run == 'true'
         run: |
-          git fetch --quiet origin audit/astro-baseline-20261209
-          git worktree add --detach "$RUNNER_TEMP/go-baseline" origin/audit/astro-baseline-20261209
+          git fetch --quiet origin audit/baseline-20261215
+          git worktree add --detach "$RUNNER_TEMP/go-baseline" origin/audit/baseline-20261215
           ln -s "$GITHUB_WORKSPACE/node_modules" "$RUNNER_TEMP/go-baseline/node_modules"
           (cd "$RUNNER_TEMP/go-baseline" && OA_PREVIEW=1 node tools/build.mjs)
           node tools/check-astro-pilot.mjs "$RUNNER_TEMP/go-baseline/dist"
