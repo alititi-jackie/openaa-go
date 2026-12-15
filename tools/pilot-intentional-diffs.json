@@ -870,6 +870,26 @@
       ],
       "reason": "ui 0.20.1: 404 title separator changed to full-width ｜ (页面找不到了｜OpenAA Go).",
       "screenshot": false
+    },
+    "index.html": {
+      "fields": [
+        "text",
+        "links",
+        "anchors",
+        "images"
+      ],
+      "reason": "Homepage restructured on main after the 2026-12-09 baseline (navWrap/navButton/navMenu/installButton and the 生活指南/中文地名/旅游攻略/常用导航 row removed) plus ui 0.20.2 roster (Go搜索/Nav导航). This PR does not change homepage structure; title/description/canonical/JSON-LD must still match.",
+      "screenshot": false
+    },
+    "home-preview.html": {
+      "fields": [
+        "text",
+        "links",
+        "anchors",
+        "images"
+      ],
+      "reason": "Homepage restructured on main after the 2026-12-09 baseline (navWrap/navButton/navMenu/installButton and the 生活指南/中文地名/旅游攻略/常用导航 row removed) plus ui 0.20.2 roster (Go搜索/Nav导航). This PR does not change homepage structure; title/description/canonical/JSON-LD must still match.",
+      "screenshot": false
     }
   },
   "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed."
