@@ -135,12 +135,12 @@
     "h1": "纽约必去景点推荐：第一次去纽约应该怎么玩",
     "shortTitle": "纽约必去景点",
     "seoTitle": "纽约必去景点推荐：第一次去纽约应该怎么玩 - OpenAA",
-    "desc": "纽约必去景点清单：时代广场、中央公园、洛克菲勒观景台、中央车站、布鲁克林大桥、DUMBO、9·11纪念馆、自由女神像，含门票、预约与游玩时间建议。",
+    "desc": "纽约必去景点清单：时代广场、中央公园、洛克菲勒观景台、中央车站、布鲁克林大桥、DUMBO、9·11纪念馆、自由女神像，含预约、三天路线及游玩时间建议。",
     "lede": "第一次去纽约，景点不在多在精。这8个地标覆盖了纽约的天际线、历史与城市气质，帮你按区域组合，少走冤枉路。",
     "cardDesc": "8大地标怎么选、怎么组合、要不要预约",
     "imageId": "times-square",
     "readMinutes": 10,
-    "datePublished": "2026-10-10",
+    "datePublished": "2026-10-03",
     "sections": [
       {
         "type": "h2",
@@ -153,7 +153,7 @@
             "html": "<strong>免费公共区域</strong>：时代广场、中央公园、中央车站大厅、布鲁克林大桥步行道、DUMBO、9·11纪念广场——都不用买票"
           },
           {
-            "html": "<strong>收费但值得</strong>：Top of the Rock观景台（成人起价$42）、自由女神像渡轮（需预约）"
+            "html": "<strong>收费但值得</strong>：Top of the Rock观景台（票价以官网为准）、自由女神像渡轮（需预约）"
           },
           {
             "html": "<strong>要提前预约</strong>：Top of the Rock、自由女神像（尤其皇冠/基座名额极少）"
@@ -246,6 +246,32 @@
       {
         "type": "tips",
         "html": "8个景点一天走不完。第一次来建议选中城半日+下城半日拼成一天，或分两天慢慢玩。"
+      },
+      {
+        "type": "h2",
+        "text": "时间多一点：帝国大厦、大都会博物馆与三天路线"
+      },
+      {
+        "type": "p",
+        "html": "帝国大厦适合想体验经典纽约天际线的游客；大都会艺术博物馆适合艺术与历史爱好者。两处都建议先查看官方开放时间、预约条件和票价，不把观景台或博物馆门票视为固定价格。大都会馆藏范围很大，初次参观可先选择埃及艺术和欧洲绘画等感兴趣的展区。"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "html": "第一天：中央公园与大都会艺术博物馆，按体力选择展厅。"
+          },
+          {
+            "html": "第二天：时代广场、洛克菲勒中心、第五大道，按预算选择一处收费观景台。"
+          },
+          {
+            "html": "第三天：自由女神像乘船点、下城纪念广场及布鲁克林大桥；登岛行程较长时减少其他景点。"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "html": "带父母或儿童出游时，优先选择有休息设施的路线，提前查看无障碍条件。地铁支付与换乘请参考本站<a href=\"/travel/new-york/transportation/\">纽约公共交通攻略</a>；不要将车费封顶简单理解为固定乘车次数。"
       }
     ],
     "related": [
@@ -265,9 +291,17 @@
       {
         "name": "NYC Tourism 纽约景点指南",
         "url": "https://www.nyctourism.com/"
+      },
+      {
+        "name": "帝国大厦官方访客信息",
+        "url": "https://www.esbnyc.com/"
+      },
+      {
+        "name": "大都会艺术博物馆",
+        "url": "https://www.metmuseum.org/"
       }
     ],
-    "lastUpdatedAt": "2026-10-10",
+    "lastUpdatedAt": "2026-12-15",
     "navLinks": [
       {
         "name": "纽约景点地址导航",
@@ -875,7 +909,7 @@
     "cardDesc": "经典机位+步行路线：日间夜景拍摄建议",
     "imageId": "dumbo-bridge",
     "readMinutes": 8,
-    "datePublished": "2026-10-10",
+    "datePublished": "2026-10-03",
     "sections": [
       {
         "type": "h2",
@@ -903,7 +937,7 @@
       },
       {
         "type": "p",
-        "html": "俯瞰中央公园+帝国大厦同框，约$42。日落时段需提前预约，是拍夜景最稳的选择。"
+        "html": "俯瞰中央公园+帝国大厦同框，票价以官方购票页面为准。日落时段需提前预约，是拍夜景最稳的选择。"
       },
       {
         "type": "h3",
@@ -966,6 +1000,22 @@
       {
         "type": "tips",
         "html": "日出、日落和蓝调时段的光线不同，但人流和天气无法保证。出发前查看当天日出/日落时间与天气；拍摄时不要占用道路、阻挡人行道或进入限制区域。观景台、博物馆及私人场地的三脚架和商业拍摄规定，应以场地方官方说明为准。"
+      },
+      {
+        "type": "h2",
+        "text": "纽约夜景：收费观景台与免费河滨机位"
+      },
+      {
+        "type": "p",
+        "html": "帝国大厦、Top of the Rock 和 Edge 各有不同视角。若想拍摄帝国大厦本身，可考虑 Top of the Rock；若喜欢经典露天观景体验，可比较帝国大厦的票种；Edge 则提供哈德逊城市广场的观景体验。按官方票价、预约时段、室内外空间和恐高情况选择。"
+      },
+      {
+        "type": "p",
+        "html": "预算有限时可比较 DUMBO、布鲁克林高地步道和皇后区 Gantry Plaza State Park。日落与夜间的开放条件、天气及公共交通安排应提前查询。夜间结伴、注意财物，不能保证任何地点绝对安全。"
+      },
+      {
+        "type": "p",
+        "html": "拍摄夜景可使用手机夜景模式或稳定支撑；三脚架是否允许以各场馆规定为准。日落前后预留安检和步行时间，不承诺现场能买到票或获得特定机位。"
       }
     ],
     "related": [
@@ -981,9 +1031,21 @@
       {
         "name": "NYC Tourism 纽约景点指南",
         "url": "https://www.nyctourism.com/"
+      },
+      {
+        "name": "帝国大厦",
+        "url": "https://www.esbnyc.com/"
+      },
+      {
+        "name": "Edge 官方访客信息",
+        "url": "https://www.edgenyc.com/"
+      },
+      {
+        "name": "纽约州公园官方信息",
+        "url": "https://parks.ny.gov/"
       }
     ],
-    "lastUpdatedAt": "2026-10-10",
+    "lastUpdatedAt": "2026-12-15",
     "navLinks": [
       {
         "name": "纽约景点地址导航",
@@ -1001,7 +1063,7 @@
     "cardDesc": "怎么选目的地：公交可达 vs 自驾清单",
     "imageId": "statue-liberty",
     "readMinutes": 10,
-    "datePublished": "2026-10-10",
+    "datePublished": "2026-10-03",
     "sections": [
       {
         "type": "h2",
@@ -1101,6 +1163,34 @@
       {
         "type": "tips",
         "html": "秋叶季（10月中下旬）是哈德逊河谷最美的时候，也是人最多的时候。想清净就选工作日，或反方向去长岛海滩。"
+      },
+      {
+        "type": "h2",
+        "text": "购物、校园与长岛：其他周边一日游选择"
+      },
+      {
+        "type": "h3",
+        "text": "Woodbury Common 购物"
+      },
+      {
+        "type": "p",
+        "html": "可比较曼哈顿出发的长途巴士与自驾，提前查看购物中心官网提供的交通信息、商铺营业安排和优惠条件。不要把历史车票价格、优惠券或免费停车承诺当作实时信息。购买服装鞋履前核对当地适用的销售税。"
+      },
+      {
+        "type": "h3",
+        "text": "普林斯顿大学小镇"
+      },
+      {
+        "type": "p",
+        "html": "可在 NJ TRANSIT 官方查询纽约至 Princeton Junction 及后续接驳交通，安排校园公共区域和小镇步行。注意校园参观限制，确认返回纽约的末班交通。"
+      },
+      {
+        "type": "h3",
+        "text": "长岛海滩与北叉"
+      },
+      {
+        "type": "p",
+        "html": "长岛海滩和 North Fork 适合按季节安排。乘 LIRR 出游需要同时核对到站后的公交或接驳方式；驾车则确认停车、天气和返程交通。不要默认每个海滩都有火车直达。"
       }
     ],
     "related": [
@@ -1120,9 +1210,21 @@
       {
         "name": "New York State Parks 官方公园信息",
         "url": "https://parks.ny.gov/"
+      },
+      {
+        "name": "Woodbury Common 官方购物中心",
+        "url": "https://www.premiumoutlets.com/outlet/woodbury-common"
+      },
+      {
+        "name": "NJ TRANSIT 官方交通信息",
+        "url": "https://www.njtransit.com/"
+      },
+      {
+        "name": "MTA 长岛铁路",
+        "url": "https://new.mta.info/agency/long-island-rail-road"
       }
     ],
-    "lastUpdatedAt": "2026-10-10",
+    "lastUpdatedAt": "2026-12-15",
     "navLinks": [
       {
         "name": "纽约州购物商场地址",
