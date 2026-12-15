@@ -120,3 +120,54 @@ jobs:
                   print(error, flush=True)
                   time.sleep(8)
           PY
+      - name: Verify published New York articles and search entries
+        run: |
+          python3 - <<'PY'
+          import json, os, time
+          from concurrent.futures import ThreadPoolExecutor
+          from html.parser import HTMLParser
+          from urllib.request import urlopen
+
+          class Article(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.canonical = None
+                  self.hrefs = {}
+                  self.text = []
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'link' and a.get('rel') == 'canonical':
+                      self.canonical = a.get('href')
+                  if tag == 'a':
+                      self.hrefs[a.get('href')] = a.get('target')
+              def handle_data(self, text):
+                  self.text.append(text)
+
+          origin = 'https://go.openaa.com'
+          def read(url):
+              with urlopen(url + '?release=' + os.environ['GITHUB_SHA'], timeout=20) as response:
+                  assert response.geturl().split('?')[0] == url, url
+                  return response.read().decode()
+          def verify(a):
+              url = origin + '/travel/new-york/' + a['slug'] + '/'
+              page = Article()
+              page.feed(read(url))
+              assert page.canonical == url and a['h1'] in page.text, url
+              for link in a.get('navLinks', []):
+                  assert link['url'] in page.hrefs and page.hrefs[link['url']] in (None, '_self'), (url, link)
+              return url
+          articles = json.load(open('travel/data/articles.json'))
+          for attempt in range(5):
+              try:
+                  with ThreadPoolExecutor(max_workers=4) as pool:
+                      urls = set(pool.map(verify, articles))
+                  search = json.loads(read(origin + '/search-index.json'))
+                  assert urls <= {entry['url'] for entry in search}
+                  sitemap = read(origin + '/sitemap.xml')
+                  assert all('<loc>' + url + '</loc>' in sitemap for url in urls)
+                  print('Verified production article titles, canonical URLs, related links, sitemap and search:', len(urls))
+                  break
+              except Exception:
+                  if attempt == 4: raise
+                  time.sleep(10)
+          PY
