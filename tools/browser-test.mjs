@@ -20,8 +20,6 @@ try{
  assert(await page.locator('#sitesMenu').isVisible(),path+' menu');
  await page.locator('[data-sites-btn]').click();
  }
- }
- }
  if(width===390||width===1440){await page.screenshot({path:'screens/'+width+'-'+path.replaceAll('/','_')+'.png'});}
  }
  if(await page.locator('html[data-oa-preview]').count()) for(const mode of ['classic','minimal','dark']){
