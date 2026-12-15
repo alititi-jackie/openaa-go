@@ -16,6 +16,8 @@ const D = (p) => mkdirSync(join(root, p), { recursive: true });
 
 const articles = JSON.parse(readFileSync(out('data/articles.json'), 'utf-8'));
 const images = JSON.parse(readFileSync(out('data/images.json'), 'utf-8'));
+const navAddress = 'https://nav.openaa.com/category/nyc-address/?region='+encodeURIComponent('纽约州');
+const navLink = (place) => navAddress + (place ? '&place='+encodeURIComponent(place) : '');
 const imgById = Object.fromEntries(images.map((i) => [i.id, i]));
 
 /* 统一 HTML 转义 */
@@ -53,6 +55,7 @@ a{color:#1a73e8}.wrap{max-width:var(--oa-content);margin:0 auto;padding:0 var(--
 .card .pad{padding:12px 14px}.card .zh{font-weight:700;font-size:16px}
 .card .desc{font-size:13px;color:#4b5563;margin-top:6px}
 
+.related-nav{border:1px solid #d5dce6;border-radius:12px;padding:12px 16px;margin:20px 0}.related-nav h2{margin:0 0 8px}.related-nav a{display:block;padding:8px 0;border-bottom:1px solid #e5e7eb;text-decoration:none}.related-nav a:last-child{border-bottom:0}
 .sources{font-size:13px;color:#6b7280;border-top:1px solid #d5dce6;margin-top:32px;padding-top:12px}
 .sources a{color:#6b7280}
 @media(max-width:640px){.hero h1,.article h1{font-size:22px}}
@@ -155,6 +158,7 @@ function renderArticle(a) {
       if (s.type === 'list') return `<ul>` + s.items.map((it) => `<li>${typeof it === 'string' ? it : it.html}</li>`).join('') + `</ul>`;
       return '';
     }).join('\n') +
+    (a.navLinks?.length ? '<section class="related-nav" aria-label="相关实用导航"><h2>相关实用导航</h2>'+a.navLinks.map(x=>'<a href="'+escHtml(x.url)+'">'+escHtml(x.name)+' →</a>').join('')+'</section>' : '') +
     (a.related && a.related.length ? `<h2>相关攻略</h2><ul>` + a.related.map((r) => {
       const ra = articles.find((x) => x.slug === r);
       return ra ? `<li><a href="/travel/new-york/${ra.slug}/">${escHtml(ra.shortTitle)}</a></li>` : '';
@@ -179,7 +183,7 @@ D('new-york');
   }).join('');
   const body = `<div class="hero"><h1>美国旅游攻略｜纽约一日游、景点路线与出行指南</h1>
 <p class="lede">提供纽约及周边旅游路线、必去景点、交通方式、预算参考和实用旅行建议，帮助华人更轻松地安排美国旅行。</p>
-<p style="margin-top:16px"><a href="/travel/new-york/" style="font-weight:700">浏览纽约旅游攻略 →</a> &nbsp; <a href="/travel/new-york/one-day-itinerary/">查看纽约一日游路线 →</a> &nbsp; <a href="https://tools.openaa.com/usa/nyc-attractions/" target="_blank" rel="noopener noreferrer">查找景点地址与地图导航 →</a></p></div>
+<p style="margin-top:16px"><a href="/travel/new-york/" style="font-weight:700">浏览纽约旅游攻略 →</a> &nbsp; <a href="/travel/new-york/one-day-itinerary/">查看纽约一日游路线 →</a> &nbsp; <a href="${escHtml(navLink())}">查找景点地址与地图导航 →</a></p></div>
 <h2 style="font-size:20px;margin:24px 0 12px">纽约精选攻略</h2>
 <div class="cards">${cards}</div>`;
   writeFileSync(out('index.html'), layout({
