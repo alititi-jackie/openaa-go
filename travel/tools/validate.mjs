@@ -33,6 +33,16 @@ for (const im of images) {
 }
 for (const a of articles) {
   if (a.imageId && !imgIds.has(a.imageId)) err(`文章 ${a.slug} 的图片 ${a.imageId} 未登记`);
+  for (const l of a.navLinks || []) {
+    try {
+      const u = new URL(l.url);
+      if (!l.name || u.protocol !== 'https:' || !['nav.openaa.com','tools.openaa.com'].includes(u.hostname)) err('非法相关入口: '+a.slug);
+      const html = readFileSync(join(root,'new-york',a.slug,'index.html'),'utf8');
+      const expected = l.url.replace(/&/g,'&amp;');
+      if (!html.includes('href="'+expected+'"')) err('缺相关入口: '+a.slug);
+      if (html.includes('href="'+expected+'" target="_blank"')) err('相关入口打开方式错误: '+a.slug);
+    } catch (e) { err('相关入口检查失败: '+a.slug+' '+e.message); }
+  }
   if (!a.lastUpdatedAt) err(`文章 ${a.slug} 缺内容更新时间`);
   if (!a.sources || !a.sources.length) err(`文章 ${a.slug} 缺来源`);
 }
