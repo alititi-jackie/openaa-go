@@ -39,40 +39,10 @@
     "id": "nav",
     "label": "常用导航",
     "href": "/nav/shop.html",
-    "order": 5,
-    "sitemap": true,
-    "search": true,
-    "build": null,
-    "children": [
-      [
-        "购物导航",
-        "/nav/shop.html"
-      ],
-      [
-        "常用APP",
-        "/nav/apps.html"
-      ],
-      [
-        "AI工具",
-        "/nav/ai.html"
-      ],
-      [
-        "银行金融",
-        "/nav/bank.html"
-      ],
-      [
-        "DMV官网",
-        "/nav/dmv.html"
-      ],
-      [
-        "纽约地址",
-        "https://tools.openaa.com/usa/nyc-attractions/"
-      ],
-      [
-        "OpenAA导航",
-        "https://openaa.com/navigation"
-      ]
-    ]
+    "order": null,
+    "sitemap": false,
+    "search": false,
+    "build": null
   },
   {
     "id": "about",

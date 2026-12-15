@@ -108,9 +108,6 @@ function readPublicPages() {
     seen.add(page.url);
   }
   if (!pages.some(page => page.isHome)) throw new Error("Homepage canonical URL is missing.");
-  if (!pages.some(page => page.url === baseUrl + "/nav/apps.html")) {
-    throw new Error("APP navigation page is missing from the generated public pages.");
-  }
   return pages;
 }
 
@@ -142,5 +139,5 @@ fs.writeFileSync(path.join(repoRoot, "guides/sitemap.xml"), guideXml, "utf8");
 
 console.log("Root sitemap URLs: " + pages.length);
 console.log("Guide sitemap URLs: " + guidePages.length);
-console.log("APP navigation included: " + pages.some(page => page.url === baseUrl + "/nav/apps.html"));
+
 console.log("Lastmod dates sourced from Git history.");
