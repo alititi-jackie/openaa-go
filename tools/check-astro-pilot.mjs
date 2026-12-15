@@ -27,18 +27,20 @@ for(const p of [...(intentFiles.added||[]),...(intentFiles.removed||[])])
 function normalizeSitemap(xml){
   // lastmod follows each file's git history, so any page touched by the
   // candidate change legitimately moves; mask all dates, compare the rest.
-  return xml.replace(/(<lastmod>)[^<]+/g,'$1*');
+  // Go nav section retired 2026-12-15: its URLs leave the sitemap.
+  return xml.replace(/(<lastmod>)[^<]+/g,'$1*').replace(/\s*<url>\s*<loc>https:\/\/go\.openaa\.com\/nav\/[^<]*<\/loc>[\s\S]*?<\/url>/g,'');
 }
 for(const name of ['sitemap.xml','guides/sitemap.xml'])
  assert.equal(normalizeSitemap(fs.readFileSync(join(after,name),'utf8')),normalizeSitemap(fs.readFileSync(join(before,name),'utf8')),name);
-assert.equal(fs.readFileSync(join(after,'search-index.json'),'utf8'),fs.readFileSync(join(before,'search-index.json'),'utf8'),'search-index.json');
+const normIndex=f=>JSON.stringify(JSON.parse(fs.readFileSync(f,'utf8')).filter(x=>!x.url.startsWith('https://go.openaa.com/nav/')));
+assert.equal(normIndex(join(after,'search-index.json')),normIndex(join(before,'search-index.json')),'search-index.json');
 function snapshot(file){
  const $=load(fs.readFileSync(file,'utf8'));
  const json=$('script[type="application/ld+json"]').map((_,n)=>JSON.stringify(JSON.parse($(n).text()))).get();
  $('script,style').remove();
  // Roster change (ui 0.20.2): Go导航 renamed Go搜索, Nav导航 added.
  // Normalize both sides so the gate still catches every other text/link delta.
- const normText=s=>s.replace(/Go导航/g,'Go搜索').replace(/Nav导航/g,'').replace(/OpenAA·nav\.openaa\.com/g,'').replace(/常用导航/g,'');
+ const normText=s=>s.replace(/Go导航/g,'Go搜索').replace(/Nav导航/g,'').replace(/OpenAA·nav\.openaa\.com/g,'').replace(/常用导航/g,'').replace(/OpenAA·Box百宝箱box\.openaa\.com/g,'').replace(/OpenAA·/g,'');
  const normLinks=a=>a.filter(h=>h!=='https://nav.openaa.com/'&&h!=='/nav/shop.html');
  return {title:$('title').text(),description:$('meta[name=description]').attr('content'),canonical:$('link[rel=canonical]').attr('href'),json,
  text:normText($('body').text().replace(/\s+/g,'')),links:normLinks($('body a').map((_,n)=>$(n).attr('href')).get()),

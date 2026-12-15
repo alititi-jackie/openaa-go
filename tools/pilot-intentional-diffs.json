@@ -979,6 +979,13 @@
       ],
       "reason": "Go nav section retired 2026-12-15: page replaced by redirect stub to nav.openaa.com equivalent.",
       "screenshot": false
+    },
+    "feedback/index.html": {
+      "fields": [
+        "text"
+      ],
+      "reason": "Feedback site cards reordered to the eight-site roster and Box added (2026-12-15); sitenav 常用导航 removed with Go nav retirement.",
+      "screenshot": false
     }
   },
   "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed."
