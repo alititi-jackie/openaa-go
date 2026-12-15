@@ -122,7 +122,13 @@
         "url": "https://www.jfkairport.com/to-from-airport/air-train"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约地铁及机场实用地址",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E5%AE%9E%E7%94%A8"
+      }
+    ]
   },
   {
     "slug": "best-attractions",
@@ -261,7 +267,17 @@
         "url": "https://www.nyctourism.com/"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约景点地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
+      },
+      {
+        "name": "纽约全部地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E"
+      }
+    ]
   },
   {
     "slug": "one-day-itinerary",
@@ -382,7 +398,17 @@
         "url": "https://www.nps.gov/stli/planyourvisit/fees.htm"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约景点地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
+      },
+      {
+        "name": "纽约交通及实用地址",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E5%AE%9E%E7%94%A8"
+      }
+    ]
   },
   {
     "slug": "free-things-to-do",
@@ -501,7 +527,13 @@
         "url": "https://www.nyc.gov/html/dot/html/ferrybus/staten-island-ferry.shtml"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约景点地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
+      }
+    ]
   },
   {
     "slug": "family-travel",
@@ -599,7 +631,13 @@
         "url": "https://www.nyctourism.com/"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约景点地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
+      }
+    ]
   },
   {
     "slug": "rainy-day",
@@ -709,7 +747,17 @@
         "url": "https://www.moma.org/visit/"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约景点地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
+      },
+      {
+        "name": "纽约购物商场地址",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E8%B4%AD%E7%89%A9"
+      }
+    ]
   },
   {
     "slug": "travel-budget",
@@ -805,7 +853,17 @@
         "url": "https://www.topoftherocknyc.com/"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约景点地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
+      },
+      {
+        "name": "小费计算器",
+        "url": "https://tools.openaa.com/tools/tip-calculator/"
+      }
+    ]
   },
   {
     "slug": "photo-spots",
@@ -925,7 +983,13 @@
         "url": "https://www.nyctourism.com/"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约景点地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
+      }
+    ]
   },
   {
     "slug": "day-trips",
@@ -1058,7 +1122,17 @@
         "url": "https://parks.ny.gov/"
       }
     ],
-    "lastUpdatedAt": "2026-10-10"
+    "lastUpdatedAt": "2026-10-10",
+    "navLinks": [
+      {
+        "name": "纽约州购物商场地址",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E8%B4%AD%E7%89%A9"
+      },
+      {
+        "name": "纽约州景点地址",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
+      }
+    ]
   },
   {
     "slug": "bryant-park-winter-village",
@@ -1165,6 +1239,12 @@
       {
         "name": "NYC Tourism官方",
         "url": "https://www.nyctourism.com/"
+      }
+    ],
+    "navLinks": [
+      {
+        "name": "纽约景点地址导航",
+        "url": "https://nav.openaa.com/category/nyc-address/?region=%E7%BA%BD%E7%BA%A6%E5%B7%9E&place=%E6%99%AF%E7%82%B9"
       }
     ]
   }
