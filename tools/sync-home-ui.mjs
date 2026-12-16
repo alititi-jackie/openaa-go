@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-const revision='ec537329ffa7e6b7e'; // openaa-ui 0.23.1
+const revision='78ab4aec02c18c3bc46161b0d58d45519c1eaec2'; // openaa-ui 0.24.1
 async function get(path){const r=await fetch('https://raw.githubusercontent.com/alititi-jackie/openaa-ui/'+revision+'/'+path);if(!r.ok)throw Error(path+': '+r.status);return Buffer.from(await r.arrayBuffer());}
 await fs.mkdir('assets/openaa-ui',{recursive:true});
 for(const name of ['logo.png','favicon.ico']){const bytes=await get('assets/brand/'+name);const old=await fs.readFile(name);if(!old.equals(bytes))throw Error('Brand mismatch: '+name);await fs.writeFile(name,bytes);}
@@ -33,7 +33,7 @@ let install=(await get('scripts/install.js')).toString();
 
 await fs.writeFile('assets/openaa-ui/install.js',install);
 await fs.writeFile('assets/openaa-ui/install.css',await get('install.css'));
-for(const name of ['floating-navigation.css','floating-navigation.js','progress.css','progress.js','toast.js','subnav.css'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
+for(const name of ['floating-navigation.css','floating-navigation.js','progress.css','progress.js','toast.js','subnav.css','dialog.css','dialog.js','lightbox.css','lightbox.js'])await fs.writeFile('assets/openaa-ui/'+name,await get(name));
 
 const shell=await import('./openaa-ui/shell.mjs');
 await fs.writeFile('404.html',shell.render404({siteId:'go',siteName:'OpenAA Go',uiBase:'/assets/openaa-ui/',logo:'/logo.png'}));
