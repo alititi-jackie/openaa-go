@@ -314,7 +314,7 @@
       function looksLikeUrl(v){return /^(https?:\/\/)/i.test(v)||/^(localhost)(:\d+)?(\/.*)?$/i.test(v)||/^[a-z0-9-]+(\.[a-z0-9-]+)+([/:?#].*)?$/i.test(v)}
       function toUrl(v){return /^https?:\/\//i.test(v)?v:"https://"+v}
       select.addEventListener("change",()=>setEngine(select.value,true));tabs.forEach(t=>t.addEventListener("click",()=>setEngine(t.dataset.engine,true)));
-      form.addEventListener("submit",e=>{e.preventDefault();const q=input.value.trim();if(!q){input.focus();return}const url=looksLikeUrl(q)?toUrl(q):engines[normalizeEngine(select.value)].buildUrl(q);const opened=window.open(url,"_blank","noopener,noreferrer");if(opened)opened.opener=null});
+      form.addEventListener("submit",e=>{e.preventDefault();const q=input.value.trim();if(!q){input.focus();return}const url=looksLikeUrl(q)?toUrl(q):engines[normalizeEngine(select.value)].buildUrl(q);const destination=new URL(url,location.href);const sameSite=[...document.querySelectorAll("#sitesMenu a[href]")].some(a=>new URL(a.href).host===destination.host);if(sameSite&&!destination.username&&!destination.password&&["http:","https:"].includes(destination.protocol)){location.assign(url);return}const opened=window.open(url,"_blank","noopener,noreferrer");if(opened)opened.opener=null});
       if("serviceWorker" in navigator&&location.protocol==="https:"){window.addEventListener("load",()=>{navigator.serviceWorker.register("./sw-go.js").catch(()=>{})})}
       setEngine(getSavedEngine());
       scheduleShortcutLayout();
