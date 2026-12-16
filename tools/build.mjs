@@ -92,4 +92,4 @@ async function build(sync){
  for(const p of fs.readdirSync('.',{recursive:true}).sort())if(fs.statSync(p).isFile())hash.update(p).update(fs.readFileSync(p));
  console.log(pages.length+' pages, '+index.length+' search entries');return hash.digest('hex');
 }
-try{assert.equal(await build(true),await build(false),'Non-deterministic site')}finally{process.chdir(root);fs.rmSync('.go-cache',{recursive:true,force:true})}
+try{assert.equal(await build(true),await build(false),'Non-deterministic site');process.chdir(root);run(process.execPath,['tools/prepare-family.mjs','dist',origin],{stdio:'inherit'})}finally{process.chdir(root);fs.rmSync('.go-cache',{recursive:true,force:true})}

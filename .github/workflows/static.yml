@@ -38,6 +38,8 @@ jobs:
         env:
           OA_PREVIEW: ${{ github.event_name == 'pull_request' && '1' || '0' }}
       - run: mkdir -p screens && node tools/browser-test.mjs
+      - name: Exercise deployed Tools and Nav at phone and desktop widths
+        run: node tools/check-live-navigation.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -64,6 +66,8 @@ jobs:
         run: |
           git fetch --quiet origin audit/baseline-20261215
           git worktree add --detach "$RUNNER_TEMP/go-baseline" origin/audit/baseline-20261215
+          # Compare the independent travel section with the production-verified migration in PR 23.
+          git -C "$RUNNER_TEMP/go-baseline" checkout 1e2e34ee748f329ea1d3273d7b5803ce134e4c22 -- travel
           ln -s "$GITHUB_WORKSPACE/node_modules" "$RUNNER_TEMP/go-baseline/node_modules"
           (cd "$RUNNER_TEMP/go-baseline" && OA_PREVIEW=1 node tools/build.mjs)
           node tools/check-astro-pilot.mjs "$RUNNER_TEMP/go-baseline/dist"
