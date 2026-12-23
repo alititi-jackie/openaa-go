@@ -23,6 +23,7 @@ async function build(sync){
  if(sync){node('tools/sync-home-ui.mjs');for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','tools/openaa-ui','openaa-ui-inner.css','index.html','404.html'])fs.cpSync(p,'../.go-cache/'+p,{recursive:true});}
  else for(const p of ['assets/openaa-ui','tools/sites.json','tools/header.tpl','tools/footer.tpl','tools/openaa-ui','openaa-ui-inner.css','index.html','404.html'])fs.cpSync('../.go-cache/'+p,p,{recursive:true});
 
+ {let h=read('404.html');const sc='<script>(function(){var p=location.pathname;if(p.indexOf("/apps/")===0){location.replace("https://nav.openaa.com/apps/");return}if(p.indexOf("/categories/")===0||p.indexOf("/navigation/")===0)location.replace("https://nav.openaa.com/")})();</script>';if(!h.includes('nav.openaa.com/apps'))write('404.html',h.replace('</head>',sc+'</head>'))}
  const shell=await import('file://'+process.cwd()+'/tools/openaa-ui/shell.mjs');
  run(process.execPath,['tools/build-astro.mjs'],{cwd:root,stdio:'inherit'});
  for(const s of sections)if(s.build)node(s.build);
@@ -32,9 +33,10 @@ async function build(sync){
  const index=[],targets=[],pages=fs.readdirSync('.',{recursive:true}).filter(p=>p.endsWith('.html')).sort();
  for(const p of pages){
   if(p==='404.html'||p==='baidu_verify_codeva-zLv4FfYxPB.html'||p.startsWith('tools/'))continue;
+  let html=read(p);
+  if(/<meta[^>]+http-equiv="refresh"/i.test(html))continue;
   const s=sections.find(x=>x.id===(p==='index.html'?'home':p.split('/')[0]));
   assert(s,'Unregistered '+p);
-  let html=read(p);
   const seen=new Set();
   html=html.replace(/<link\b[^>]*href="(\/assets\/openaa-ui\/[^"]+)"[^>]*>|<script\b[^>]*src="(\/assets\/openaa-ui\/[^"]+)"[^>]*><\/script>/gi,(tag,a,b)=>{const k=a||b;if(seen.has(k))return '';seen.add(k);return tag});
   if(s.id==='home'){
