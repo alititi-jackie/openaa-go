@@ -13,7 +13,7 @@ try {
       assert.ok([null,'_self'].includes(await card.getAttribute('target')));
       await card.click();
       await page.waitForURL('https://nav.openaa.com/category/nyc-address/**');
-      await page.waitForFunction(() => document.querySelector('#area')?.value === '纽约州');
+      // Nav region filter disabled 2026-12-22; no #area preselection expected.
       await page.locator('#results .nav-resource').first().waitFor();
       const addresses = page.locator('#results .nav-place-address');
       assert.ok(await addresses.count() > 0);
