@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-const revision='cf8b88f5d239e1bea18afd741db2f33c71b789d1'; // openaa-ui 0.25.0
+const revision='7b651b0ce743e799275fdd41c7b69e1ed9e2cfbc'; // openaa-ui 0.26.0
 async function get(path){const r=await fetch('https://raw.githubusercontent.com/alititi-jackie/openaa-ui/'+revision+'/'+path);if(!r.ok)throw Error(path+': '+r.status);return Buffer.from(await r.arrayBuffer());}
 await fs.mkdir('assets/openaa-ui',{recursive:true});
 for(const name of ['logo.png','favicon.ico']){const bytes=await get('assets/brand/'+name);const old=await fs.readFile(name);if(!old.equals(bytes))throw Error('Brand mismatch: '+name);await fs.writeFile(name,bytes);}
@@ -24,7 +24,7 @@ await fs.mkdir('tools/openaa-ui/templates',{recursive:true});
 await fs.mkdir('tools/openaa-ui/icons',{recursive:true});
 await fs.mkdir('tools/openaa-ui/themes',{recursive:true});
 await fs.mkdir('tools/openaa-ui/assets/brand',{recursive:true});
-for(const f of ['shell.mjs','sites.json','about.json','templates/header.html','templates/footer.html','templates/404.html','icons/grid.svg','icons/share.svg','themes/config.json'])
+for(const f of ['shell.mjs','sites.json','about.json','privacy.json','templates/header.html','templates/footer.html','templates/404.html','icons/grid.svg','icons/share.svg','themes/config.json'])
  await fs.writeFile('tools/openaa-ui/'+f,await get(f));
 let css='';
 for(const file of ['tokens.css','layout.css','header.css','footer.css','navigation.css','controls.css','content.css','feedback.css']) css+=(await get(file)).toString()+'\n';
