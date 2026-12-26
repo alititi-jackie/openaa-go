@@ -1136,6 +1136,16 @@
       "fields": [],
       "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
       "screenshot": false
+    },
+    "about/index.html": {
+      "fields": [
+        "title",
+        "description",
+        "text",
+        "links"
+      ],
+      "reason": "2026-12-26 站长批准，关于页使用共享品牌、更新本站职能，保留 canonical、其他 SEO 及页面结构。",
+      "screenshot": false
     }
   },
   "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed.",

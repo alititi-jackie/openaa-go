@@ -53,6 +53,7 @@ async function build(sync){
   const brand=$('[data-go-header]'),label=brand.attr('data-label')||s.label;
   assert.equal($('[data-go-footer]').length,1,p);
   assert.equal($('.topbar,footer.uft,.oa-header,.oa-footer,nav[aria-label="站内导航"]').length,0,p);
+  if (p==='about/index.html') { const about=$('[data-oa-about]'); assert.equal(about.length,1,p); about.replaceWith(shell.renderAboutOpenAA()); }
   $('[data-go-header]').replaceWith(shell.renderHeader({siteId:'go',siteName:'Go搜索',label,home:brand.attr('data-href')||s.href,uiBase:'/assets/openaa-ui/',logo:'/logo.png'}));
   $('.oa-header').after(shell.renderSitenav(nav.map(x=>({label:x.label,href:x.href,current:x.id===s.id}))));
   if(s.children){const sub=$('nav.nav-categories');assert.equal(sub.length,1,p);sub.attr('class','oa-subnav');sub.html('<div class="oa-subnav-in">'+links(s.children.map(([l,u])=>[l,u,u]),'/'+p)+'</div>');}
