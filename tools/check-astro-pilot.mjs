@@ -16,6 +16,11 @@ const intent=fs.existsSync('tools/pilot-intentional-diffs.json')
   ? JSON.parse(fs.readFileSync('tools/pilot-intentional-diffs.json','utf8')) : {};
 const intentFiles=intent.files||{added:[],removed:[]};
 const intentPages=intent.pages||{};
+const publicUrl=p=>'https://go.openaa.com/'+(p.endsWith('/index.html')?p.slice(0,-'index.html'.length):p);
+const addedGuides=new Set(intentFiles.added.filter(p=>p.startsWith('guides/')&&p.endsWith('.html')).map(publicUrl));
+const removedPages=new Set(intentFiles.removed.filter(p=>p.endsWith('.html')));
+const changedTitles=new Set(Object.entries(intentPages).filter(([,v])=>(v.fields||[]).includes('title')).map(([p])=>publicUrl(p)));
+
 const files=dir=>fs.readdirSync(dir,{recursive:true}).filter(p=>p.endsWith('.html')).sort();
 const afterFiles=files(after).filter(p=>!intentFiles.added.includes(p));
 const beforeFiles=files(before).filter(p=>!intentFiles.removed.includes(p));
@@ -28,11 +33,11 @@ function normalizeSitemap(xml){
   // lastmod follows each file's git history, so any page touched by the
   // candidate change legitimately moves; mask all dates, compare the rest.
   // Go nav section retired 2026-12-15: its URLs leave the sitemap.
-  return xml.replace(/(<lastmod>)[^<]+/g,'$1*').replace(/\s*<url>\s*<loc>https:\/\/go\.openaa\.com\/nav\/[^<]*<\/loc>[\s\S]*?<\/url>/g,'');
+  return xml.replace(/\s*<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g,(tag,url)=>addedGuides.has(url)?'':tag).replace(/(<lastmod>)[^<]+/g,'$1*').replace(/\s*<url>\s*<loc>https:\/\/go\.openaa\.com\/nav\/[^<]*<\/loc>[\s\S]*?<\/url>/g,'');
 }
 for(const name of ['sitemap.xml','guides/sitemap.xml'])
  assert.equal(normalizeSitemap(fs.readFileSync(join(after,name),'utf8')),normalizeSitemap(fs.readFileSync(join(before,name),'utf8')),name);
-const normIndex=f=>JSON.stringify(JSON.parse(fs.readFileSync(f,'utf8')).filter(x=>!x.url.startsWith('https://go.openaa.com/nav/')));
+const normIndex=f=>JSON.stringify(JSON.parse(fs.readFileSync(f,'utf8')).filter(x=>!x.url.startsWith('https://go.openaa.com/nav/')&&!addedGuides.has(x.url)).map(x=>changedTitles.has(x.url)?{...x,title:'[intentional editorial title]'}:x));
 assert.equal(normIndex(join(after,'search-index.json')),normIndex(join(before,'search-index.json')),'search-index.json');
 function snapshot(file){
  const $=load(fs.readFileSync(file,'utf8'));
@@ -46,7 +51,7 @@ function snapshot(file){
  text:normText($('body').text().replace(/\s+/g,'')),links:normLinks($('body a').map((_,n)=>$(n).attr('href')).get()),
  images:$('img').map((_,n)=>[$(n).attr('src'),$(n).attr('alt')]).get(),anchors:$('[id]').map((_,n)=>$(n).attr('id')).get()};
 }
-for(const p of files(before)){
+for(const p of files(before).filter(p=>!removedPages.has(p))){
   const a=snapshot(join(after,p)), b=snapshot(join(before,p));
   const allow=intentPages[p];
   if(!allow){ assert.deepEqual(a,b,p); continue; }
@@ -71,6 +76,21 @@ const browser=await chromium.launch({channel:'chrome'});
 try{
  for(const width of [390,768,1024,1440]){
   for(const route of routes){
+   if(addedGuides.has(publicUrl(route))){
+    const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1,serviceWorkers:'block'});
+    try{
+     await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:')?r.continue():r.abort());
+     const response=await page.goto('http://127.0.0.1:8111/'+route);
+     assert(response.ok(),route);
+     assert.equal(await page.locator('article h1').count(),1,route);
+     assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),publicUrl(route));
+     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflow '+width);
+     assert.equal(await page.locator('.cta-card').count(),1,route);
+     await page.locator('[data-sites-btn]').click();
+     assert(await page.locator('#sitesMenu').isVisible(),route);
+    }finally{await page.close()}
+    continue;
+   }
    const captures=[];
    for(const port of [8110,8111]){
     const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1,serviceWorkers:'block'});

@@ -1,6 +1,7 @@
 import {chromium} from 'playwright';
 import {spawn} from 'node:child_process';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 const server=spawn('python3',['-m','http.server','8095','--bind','127.0.0.1','--directory','dist'],{stdio:'inherit'});
 try{
  const browser=await chromium.launch({channel:'chrome'});
@@ -48,6 +49,33 @@ try{
  if(width===390||width===1440)await page.screenshot({path:'screens/home-'+width+'-'+query+'.png'});
  }
  await page.close();
+ }
+ // Editorial guides use the same existing shell, links, and metadata as the rest of Go.
+ const editorial=JSON.parse(fs.readFileSync('tools/pilot-intentional-diffs.json','utf8')).editorialGuides||[];
+ for(const width of [390,1440]){
+  const page=await browser.newPage({viewport:{width,height:860},serviceWorkers:'block'});
+  try{
+   await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:8095/')?r.continue():r.abort());
+   for(const route of editorial){
+    const guide=JSON.parse(fs.readFileSync('astro-go/src/content/'+route.replace(/\.html$/,'.json'),'utf8'));
+    const response=await page.goto('http://127.0.0.1:8095/'+route);
+    assert(response.ok(),route);
+    assert.equal(await page.locator('article h1').innerText(),guide.heading);
+    assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),guide.canonical);
+    assert.equal(await page.locator('.cta-card').getAttribute('href'),guide.callout.href);
+    assert.notEqual(await page.locator('.cta-card').getAttribute('target'),'_blank');
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflow '+width);
+    const text=await page.locator('article').innerText();assert(text.includes('OpenAA')&&text.includes('华人'),route+' brand context');
+    // The prepared family policy must keep approved family destinations in the current window.
+    const badTargets=await page.locator('article a,.related a,.cta-card').evaluateAll(el=>el.filter(a=>['openaa.com','go.openaa.com','nav.openaa.com','dmv.openaa.com','en.openaa.com','tools.openaa.com','box.openaa.com','number.openaa.com'].includes(new URL(a.href).hostname)&&a.target==='_blank').map(a=>a.href));
+    assert.deepEqual(badTargets,[],route+' family links');
+    const ld=await page.locator('script[type="application/ld+json"]').evaluateAll(n=>n.map(n=>JSON.parse(n.textContent)));
+    assert(ld.some(x=>x['@type']==='Article'&&x.headline===guide.heading&&x.datePublished===guide.publishedAt&&x.dateModified===guide.updatedAt),route+' structured metadata');
+    await page.locator('[data-sites-btn]').click();assert(await page.locator('#sitesMenu').isVisible(),route);await page.locator('[data-sites-btn]').click();
+   }
+   await page.goto('http://127.0.0.1:8095/guides/');
+   for(const route of editorial)assert.equal(await page.locator('a[href="'+route.slice('guides/'.length)+'"]').count(),1,route+' hub link');
+  }finally{await page.close()}
  }
  // Cross-section content alignment: at the 768/1024 breakpoints the main
  // container's content left edge must sit at the same offset from the

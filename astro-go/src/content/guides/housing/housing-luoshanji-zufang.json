@@ -1,0 +1,187 @@
+{
+  "title": "洛杉矶租房怎么找？美国华人租房渠道与防骗指南｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "洛杉矶租房指南：按华人聚居区与通勤查房，比较短租、合租、整租，区分洛杉矶市和县租客规定，核实房源及合同。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "洛杉矶租房怎么找？美国华人租房渠道与防骗指南"
+    },
+    {
+      "property": "og:description",
+      "content": "洛杉矶租房指南：按华人聚居区与通勤查房，比较短租、合租、整租，区分洛杉矶市和县租客规定，核实房源及合同。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/housing/housing-luoshanji-zufang.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/housing/housing-luoshanji-zufang.html",
+  "category": {
+    "id": "housing",
+    "label": "房屋指南",
+    "section": "纽约租房房屋信息"
+  },
+  "tag": "🏠 房屋",
+  "accent": "#16a34a",
+  "heading": "洛杉矶租房怎么找？美国华人租房渠道与防骗指南",
+  "description": "洛杉矶租房指南：按华人聚居区与通勤查房，比较短租、合租、整租，区分洛杉矶市和县租客规定，核实房源及合同。",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "房屋指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/housing?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=housing-luoshanji-zufang",
+    "ariaLabel": "查看 OpenAA 房屋信息",
+    "emoji": "🏠",
+    "title": "查看 OpenAA 房屋信息",
+    "sub": "浏览出租、求租及房屋信息，留意地区筛选"
+  },
+  "lead": "洛杉矶租房前，先确定工作或学校所在城市，再找房。华人区的区域俗称与实际行政边界、邮编及公交路线可能不同，这些都会影响通勤、租赁规则和日常费用。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "按生活区域及通勤决定看房范围"
+    },
+    {
+      "t": "p",
+      "html": "Monterey Park、Alhambra、San Gabriel、Rosemead 等圣盖博谷城市各自有行政边界；Rowland Heights 也不等同于洛杉矶市中心。先用实际地址查工作地到住处的交通，再考虑超市、停车、公交、晚班返程。"
+    },
+    {
+      "t": "p",
+      "html": "看房时不仅问月租，还要问水电网、停车、洗衣、家具及租期。合租时核对共用设施及访客要求；短租或转租应确认出租人有权出租。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "从哪里找洛杉矶租房信息"
+    },
+    {
+      "t": "p",
+      "html": "可以按邮编和英文城市名称查 Zillow、Apartments.com 等房源网站，再使用可靠的当地华人分类信息和熟人渠道。面向在美华人，OpenAA 提供 <a href=\"https://openaa.com/housing\">房屋频道</a>；目前重点服务纽约，洛杉矶是否有房源需以当前筛选结果为准。"
+    },
+    {
+      "t": "p",
+      "html": "同一地址如果在多个平台出现，比较图片、租金及发布人，向房主或物业公司核对。不要把转发帖子直接当作仍可出租。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "洛杉矶市和县规定可能不同"
+    },
+    {
+      "t": "p",
+      "html": "先查清房屋是否在 Los Angeles City 市辖范围，还是在县内其他城市或非建制地区。洛杉矶市租客保护说明需查 LAHD；县内房源可参考 Los Angeles County DCBA，另查所属城市的规定。不能把某一个辖区的条例套用到整个大洛杉矶地区。"
+    },
+    {
+      "t": "p",
+      "html": "签约前看完整书面条款，包括租金、押金、期限、账单、维修和终止条件。遇到不确定的租控或驱逐问题，可先通过当地住房部门核实，必要时求助专业机构。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "看房、核对身份再付款"
+    },
+    {
+      "t": "p",
+      "html": "要求实地看房或请信任的人协助确认，核对物业地址、出租权限及付款收据；警惕低价诱导、拒绝看房、催用礼品卡或电汇的房源。不要提前将 SSN、证件照片或银行敏感信息交给未核实的账号。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "洛杉矶租房应先选哪个华人区？",
+          "a": "按工作或学校的真实地址和实际通勤选择，而不是只按地区热度。"
+        },
+        {
+          "q": "洛杉矶市的租控规则能直接用于县内所有城市吗？",
+          "a": "不能。请先确定房屋所在行政辖区、房屋类型，再查适用规定。"
+        },
+        {
+          "q": "远程看房可以直接交押金吗？",
+          "a": "建议让可信的人实地核实，确认出租资格、合同及收款方之后再决定。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://housing.lacity.gov/renter-protections-2",
+          "label": "洛杉矶市住房局租客保护"
+        },
+        {
+          "href": "https://dcba.lacounty.gov/portfolio/before-you-rent/",
+          "label": "洛杉矶县 DCBA 租房准备"
+        },
+        {
+          "href": "https://consumer.ftc.gov/articles/rental-listing-scams",
+          "label": "FTC 租房诈骗指南"
+        }
+      ],
+      "disclaimer": "信息整理于2026年12月25日，平台功能、政策与实际信息请以各官方页面及发布者最新说明为准。"
+    }
+  ],
+  "related": {
+    "heading": "相关阅读",
+    "links": [
+      {
+        "href": "https://go.openaa.com/guides/housing/housing-huaren-zhinan.html",
+        "label": "在美华人租房全指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/housing/housing-zufang-fangpian.html",
+        "label": "租房防骗"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-luoshanji-zhaopin.html",
+        "label": "洛杉矶招聘指南"
+      }
+    ]
+  }
+}

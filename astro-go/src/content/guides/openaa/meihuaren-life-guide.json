@@ -1,0 +1,203 @@
+{
+  "title": "美华人生活指南：美国华人找工作、租房、办事与常用网站｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "美华人生活指南，面向美国华人、新移民和留学生，介绍 OpenAA 华人生活平台的招聘、租房、二手、本地服务、DMV、英语与导航入口。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美华人生活指南：美国华人找工作、租房、办事与常用网站"
+    },
+    {
+      "property": "og:description",
+      "content": "美华人生活指南，面向美国华人、新移民和留学生，介绍 OpenAA 华人生活平台的招聘、租房、二手、本地服务、DMV、英语与导航入口。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/openaa/meihuaren-life-guide.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/openaa/meihuaren-life-guide.html",
+  "category": {
+    "id": "openaa",
+    "label": "OpenAA 品牌专题",
+    "section": "OpenAA 品牌指南"
+  },
+  "tag": "品牌介绍 · 服务说明",
+  "accent": "#1a73e8",
+  "heading": "美华人生活指南：美国华人找工作、租房、办事与常用网站",
+  "description": "美华人生活指南，面向美国华人、新移民和留学生，介绍 OpenAA 华人生活平台的招聘、租房、二手、本地服务、DMV、英语与导航入口。",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "OpenAA 品牌专题",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=meihuaren-life-guide",
+    "ariaLabel": "进入 OpenAA 美国华人生活平台",
+    "emoji": "🏠",
+    "title": "进入 OpenAA 美国华人生活平台",
+    "sub": "招聘、房屋、二手、本地服务与实用工具"
+  },
+  "lead": "在美国生活，最常遇到的问题往往是找工作、租房、办证件、找华人商家和了解本地信息。美华人生活指南按这些实际需求整理 OpenAA 的入口，帮助在美华人少走弯路。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "美华人找工作和租房：先明确地区"
+    },
+    {
+      "t": "p",
+      "html": "找工作先确定实际通勤范围、工种和排班，再进入 <a href=\"https://openaa.com/jobs\">OpenAA 华人招聘</a> 查找职位或发布信息。租房则先明确预算、房型与交通，通过 <a href=\"https://openaa.com/housing\">OpenAA 房屋</a> 浏览公开房源。纽约是当前重点地区，其他地区按实际展示的信息为准。"
+    },
+    {
+      "t": "p",
+      "html": "不要只依据招聘或租房广告作决定，先核实发布者、地址、资格、合同及费用。对要求交押金保证入职或不让看房的情况保持警惕。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "美华人日常生活服务和买卖"
+    },
+    {
+      "t": "p",
+      "html": "搬家时可通过 <a href=\"https://openaa.com/marketplace\">二手市场</a> 找家具、电器、闲置用品；寻找翻译、维修、保洁等本地服务时，可从 OpenAA 主站的本地服务频道或 <a href=\"https://nav.openaa.com/\">OpenAA Nav</a> 选择对应分类。"
+    },
+    {
+      "t": "p",
+      "html": "线下交易时先问清服务范围、报价、资质、预约与售后，再决定是否付款。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "办事与生活工具：不用从头搜索"
+    },
+    {
+      "t": "p",
+      "html": "学习驾照可进入 <a href=\"https://dmv.openaa.com/\">OpenAA DMV 中文题库</a>；日常需要中文英语学习时可查看 <a href=\"https://en.openaa.com/\">OpenAA EN</a>；美国日期、费用或实用计算可从 <a href=\"https://tools.openaa.com/\">OpenAA Tools</a> 查工具。"
+    },
+    {
+      "t": "p",
+      "html": "涉及政府证件、驾照预约、报税或法律事项时，请从 <a href=\"https://nav.openaa.com/\">OpenAA Nav</a> 找对应官方服务入口，或核实主管机构现行要求。OpenAA 提供信息整理，不是政府机构。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "收藏一个美国华人生活入口"
+    },
+    {
+      "t": "p",
+      "html": "面向美国华人，<a href=\"https://openaa.com/\">OpenAA</a> 把工作、房屋、二手、本地生活与实用信息集中起来；Go 生活指南负责说明怎样找、怎样用和怎样避坑，Nav 负责常用入口导航。<strong>美华人</strong>也可以通过 meihuaren.com 进入 OpenAA 主站，该域名只是访问入口，不是另一套账号和网站。"
+    },
+    {
+      "t": "p",
+      "html": "可以直接从 OpenAA 主站开始，也可以按自己的需求收藏相应指南；OpenAA 主站无需为同一访问入口重复注册；第三方网站的账号规则以各自说明为准。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "美华人如何找到美国华人生活信息？",
+          "a": "打开 OpenAA 主站，按招聘、房屋、二手、本地服务等频道选择；具体教程可查 Go 生活指南。"
+        },
+        {
+          "q": "美华人网站主要服务哪些地区？",
+          "a": "OpenAA 当前重点服务纽约及周边华人，也整理面向全美的常用资源与指南。"
+        },
+        {
+          "q": "meihuaren.com 和 OpenAA 是什么关系？",
+          "a": "meihuaren.com 是进入 OpenAA 主站的访问入口，不是独立的生活平台。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://openaa.com/",
+          "label": "OpenAA 主站"
+        },
+        {
+          "href": "https://meihuaren.com/",
+          "label": "美华人访问入口"
+        },
+        {
+          "href": "https://nav.openaa.com/",
+          "label": "OpenAA Nav"
+        },
+        {
+          "href": "https://dmv.openaa.com/",
+          "label": "OpenAA DMV"
+        },
+        {
+          "href": "https://tools.openaa.com/",
+          "label": "OpenAA Tools"
+        }
+      ],
+      "disclaimer": "信息整理于2026年12月25日，平台功能、政策与实际信息请以各官方页面及发布者最新说明为准。"
+    }
+  ],
+  "related": {
+    "heading": "相关阅读",
+    "links": [
+      {
+        "href": "https://go.openaa.com/guides/openaa/what-is-openaa.html",
+        "label": "OpenAA 品牌及服务"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-huaren-zhaogong-qudao.html",
+        "label": "美国华人找工指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/housing/housing-huaren-zhinan.html",
+        "label": "华人租房全指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-huaren-luntan.html",
+        "label": "美国华人论坛网站大全"
+      }
+    ]
+  }
+}

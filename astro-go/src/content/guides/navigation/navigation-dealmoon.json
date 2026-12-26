@@ -1,0 +1,183 @@
+{
+  "title": "北美省钱快报（Dealmoon）怎么用？美国华人购物比价指南｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "北美省钱快报 Dealmoon 使用指南：了解折扣、优惠券、热门商品与商家导航，核对实际到手价、退款条件及返现限制。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "北美省钱快报（Dealmoon）怎么用？美国华人购物比价指南"
+    },
+    {
+      "property": "og:description",
+      "content": "北美省钱快报 Dealmoon 使用指南：了解折扣、优惠券、热门商品与商家导航，核对实际到手价、退款条件及返现限制。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-dealmoon.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-dealmoon.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "北美省钱快报（Dealmoon）怎么用？美国华人购物比价指南",
+  "description": "北美省钱快报 Dealmoon 使用指南：了解折扣、优惠券、热门商品与商家导航，核对实际到手价、退款条件及返现限制。",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://nav.openaa.com/category/shopping/",
+    "ariaLabel": "打开 OpenAA 购物导航",
+    "emoji": "🛒",
+    "title": "打开 OpenAA 购物导航",
+    "sub": "查看常用购物网站与商家入口"
+  },
+  "lead": "在美国想买日用品、电子产品或衣服，北美省钱快报（Dealmoon）是可以参考的中文折扣资讯入口。但折扣消息和商家实际结算不是一回事，学会比价比盲目追促销更重要。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "从北美省钱快报查折扣"
+    },
+    {
+      "t": "p",
+      "html": "打开 <a href=\"https://www.dealmoon.com/\">Dealmoon 官网</a>，可以看到商品优惠、热门排行、信用卡相关资讯、生活攻略及商家导航。根据购买需求按品牌或商品名称查找。"
+    },
+    {
+      "t": "p",
+      "html": "注意站内优惠可能来自商家或用户，部分内容带广告或合作链接。即使网页写有优惠，仍需看商家原页面的型号、数量、库存和购买条件。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "比价应该看实际到手价"
+    },
+    {
+      "t": "p",
+      "html": "先记下准确型号与规格，再比较商家商品价。把必需的运费、销售税、会员费、订阅要求一起算进去；多件优惠按实际需要的数量和单价判断，不能把用不到的商品当成省下的钱。"
+    },
+    {
+      "t": "p",
+      "html": "如果优惠需要优惠码、特定支付卡或会员身份，先核实自己是否符合。切勿只看划线价格或“历史低价”字样。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "折扣码、返现和退货的区别"
+    },
+    {
+      "t": "p",
+      "html": "直接折扣通常在合格订单结算时体现；信用卡优惠、积分或返现可能延迟入账，也可能因为不符合活动条件而取消。下单前看细则，特别是是否要预先激活、是否有消费门槛、何时过期及退货处理。"
+    },
+    {
+      "t": "p",
+      "html": "确认商品是由哪一家商家出售和发货、售后由谁负责。遇到来自陌生短信的仿冒优惠链接，重新从商家官方网站进入。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "把常用购物入口放在一起"
+    },
+    {
+      "t": "p",
+      "html": "面向在美华人，OpenAA 提供常用网站导航。通过 <a href=\"https://nav.openaa.com/category/shopping/\">OpenAA Nav 购物导航</a> 查找常见购物网站，再与 Dealmoon 提供的折扣信息对照，按自己的需求选择。不把 OpenAA 与 Dealmoon 误认为同一服务。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "Dealmoon是网上商城吗？",
+          "a": "主要提供购物资讯、折扣及商家入口；购买和退款的实际责任需看订单商家。"
+        },
+        {
+          "q": "看到优惠码为什么不能用？",
+          "a": "可能涉及时间、商品型号、地区、会员、金额或使用次数限制，以商家结算为准。"
+        },
+        {
+          "q": "优惠商品一定值得买？",
+          "a": "不一定，比较相同规格的实际到手价和退货规则，先确认自己确实需要。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.dealmoon.com/",
+          "label": "Dealmoon 官方网站"
+        },
+        {
+          "href": "https://www.dealmoon.com/cn/hot-picks",
+          "label": "Dealmoon 热门折扣"
+        }
+      ],
+      "disclaimer": "信息整理于2026年12月25日，平台功能、政策与实际信息请以各官方页面及发布者最新说明为准。"
+    }
+  ],
+  "related": {
+    "heading": "相关阅读",
+    "links": [
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-huaren-gouwu.html",
+        "label": "美国华人购物网站"
+      },
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-changyong-wangzhan.html",
+        "label": "在美常用网站大全"
+      },
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-huaren-luntan.html",
+        "label": "美国华人社区网站"
+      }
+    ]
+  }
+}

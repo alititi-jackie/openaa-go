@@ -1,0 +1,191 @@
+{
+  "title": "洛杉矶招聘信息去哪看？美国华人找工作指南｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "洛杉矶招聘指南，按洛杉矶市中心、San Gabriel Valley、El Monte、Monterey Park 等通勤范围寻找华人职位，并核对当地就业服务及实际招聘条件。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "洛杉矶招聘信息去哪看？美国华人找工作指南"
+    },
+    {
+      "property": "og:description",
+      "content": "洛杉矶招聘指南，按洛杉矶市中心、San Gabriel Valley、El Monte、Monterey Park 等通勤范围寻找华人职位，并核对当地就业服务及实际招聘条件。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/jobs/jobs-luoshanji-zhaopin.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/jobs/jobs-luoshanji-zhaopin.html",
+  "category": {
+    "id": "jobs",
+    "label": "招聘指南",
+    "section": "纽约华人招聘"
+  },
+  "tag": "🔍 招聘",
+  "accent": "#1a73e8",
+  "heading": "洛杉矶招聘信息去哪看？美国华人找工作指南",
+  "description": "洛杉矶招聘指南，按洛杉矶市中心、San Gabriel Valley、El Monte、Monterey Park 等通勤范围寻找华人职位，并核对当地就业服务及实际招聘条件。",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "招聘指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-luoshanji-zhaopin",
+    "ariaLabel": "查看 OpenAA 华人招聘",
+    "emoji": "🔍",
+    "title": "查看 OpenAA 华人招聘",
+    "sub": "按地区、行业或关键词查看公开招聘信息"
+  },
+  "lead": "洛杉矶华人找工不能照搬纽约经验。洛杉矶市与洛杉矶县周边多个独立城市的通勤方式、店铺分布和劳动法规细节不同，先确认岗位地点，再决定如何筛选洛杉矶招聘信息。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "洛杉矶招聘：用岗位所在地而非大城市标签搜索"
+    },
+    {
+      "t": "p",
+      "html": "华人常用的地名包括 Monterey Park（蒙特利公园）、Alhambra（阿罕布拉）、San Gabriel（圣盖博）、Rosemead（柔斯密）、El Monte（艾尔蒙地）、Rowland Heights（罗兰岗）等。按你确实能够通勤的地区加行业关键词，例如 San Gabriel 餐馆、El Monte 仓库，而不是只搜洛杉矶。"
+    },
+    {
+      "t": "p",
+      "html": "注意有些招聘注明“LA”但实际在其他城市；询问完整地址、上下班时间、停车或公共交通、是否需要驾车。不要在未查到真实路线时判断距离。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "中英文渠道分别适合哪类求职"
+    },
+    {
+      "t": "p",
+      "html": "可以在华人168等本地分类平台选择洛杉矶地区，或通过熟人、商家直营招聘页了解岗位。面向在美华人，OpenAA 提供 <a href=\"https://openaa.com/jobs\">招聘频道</a>；当前站点重点在纽约，查洛杉矶岗位时以实际筛选结果为准，不能保证当地有持续数量的职位。"
+    },
+    {
+      "t": "p",
+      "html": "加州就业发展局 EDD 的 America’s Job Center of California 提供就业服务入口；可根据邮编找当地就业中心和 CalJOBS 等资源。专业岗位也建议浏览雇主官方网站。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "比较工资和用工条件"
+    },
+    {
+      "t": "p",
+      "html": "确认实际工作城市、雇用方式、排班、工资、加班、休息及试工。加州州级最低工资与某些地方标准可能不同，且会调整；按工作地点查询 California DIR 和当地政府最新说明，不直接套用纽约标准。"
+    },
+    {
+      "t": "p",
+      "html": "不同工种的资格如商业驾驶、叉车、执照服务应按岗位及加州规定核实。不要因为华人熟人介绍就省略实际条件确认。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "先核实雇主再安排面试"
+    },
+    {
+      "t": "p",
+      "html": "问清公司、工作地点和联系人，确认岗位仍有效。求职不因保证上岗而先付押金或替他人转账；陌生人发送可疑支票、要求购买设备或提供验证码时暂停。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "洛杉矶的招聘广告为什么写其他城市？",
+          "a": "洛杉矶都会区跨多个城市，华人网站常使用大区域名称；请确认实际地址。"
+        },
+        {
+          "q": "OpenAA 是否已有大量洛杉矶岗位？",
+          "a": "本站以实际公开信息为准，目前重点服务纽约地区，不保证其他地区库存。"
+        },
+        {
+          "q": "没有车如何比较岗位？",
+          "a": "按实际上下班时间查公交、步行或接送选择，不用直线距离代替通勤。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://us168.com/",
+          "label": "华人168"
+        },
+        {
+          "href": "https://edd.ca.gov/ajcc",
+          "label": "加州就业中心"
+        },
+        {
+          "href": "https://www.dir.ca.gov/dlse/faq_minimumwage.htm",
+          "label": "California DIR 最低工资说明"
+        },
+        {
+          "href": "https://consumer.ftc.gov/articles/job-scams",
+          "label": "FTC 求职防骗"
+        }
+      ],
+      "disclaimer": "信息整理于2026年12月25日，平台功能、政策与实际信息请以各官方页面及发布者最新说明为准。"
+    }
+  ],
+  "related": {
+    "heading": "相关阅读",
+    "links": [
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-huaren-zhaogong-qudao.html",
+        "label": "全国华人找工渠道"
+      },
+      {
+        "href": "https://go.openaa.com/guides/housing/housing-luoshanji-zufang.html",
+        "label": "洛杉矶租房指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-qiuzhi-pianju.html",
+        "label": "求职防骗"
+      }
+    ]
+  }
+}
