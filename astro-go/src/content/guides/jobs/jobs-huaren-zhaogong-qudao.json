@@ -1,5 +1,5 @@
 {
-  "title": "在美国华人找工作去哪找？5个靠谱渠道｜OpenAA指南",
+  "title": "美国华人找工作去哪找？华人招聘网站与求职渠道指南｜OpenAA指南",
   "meta": [
     {
       "charset": "utf-8"
@@ -10,7 +10,7 @@
     },
     {
       "name": "description",
-      "content": "在美国华人找工作有哪些靠谱渠道？本文整理5个华人常用找工途径：华人招聘板块、英文求职网站、微信群内推、报纸分类广告等，附身份与语言对照建议。"
+      "content": "美国华人招聘网站、美国找工网及求职渠道：对比中文招聘、英文平台、微信群、分类广告和就业中心，按地区、行业与工作条件筛选。"
     },
     {
       "name": "robots",
@@ -26,11 +26,11 @@
     },
     {
       "property": "og:title",
-      "content": "在美国华人找工作去哪找？5个靠谱渠道"
+      "content": "美国华人找工作去哪找？华人招聘网站与求职渠道指南"
     },
     {
       "property": "og:description",
-      "content": "在美国华人找工作有哪些靠谱渠道？本文整理5个华人常用找工途径：华人招聘板块、英文求职网站、微信群内推、报纸分类广告等，附身份与语言对照建议。"
+      "content": "美国华人招聘网站、美国找工网及求职渠道：对比中文招聘、英文平台、微信群、分类广告和就业中心，按地区、行业与工作条件筛选。"
     },
     {
       "property": "og:url",
@@ -45,10 +45,10 @@
   },
   "tag": "🔍 招聘",
   "accent": "#1a73e8",
-  "heading": "在美国华人找工作去哪找？5个靠谱渠道",
-  "description": "在美国华人找工作有哪些靠谱渠道？本文整理5个华人常用找工途径：华人招聘板块、英文求职网站、微信群内推、报纸分类广告等，附身份与语言对照建议。",
+  "heading": "美国华人找工作去哪找？华人招聘网站与求职渠道指南",
+  "description": "美国华人招聘网站、美国找工网及求职渠道：对比中文招聘、英文平台、微信群、分类广告和就业中心，按地区、行业与工作条件筛选。",
   "publishedAt": "2026-10-04",
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-25",
   "crumbs": [
     {
       "label": "OpenAA Go",
@@ -65,10 +65,10 @@
   ],
   "callout": {
     "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-huaren-zhaogong-qudao",
-    "ariaLabel": "进入纽约华人招聘",
+    "ariaLabel": "查看 OpenAA 华人招聘",
     "emoji": "🔍",
-    "title": "纽约华人招聘",
-    "sub": "点击即可进入查看OpenAA招聘信息"
+    "title": "查看 OpenAA 华人招聘",
+    "sub": "按地区、行业或关键词查看公开招聘信息"
   },
   "lead": "<p>刚来美国找工作，很多人第一反应是打开国内那套招聘软件，结果发现根本对不上。在美国，华人的求职渠道是分层的：<strong>有身份和没身份、英文好和英文弱、要办H-1B和只要现金工，走的完全是不同的路</strong>。这篇把7个华人最常用的靠谱渠道一次讲清，帮你少走弯路。</p>",
   "blocks": [
@@ -121,6 +121,15 @@
       "html": "华人区有不少职业介绍所，号称帮你找餐馆、工厂、保姆的活儿。记住一条铁律：<strong>在美国，正规求职中介是向雇主收费，而不是向求职者收费</strong>。凡是让你先交“介绍费” “押金” “培训费”的，转头就走，大概率是骗局。FTC（联邦贸易委员会）也明确警示：要你先交钱才能上岗的工作，基本都是诈骗。靠谱的中介是雇主付费，你一分钱不用出。"
     },
     {
+      "t": "h2",
+      "id": "topic-extra-1",
+      "text": "华人招聘网站及美国找工网怎样选"
+    },
+    {
+      "t": "p",
+      "html": "搜索“美国华人招聘”“美国找工网”时，结果通常同时包括中文分类信息网站、职位列表和独立雇主官网。先比对网站是否提供真实地区及岗位类型、发布时间和联系方式，再进入详情。面向在美华人，OpenAA 提供 <a href=\"https://openaa.com/jobs\">招聘与求职入口</a>；其他网站可按各自官方页面核实。若想查看168相关平台，参阅 <a href=\"https://go.openaa.com/guides/jobs/jobs-168-zhaopin-zhinan.html\">美国168招聘使用指南</a>。"
+    },
+    {
       "t": "faq",
       "items": [
         {
@@ -165,7 +174,7 @@
       },
       {
         "href": "jobs-zhongcanguan-zhaogong.html",
-        "label": "纽约中餐馆招工信息去哪看？"
+        "label": "纽约餐馆招聘与招工信息去哪看？"
       },
       {
         "href": "jobs-h1b-sponsor.html",
@@ -194,6 +203,14 @@
       {
         "href": "jobs-huaren-zhinan.html",
         "label": "在美华人找工作全指南（2026版）"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-168-zhaopin-zhinan.html",
+        "label": "美国168招聘平台使用指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-niuyue-falasheng-zhaopin.html",
+        "label": "纽约及法拉盛找工"
       }
     ]
   }

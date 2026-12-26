@@ -1,0 +1,195 @@
+{
+  "title": "美国168招聘：华人168找工作平台使用指南｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "美国168招聘、168找工作怎么查？辨别不同168相关网站，按地区和行业搜职位，核对雇主及工作条件，避免虚假招聘。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国168招聘：华人168找工作平台使用指南"
+    },
+    {
+      "property": "og:description",
+      "content": "美国168招聘、168找工作怎么查？辨别不同168相关网站，按地区和行业搜职位，核对雇主及工作条件，避免虚假招聘。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/jobs/jobs-168-zhaopin-zhinan.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/jobs/jobs-168-zhaopin-zhinan.html",
+  "category": {
+    "id": "jobs",
+    "label": "招聘指南",
+    "section": "纽约华人招聘"
+  },
+  "tag": "🔍 招聘",
+  "accent": "#1a73e8",
+  "heading": "美国168招聘：华人168找工作平台使用指南",
+  "description": "美国168招聘、168找工作怎么查？辨别不同168相关网站，按地区和行业搜职位，核对雇主及工作条件，避免虚假招聘。",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "招聘指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-168-zhaopin-zhinan",
+    "ariaLabel": "查看 OpenAA 华人招聘",
+    "emoji": "🔍",
+    "title": "查看 OpenAA 华人招聘",
+    "sub": "按地区、行业或关键词查看公开招聘信息"
+  },
+  "lead": "刚到美国，很多求职者会听到“华人168”或直接搜索“168找工作”。数字168不是一个统一的招聘系统，搜索结果里可能有不同网站和广告。本文帮助你辨认入口、找适合自己的职位，再安全地联系雇主。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "先分清你要找的是哪个168网站"
+    },
+    {
+      "t": "p",
+      "html": "目前可以找到以华人168为名称的 <a href=\"https://us168.com/\">us168.com</a>，以及以美国华人168找工网为介绍的 <a href=\"https://www.168worker.com/list/0_5\">168worker.com</a>。前者涉及招聘、租房及生活分类信息，后者设有分地区的招聘条目。它们是不同访问入口，不要因为名字相似就假定账号、运营者或发帖规则相同。"
+    },
+    {
+      "t": "p",
+      "html": "从搜索结果打开时，看清浏览器地址、网站栏目、发布日期和发布者。广告结果不一定是你想去的网站；不认识的短链接不要直接提交个人资料。OpenAA 是另一个独立生活平台，并非168网站的官方站点。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "168找工作时怎样组合地区和岗位"
+    },
+    {
+      "t": "p",
+      "html": "先确定可通勤范围，再搜行业。比如法拉盛可以查中餐馆、门店和文员，布鲁克林可以同时查八大道及附近地铁沿线；长岛和新泽西的岗位要额外确认通勤、接送或住宿条件。"
+    },
+    {
+      "t": "p",
+      "html": "比起只输入“招聘”，可以尝试“法拉盛 厨师”“纽约 仓库”“布鲁克林 兼职”等组合。记录岗位名、地点、发布时间、薪资、班次及联系方式。同一职位跨站出现时，按公司名称和地址去重。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "联系雇主前问清楚的事情"
+    },
+    {
+      "t": "p",
+      "html": "先问实际工作地点、岗位职责、正常工时、薪资计算和发薪周期、试工安排、所需证件与资格。申请前核对雇主是否真实，勿提前提交完整证件照片、银行资料或验证码。"
+    },
+    {
+      "t": "p",
+      "html": "正规求职不应因为保证上岗而先交押金、代收包裹款或替陌生人转账。遇到未经核实的付款要求先暂停，查公司名称和联系方式；如遇诈骗可向 FTC 举报。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "同时看其他找工渠道"
+    },
+    {
+      "t": "p",
+      "html": "除168相关网站外，也可以从 <a href=\"https://openaa.com/jobs\">OpenAA 招聘</a> 按关键词或地区查看职位；在纽约可向 Workforce1 咨询就业服务。技术、专业岗位也可结合雇主官方网站及英文求职平台。不要只凭一个招聘广告决定。"
+    },
+    {
+      "t": "p",
+      "html": "想按纽约具体区域筛选，可继续阅读 <a href=\"https://go.openaa.com/guides/jobs/jobs-niuyue-falasheng-zhaopin.html\">纽约及法拉盛招聘指南</a>。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "美国168招聘只有一个网站吗？",
+          "a": "不是。关键词可能指多个入口，按域名与页面内容辨认，不能假定它们属于同一运营方。"
+        },
+        {
+          "q": "看到薪资很高的招聘可以先交保证金吗？",
+          "a": "不要为了获得工作向陌生人支付押金。先核查企业和工作条款，尤其警惕假支票、转账和代收款。"
+        },
+        {
+          "q": "OpenAA 和168是同一个网站吗？",
+          "a": "不是。OpenAA 提供独立的美国华人生活信息与招聘入口。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://us168.com/",
+          "label": "华人168"
+        },
+        {
+          "href": "https://www.168worker.com/list/0_5",
+          "label": "168worker 招聘列表"
+        },
+        {
+          "href": "https://www.nyc.gov/employment/programs/workforce1",
+          "label": "NYC Workforce1"
+        },
+        {
+          "href": "https://consumer.ftc.gov/articles/job-scams",
+          "label": "FTC 求职诈骗指南"
+        }
+      ],
+      "disclaimer": "信息整理于2026年12月25日，平台功能、政策与实际信息请以各官方页面及发布者最新说明为准。"
+    }
+  ],
+  "related": {
+    "heading": "相关阅读",
+    "links": [
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-huaren-zhaogong-qudao.html",
+        "label": "美国华人招聘网站与求职渠道"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-niuyue-falasheng-zhaopin.html",
+        "label": "纽约及法拉盛找工"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-qiuzhi-pianju.html",
+        "label": "求职防骗指南"
+      }
+    ]
+  }
+}

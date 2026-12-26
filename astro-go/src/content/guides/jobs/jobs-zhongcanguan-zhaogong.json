@@ -1,5 +1,5 @@
 {
-  "title": "纽约中餐馆招工信息去哪看？｜OpenAA指南",
+  "title": "纽约餐馆招聘与招工信息去哪看？｜OpenAA指南",
   "meta": [
     {
       "charset": "utf-8"
@@ -10,7 +10,7 @@
     },
     {
       "name": "description",
-      "content": "纽约中餐馆招工信息去哪看？本文整理华人报纸分类广告、微信群招工、店面直招等靠谱渠道，附服务员厨师外卖员薪资行情、面试前准备事项与常见防坑提醒。"
+      "content": "纽约餐馆招聘与中餐馆招工：按地区查厨师、服务员、外卖及帮工岗位，核对招聘渠道、工时、薪资和面试条件。"
     },
     {
       "name": "robots",
@@ -26,11 +26,11 @@
     },
     {
       "property": "og:title",
-      "content": "纽约中餐馆招工信息去哪看？"
+      "content": "纽约餐馆招聘与招工信息去哪看？"
     },
     {
       "property": "og:description",
-      "content": "纽约中餐馆招工信息去哪看？本文整理华人报纸分类广告、微信群招工、店面直招等靠谱渠道，附服务员厨师外卖员薪资行情、面试前准备事项与常见防坑提醒。"
+      "content": "纽约餐馆招聘与中餐馆招工：按地区查厨师、服务员、外卖及帮工岗位，核对招聘渠道、工时、薪资和面试条件。"
     },
     {
       "property": "og:url",
@@ -45,10 +45,10 @@
   },
   "tag": "🔍 招聘",
   "accent": "#1a73e8",
-  "heading": "纽约中餐馆招工信息去哪看？",
-  "description": "纽约中餐馆招工信息去哪看？本文整理华人报纸分类广告、微信群招工、店面直招等靠谱渠道，附服务员厨师外卖员薪资行情、面试前准备事项与常见防坑提醒。",
+  "heading": "纽约餐馆招聘与招工信息去哪看？",
+  "description": "纽约餐馆招聘与中餐馆招工：按地区查厨师、服务员、外卖及帮工岗位，核对招聘渠道、工时、薪资和面试条件。",
   "publishedAt": "2026-10-04",
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-25",
   "crumbs": [
     {
       "label": "OpenAA Go",
@@ -65,10 +65,10 @@
   ],
   "callout": {
     "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-zhongcanguan-zhaogong",
-    "ariaLabel": "进入纽约华人招聘",
+    "ariaLabel": "查看 OpenAA 华人招聘",
     "emoji": "🔍",
-    "title": "纽约华人招聘",
-    "sub": "点击即可进入查看OpenAA招聘信息"
+    "title": "查看 OpenAA 华人招聘",
+    "sub": "按地区、行业或关键词查看公开招聘信息"
   },
   "lead": "<p>中餐馆是很多华人新移民在美国的第一份工作：<strong>不要英文、包吃、现金日结或周结、上手快</strong>。纽约法拉盛、曼哈顿华埠、布鲁克林八大道一带常年缺人。这篇告诉你招工信息都在哪、各岗位大概什么行情、去应聘要注意什么。</p>",
   "blocks": [
@@ -112,6 +112,15 @@
       "html": "<strong>长期在报纸上打同一个招工广告的店要警惕</strong>——说明人员流失严重，八成是老板苛刻或欠薪。面试时凡是让你先交“制服费”“培训费”“押金”的，直接走人。试工超过三天不给钱的也不正常。发工资拖拖拉拉、找各种理由扣钱的，做满一个月就换，别犹豫。记住：在美国，<strong>雇主不能扣押你的身份证件</strong>，这是违法的，遇到直接报警。"
     },
     {
+      "t": "h2",
+      "id": "topic-extra-1",
+      "text": "纽约餐馆招聘：按岗位找而不是只搜店名"
+    },
+    {
+      "t": "p",
+      "html": "面向纽约华人，OpenAA 招聘可按行业、区域与关键词浏览；例如“厨师”“服务员”“后厨”“外卖”等。确认工作地点、班次、小费和试工安排；自备车辆配送还应核实用车费用，具体可参考 <a href=\"https://go.openaa.com/guides/jobs/jobs-cangku-siji-zhaopin.html\">仓库招工与司机招聘指南</a>。"
+    },
+    {
       "t": "faq",
       "items": [
         {
@@ -152,7 +161,7 @@
     "links": [
       {
         "href": "jobs-huaren-zhaogong-qudao.html",
-        "label": "在美国华人找工作去哪找？5个靠谱渠道"
+        "label": "美国华人找工作去哪找？华人招聘网站与求职渠道指南"
       },
       {
         "href": "jobs-liuxuesheng-qiuzhi.html",
@@ -185,6 +194,14 @@
       {
         "href": "jobs-huaren-zhinan.html",
         "label": "在美华人找工作全指南（2026版）"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-niuyue-falasheng-zhaopin.html",
+        "label": "纽约及法拉盛招聘"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-cangku-siji-zhaopin.html",
+        "label": "仓库与司机招聘"
       }
     ]
   }

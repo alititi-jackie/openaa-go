@@ -10,7 +10,7 @@
     },
     {
       "name": "description",
-      "content": "2026年在美华人网站导航全指南：银行开户、手机卡、买菜购物、机票、看病、政务网站，一篇覆盖新移民落地全流程，附7大场景速查表，收藏这一篇就够了。"
+      "content": "在美华人网站导航全指南：美国华人导航、办事网站、生活购物、医疗、交通、社区论坛和 OpenAA 实用入口。"
     },
     {
       "name": "robots",
@@ -30,7 +30,7 @@
     },
     {
       "property": "og:description",
-      "content": "2026年在美华人网站导航全指南：银行开户、手机卡、买菜购物、机票、看病、政务网站，一篇覆盖新移民落地全流程，附7大场景速查表，收藏这一篇就够了。"
+      "content": "在美华人网站导航全指南：美国华人导航、办事网站、生活购物、医疗、交通、社区论坛和 OpenAA 实用入口。"
     },
     {
       "property": "og:url",
@@ -46,9 +46,9 @@
   "tag": "🧭 导航",
   "accent": "#0891b2",
   "heading": "在美华人网站导航全指南（2026版）",
-  "description": "2026年在美华人网站导航全指南：银行开户、手机卡、买菜购物、机票、看病、政务网站，一篇覆盖新移民落地全流程，附7大场景速查表，收藏这一篇就够了。",
+  "description": "在美华人网站导航全指南：美国华人导航、办事网站、生活购物、医疗、交通、社区论坛和 OpenAA 实用入口。",
   "publishedAt": "2026-10-04",
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-25",
   "crumbs": [
     {
       "label": "OpenAA Go",
@@ -64,11 +64,11 @@
     }
   ],
   "callout": {
-    "href": "https://openaa.com/navigation?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=navigation-huaren-zhinan",
-    "ariaLabel": "进入美国华人常用网站导航",
+    "href": "https://nav.openaa.com/",
+    "ariaLabel": "打开 OpenAA Nav 导航",
     "emoji": "🧭",
-    "title": "美国华人常用网站导航",
-    "sub": "点击即可进入查看OpenAA导航信息"
+    "title": "打开 OpenAA Nav 导航",
+    "sub": "查找常用网站、生活服务和工具"
   },
   "lead": "从落地美国的第一天起，你要办的事能列满两页纸：银行、手机、保险、社安号、驾照、看病、报税……每件事对应不同的网站和流程。本文是导航板块的总纲，把前面9篇的内容浓缩成一份新移民落地手册：7大场景、中文友好渠道、避坑提醒，一篇全覆盖。",
   "blocks": [
@@ -109,6 +109,15 @@
     {
       "t": "p",
       "html": "最后说防骗，华人最高发的四类：<strong>微信群低价代购</strong>（假货）、<strong>私下换汇</strong>（钱货两空）、<strong>超低价机票</strong>（黑票作废）、<strong>仿冒.gov和银行短信</strong>（钓鱼）。记住三句：不贪便宜、不私下转账、认准官网域名。在美国，凡是好得不像真的，基本都是假的，捂紧钱包。"
+    },
+    {
+      "t": "h2",
+      "id": "topic-extra-1",
+      "text": "美国华人导航：按生活需求收藏入口"
+    },
+    {
+      "t": "p",
+      "html": "面向在美华人，OpenAA 提供常用网站导航：从 <a href=\"https://nav.openaa.com/\">OpenAA Nav</a> 按购物、金融、政府办事、常用应用等类别查找入口；从 <a href=\"https://openaa.com/\">OpenAA 主站</a> 进入招聘、房屋、二手及本地服务。想交流经验可阅读 <a href=\"https://go.openaa.com/guides/navigation/navigation-huaren-luntan.html\">美国华人论坛网站大全</a>；想了解美国华人生活常用入口可收藏 <a href=\"https://go.openaa.com/guides/openaa/meihuaren-life-guide.html\">美华人生活指南</a>。"
     },
     {
       "t": "faq",
@@ -184,6 +193,18 @@
       {
         "href": "navigation-zhengfu-wangzhan.html",
         "label": "美国政府常用网站：报税/社安/DMV"
+      },
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-huaren-luntan.html",
+        "label": "美国华人论坛网站大全"
+      },
+      {
+        "href": "https://go.openaa.com/guides/openaa/meihuaren-life-guide.html",
+        "label": "美华人生活指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-dealmoon.html",
+        "label": "北美省钱快报使用指南"
       }
     ]
   }

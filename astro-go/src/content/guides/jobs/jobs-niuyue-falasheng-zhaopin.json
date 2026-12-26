@@ -1,0 +1,195 @@
+{
+  "title": "纽约招聘信息去哪看？法拉盛找工作与通勤指南｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "纽约找工作和法拉盛招聘渠道：按皇后区、布鲁克林、曼哈顿、长岛与新泽西的通勤范围搜岗位，核对招聘信息、工时与资格。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约招聘信息去哪看？法拉盛找工作与通勤指南"
+    },
+    {
+      "property": "og:description",
+      "content": "纽约找工作和法拉盛招聘渠道：按皇后区、布鲁克林、曼哈顿、长岛与新泽西的通勤范围搜岗位，核对招聘信息、工时与资格。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/jobs/jobs-niuyue-falasheng-zhaopin.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/jobs/jobs-niuyue-falasheng-zhaopin.html",
+  "category": {
+    "id": "jobs",
+    "label": "招聘指南",
+    "section": "纽约华人招聘"
+  },
+  "tag": "🔍 招聘",
+  "accent": "#1a73e8",
+  "heading": "纽约招聘信息去哪看？法拉盛找工作与通勤指南",
+  "description": "纽约找工作和法拉盛招聘渠道：按皇后区、布鲁克林、曼哈顿、长岛与新泽西的通勤范围搜岗位，核对招聘信息、工时与资格。",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "招聘指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-niuyue-falasheng-zhaopin",
+    "ariaLabel": "查看 OpenAA 华人招聘",
+    "emoji": "🔍",
+    "title": "查看 OpenAA 华人招聘",
+    "sub": "按地区、行业或关键词查看公开招聘信息"
+  },
+  "lead": "纽约招聘信息很多，但“纽约”可能指五区，也可能包括长岛、新泽西等通勤圈。先划定自己实际能到达的地方，再看法拉盛招聘及其他华人工作机会，通常更容易筛掉不合适的岗位。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "法拉盛招聘：先按地铁和工作时段找"
+    },
+    {
+      "t": "p",
+      "html": "法拉盛是皇后区的华人生活圈，可以按餐饮、超市、门店、办公和服务类工作分开搜索。输入“法拉盛 招聘”“Flushing 中文”“法拉盛 兼职”，再把实际面试地点和上下班时间填进地图。店名写法拉盛不代表实际工作地点一定在法拉盛。"
+    },
+    {
+      "t": "p",
+      "html": "早班或夜班要留意首末班交通和周末施工，不要只看直线距离。若老板提供接送，问清集合点、车程、费用、迟到处理及下班是否也有车。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "布鲁克林、曼哈顿与纽约周边"
+    },
+    {
+      "t": "p",
+      "html": "布鲁克林八大道、湾脊及其他社区的岗位，可用社区名称加行业查；曼哈顿的餐馆、办公和零售岗位则先看车站到店的步行距离。跨州到新泽西或去长岛，需要把过桥、火车和返程成本算进每天的时间。"
+    },
+    {
+      "t": "p",
+      "html": "地图仅作为通勤辅助；发布者没给具体地址时，先问清工作单位和邮编，再决定是否面试。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "从什么渠道找工"
+    },
+    {
+      "t": "p",
+      "html": "中文信息可从 <a href=\"https://openaa.com/jobs\">OpenAA 招聘</a>、当地公开分类信息及经熟人核实的行业群寻找。已有168相关网站使用指南可帮助你区分平台。纽约市 Workforce1 也提供就业准备、找工及培训服务，资格以官网为准。"
+    },
+    {
+      "t": "p",
+      "html": "餐馆求职、奶茶店或超市、美甲及仓库司机属于不同工种，建议先挑出两三种匹配能力的岗位，并把行业和地区分别筛选。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "面试前把条件列成一张表"
+    },
+    {
+      "t": "p",
+      "html": "比较税前工资、工时、加班、小费计算、试工方式、用工身份要求和通勤。纽约州不同地区、行业的最低工资和小费规则并不完全相同，且会调整；应查看纽约州劳工部当前说明。不要把网络上的口头“包吃住”当成最终承诺。"
+    },
+    {
+      "t": "p",
+      "html": "正规雇用会按法定要求核对工作资格，但求职初期不要把完整证件、SSN或银行密码交给未核实的陌生人。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "纽约找工作必须会英文吗？",
+          "a": "看岗位要求。华人雇主可能以中文沟通，但涉及安全指示、客户、记录或执照的岗位仍可能要求英文。"
+        },
+        {
+          "q": "法拉盛找工作怎样避免跑错地方？",
+          "a": "先确认具体工作地址、排班和是否有接送，再用地图按实际时间查路线。"
+        },
+        {
+          "q": "纽约招聘信息会涉及新泽西吗？",
+          "a": "有些平台把周边地区列在纽约都会区；请以实际地址和所在州劳动规则为准。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://www.nyc.gov/employment/programs/workforce1",
+          "label": "纽约市 Workforce1"
+        },
+        {
+          "href": "https://dol.ny.gov/minimum-wage",
+          "label": "纽约州劳工部最低工资"
+        },
+        {
+          "href": "https://consumer.ftc.gov/articles/job-scams",
+          "label": "FTC 求职诈骗指南"
+        }
+      ],
+      "disclaimer": "信息整理于2026年12月25日，平台功能、政策与实际信息请以各官方页面及发布者最新说明为准。"
+    }
+  ],
+  "related": {
+    "heading": "相关阅读",
+    "links": [
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-168-zhaopin-zhinan.html",
+        "label": "168招聘平台使用指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-zhongcanguan-zhaogong.html",
+        "label": "纽约餐馆招聘指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-meijia-anmo-zhaopin.html",
+        "label": "美甲及按摩招聘"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-cangku-siji-zhaopin.html",
+        "label": "仓库与司机招聘"
+      }
+    ]
+  }
+}

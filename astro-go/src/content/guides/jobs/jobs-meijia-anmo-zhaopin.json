@@ -1,0 +1,178 @@
+{
+  "title": "纽约美甲招聘与按摩请人：行业找工和资格指南｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "纽约美甲招聘、按摩请人信息去哪看？分别了解美甲师、正规按摩治疗师与前台岗位，核对纽约州职业资格、工资与店铺信息。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "纽约美甲招聘与按摩请人：行业找工和资格指南"
+    },
+    {
+      "property": "og:description",
+      "content": "纽约美甲招聘、按摩请人信息去哪看？分别了解美甲师、正规按摩治疗师与前台岗位，核对纽约州职业资格、工资与店铺信息。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/jobs/jobs-meijia-anmo-zhaopin.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/jobs/jobs-meijia-anmo-zhaopin.html",
+  "category": {
+    "id": "jobs",
+    "label": "招聘指南",
+    "section": "纽约华人招聘"
+  },
+  "tag": "🔍 招聘",
+  "accent": "#1a73e8",
+  "heading": "纽约美甲招聘与按摩请人：行业找工和资格指南",
+  "description": "纽约美甲招聘、按摩请人信息去哪看？分别了解美甲师、正规按摩治疗师与前台岗位，核对纽约州职业资格、工资与店铺信息。",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "招聘指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://openaa.com/jobs?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=jobs-meijia-anmo-zhaopin",
+    "ariaLabel": "查看 OpenAA 华人招聘",
+    "emoji": "🔍",
+    "title": "查看 OpenAA 华人招聘",
+    "sub": "按地区、行业或关键词查看公开招聘信息"
+  },
+  "lead": "美甲店和正规按摩机构常见于华人生活圈，但两类职业的服务范围和执照要求不同。遇到“美甲招聘”或“按摩请人”的广告，先确认实际职责，再核对个人资格、经营场所及薪资。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "美甲招聘：手部、足部服务与前台要分清"
+    },
+    {
+      "t": "p",
+      "html": "常见招聘可能写美甲师、熟手、小工、前台、预约接待。工作职责不同，不能只凭“大工”“小工”判断是否需要执照。纽约州 Nail Specialty License 涉及美甲服务；培训、考试以及其他合规申请路径以州务卿办公室的当前要求为准。"
+    },
+    {
+      "t": "p",
+      "html": "询问具体服务项目、排班、工具用品由谁提供、卫生防护及是否要求个人执照。对还在学习的人，先向官方核实可依法从事的职责，不接受“先无证做、以后再补”的口头承诺。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "按摩请人：核实正规机构与服务资格"
+    },
+    {
+      "t": "p",
+      "html": "纽约州按摩治疗师由州教育部职业办公室管理。提供属于受监管按摩治疗的服务前，应确认相应个人执照或适用的许可要求；前台、行政和整理场地等非治疗工作与提供按摩服务不是一回事。"
+    },
+    {
+      "t": "p",
+      "html": "看招聘时要问清注册地址、提供的服务、工作场所、雇用方式和资格。对描述模糊、要求提供明显不相关服务或索要押金的广告，直接停止联系。不要把行业俗称当作专业资格。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "求职渠道与面试核对清单"
+    },
+    {
+      "t": "p",
+      "html": "可以在 <a href=\"https://openaa.com/jobs\">OpenAA 招聘</a> 搜“美甲”“美容”“按摩”及地区，参考有明确店名和地址的公开招聘，或直接查看合规店铺的招聘公告。"
+    },
+    {
+      "t": "p",
+      "html": "面谈时比较薪资是时薪、提成还是组合；确认小费、排班、休息、加班计算及试工是否付薪。不要只听“保证收入”，请按实际工时和书面约定评估。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "美甲小工是否不需要执照？",
+          "a": "不能按岗位别称判断。是否需要执照取决于实际服务内容及官方规定，应先核实。"
+        },
+        {
+          "q": "求职时怎样验证按摩治疗师资格？",
+          "a": "纽约州教育部职业办公室提供执照要求及执业资格查询入口。"
+        },
+        {
+          "q": "只有微信联系且不说店名怎么办？",
+          "a": "先要求明确的机构名称、地址和职责；无法核实就不要提交敏感资料或付费。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://dos.ny.gov/get-nail-specialty-license",
+          "label": "纽约州美甲执照申请"
+        },
+        {
+          "href": "https://www.op.nysed.gov/professions/massage-therapy/license-requirements",
+          "label": "纽约州按摩治疗师资格"
+        },
+        {
+          "href": "https://dol.ny.gov/minimum-wage",
+          "label": "纽约州劳工部"
+        }
+      ],
+      "disclaimer": "信息整理于2026年12月25日，平台功能、政策与实际信息请以各官方页面及发布者最新说明为准。"
+    }
+  ],
+  "related": {
+    "heading": "相关阅读",
+    "links": [
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-niuyue-falasheng-zhaopin.html",
+        "label": "纽约找工作与通勤"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-huaren-zhaogong-qudao.html",
+        "label": "华人招聘渠道"
+      },
+      {
+        "href": "https://go.openaa.com/guides/jobs/jobs-qiuzhi-pianju.html",
+        "label": "求职防骗"
+      }
+    ]
+  }
+}

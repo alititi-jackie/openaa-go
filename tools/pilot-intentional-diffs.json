@@ -1,7 +1,29 @@
 {
   "files": {
     "added": [
-      "assets/guide-article.css"
+      "assets/guide-article.css",
+      "guides/housing/housing-luoshanji-zufang.html",
+      "guides/jobs/jobs-168-zhaopin-zhinan.html",
+      "guides/jobs/jobs-cangku-siji-zhaopin.html",
+      "guides/jobs/jobs-luoshanji-zhaopin.html",
+      "guides/jobs/jobs-meijia-anmo-zhaopin.html",
+      "guides/jobs/jobs-niuyue-falasheng-zhaopin.html",
+      "guides/navigation/navigation-dealmoon.html",
+      "guides/navigation/navigation-huaren-luntan.html",
+      "guides/navigation/navigation-nyc-wechat-groups.html",
+      "guides/openaa/meihuaren-life-guide.html",
+      "about.html",
+      "apps/index.html",
+      "categories/entertainment/index.html",
+      "categories/finance/index.html",
+      "categories/index.html",
+      "categories/life/index.html",
+      "categories/navigation/index.html",
+      "categories/news/index.html",
+      "categories/shopping/index.html",
+      "categories/tools/index.html",
+      "categories/travel/index.html",
+      "navigation/chinese-websites/index.html"
     ],
     "removed": [
       "assets/guide-identity.css"
@@ -194,10 +216,12 @@
     },
     "guides/housing/housing-fangdong-fabu-qudao.html": {
       "fields": [
+        "anchors",
         "json",
+        "links",
         "text"
       ],
-      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly. Intentional 2026-12-25 editorial updates: approved guide text, headings, metadata and relevant navigation; canonical and images remain unchanged.",
       "screenshot": false
     },
     "guides/housing/housing-fangdong-shaixuan.html": {
@@ -298,10 +322,14 @@
     },
     "guides/jobs/jobs-huaren-zhaogong-qudao.html": {
       "fields": [
+        "anchors",
+        "description",
         "json",
-        "text"
+        "links",
+        "text",
+        "title"
       ],
-      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly. Intentional 2026-12-25 editorial updates: approved guide text, headings, metadata and relevant navigation; canonical and images remain unchanged.",
       "screenshot": false
     },
     "guides/jobs/jobs-huaren-zhinan.html": {
@@ -370,10 +398,14 @@
     },
     "guides/jobs/jobs-zhongcanguan-zhaogong.html": {
       "fields": [
+        "anchors",
+        "description",
         "json",
-        "text"
+        "links",
+        "text",
+        "title"
       ],
-      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly. Intentional 2026-12-25 editorial updates: approved guide text, headings, metadata and relevant navigation; canonical and images remain unchanged.",
       "screenshot": false
     },
     "guides/marketplace/marketplace-banqian-chuli.html": {
@@ -506,10 +538,13 @@
     },
     "guides/navigation/navigation-huaren-zhinan.html": {
       "fields": [
+        "anchors",
+        "description",
         "json",
+        "links",
         "text"
       ],
-      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly.",
+      "reason": "ui 0.17.0 article standard adoption (batch migration): meta line (category, published, updated), merged single lead, solid brand-blue h2 bar, Article JSON-LD gains datePublished/dateModified, FAQPage JSON-LD added where the article has a FAQ. Title, description, canonical, links, images and anchors must still match the baseline exactly. Intentional 2026-12-25 editorial updates: approved guide text, headings, metadata and relevant navigation; canonical and images remain unchanged.",
       "screenshot": false
     },
     "guides/navigation/navigation-jipiao-pianyi.html": {
@@ -893,8 +928,12 @@
       "screenshot": false
     },
     "guides/index.html": {
-      "fields": [],
-      "reason": "ui 0.20.2 roster (Go搜索/Nav导航) changes header menu and footer pixels; text/links normalized in the snapshot comparison and must still match.",
+      "fields": [
+        "json",
+        "links",
+        "text"
+      ],
+      "reason": "ui 0.20.2 roster (Go搜索/Nav导航) changes header menu and footer pixels; text/links normalized in the snapshot comparison and must still match. Intentional 2026-12-25 editorial updates: approved guide text, headings, metadata and relevant navigation; canonical and images remain unchanged.",
       "screenshot": false
     },
     "nav/shop.html": {
@@ -987,7 +1026,133 @@
       ],
       "reason": "Feedback site cards reordered to the eight-site roster and Box added (2026-12-15); sitenav 常用导航 removed with Go nav retirement.",
       "screenshot": false
+    },
+    "guides/housing/housing-luoshanji-zufang.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-168-zhaopin-zhinan.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-cangku-siji-zhaopin.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-luoshanji-zhaopin.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-meijia-anmo-zhaopin.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/jobs/jobs-niuyue-falasheng-zhaopin.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-dealmoon.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-huaren-luntan.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/navigation/navigation-nyc-wechat-groups.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "guides/openaa/meihuaren-life-guide.html": {
+      "fields": [],
+      "reason": "2026-12-25 approved Chinese-American editorial expansion; new dedicated guide (no baseline page).",
+      "screenshot": false
+    },
+    "about.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "apps/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/entertainment/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/finance/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/life/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/navigation/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/news/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/shopping/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/tools/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "categories/travel/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
+    },
+    "navigation/chinese-websites/index.html": {
+      "fields": [],
+      "reason": "Existing legacy compatibility redirect from main commit e2bfbc38; not part of editorial content, remains excluded from search and sitemap.",
+      "screenshot": false
     }
   },
-  "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed."
+  "reason": "ui 0.17.0 article standard adoption in the pilot rework (PR #13): article page intentionally changes visible text and JSON-LD, and its stylesheet asset is renamed.",
+  "editorialGuides": [
+    "guides/housing/housing-fangdong-fabu-qudao.html",
+    "guides/housing/housing-luoshanji-zufang.html",
+    "guides/jobs/jobs-168-zhaopin-zhinan.html",
+    "guides/jobs/jobs-cangku-siji-zhaopin.html",
+    "guides/jobs/jobs-huaren-zhaogong-qudao.html",
+    "guides/jobs/jobs-luoshanji-zhaopin.html",
+    "guides/jobs/jobs-meijia-anmo-zhaopin.html",
+    "guides/jobs/jobs-niuyue-falasheng-zhaopin.html",
+    "guides/jobs/jobs-zhongcanguan-zhaogong.html",
+    "guides/navigation/navigation-dealmoon.html",
+    "guides/navigation/navigation-huaren-luntan.html",
+    "guides/navigation/navigation-huaren-zhinan.html",
+    "guides/navigation/navigation-nyc-wechat-groups.html",
+    "guides/openaa/meihuaren-life-guide.html"
+  ]
 }

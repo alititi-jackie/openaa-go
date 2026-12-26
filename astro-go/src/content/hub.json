@@ -49,7 +49,7 @@
           "@type": "ListItem",
           "position": 1,
           "url": "https://go.openaa.com/guides/jobs/jobs-huaren-zhaogong-qudao.html",
-          "name": "在美国华人找工作去哪找？5个靠谱渠道"
+          "name": "美国华人找工作去哪找？华人招聘网站与求职渠道指南"
         },
         {
           "@type": "ListItem",
@@ -61,7 +61,7 @@
           "@type": "ListItem",
           "position": 3,
           "url": "https://go.openaa.com/guides/jobs/jobs-zhongcanguan-zhaogong.html",
-          "name": "纽约中餐馆招工信息去哪看？"
+          "name": "纽约餐馆招聘与招工信息去哪看？"
         },
         {
           "@type": "ListItem",
@@ -596,6 +596,60 @@
           "position": 92,
           "url": "https://go.openaa.com/guides/search/search-2026-shangwang-rukou.html",
           "name": "2026在美华人上网入口推荐：导航站横评"
+        },
+        {
+          "@type": "ListItem",
+          "position": 93,
+          "url": "https://go.openaa.com/guides/jobs/jobs-168-zhaopin-zhinan.html",
+          "name": "美国168招聘：华人168找工作平台使用指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 94,
+          "url": "https://go.openaa.com/guides/jobs/jobs-niuyue-falasheng-zhaopin.html",
+          "name": "纽约招聘信息去哪看？法拉盛找工作与通勤指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 95,
+          "url": "https://go.openaa.com/guides/jobs/jobs-meijia-anmo-zhaopin.html",
+          "name": "纽约美甲招聘与按摩请人：行业找工和资格指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 96,
+          "url": "https://go.openaa.com/guides/jobs/jobs-cangku-siji-zhaopin.html",
+          "name": "美国仓库招工与司机招聘信息去哪找？"
+        },
+        {
+          "@type": "ListItem",
+          "position": 97,
+          "url": "https://go.openaa.com/guides/navigation/navigation-huaren-luntan.html",
+          "name": "美国华人论坛网站大全：北美华人网、一亩三分地等社区怎么选"
+        },
+        {
+          "@type": "ListItem",
+          "position": 98,
+          "url": "https://go.openaa.com/guides/navigation/navigation-nyc-wechat-groups.html",
+          "name": "纽约华人微信群怎么找？求职、租房与二手群指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 99,
+          "url": "https://go.openaa.com/guides/navigation/navigation-dealmoon.html",
+          "name": "北美省钱快报（Dealmoon）怎么用？美国华人购物比价指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 100,
+          "url": "https://go.openaa.com/guides/jobs/jobs-luoshanji-zhaopin.html",
+          "name": "洛杉矶招聘信息去哪看？美国华人找工作指南"
+        },
+        {
+          "@type": "ListItem",
+          "position": 101,
+          "url": "https://go.openaa.com/guides/housing/housing-luoshanji-zufang.html",
+          "name": "洛杉矶租房怎么找？美国华人租房渠道与防骗指南"
         }
       ]
     },
@@ -633,6 +687,12 @@
           "position": 5,
           "name": "OpenAA 品牌介绍：官方网站、新闻、招聘与会员服务",
           "url": "https://go.openaa.com/guides/openaa/openaa-brand-and-services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://go.openaa.com/guides/openaa/meihuaren-life-guide.html",
+          "name": "美华人生活指南：美国华人找工作、租房、办事与常用网站"
         }
       ]
     }
@@ -657,7 +717,7 @@
         {
           "url": "jobs/jobs-huaren-zhaogong-qudao.html",
           "number": "1",
-          "label": "在美国华人找工作去哪找？5个靠谱渠道"
+          "label": "美国华人找工作去哪找？华人招聘网站与求职渠道指南"
         },
         {
           "url": "jobs/jobs-liuxuesheng-qiuzhi.html",
@@ -667,7 +727,7 @@
         {
           "url": "jobs/jobs-zhongcanguan-zhaogong.html",
           "number": "3",
-          "label": "纽约中餐馆招工信息去哪看？"
+          "label": "纽约餐馆招聘与招工信息去哪看？"
         },
         {
           "url": "jobs/jobs-h1b-sponsor.html",
@@ -718,6 +778,31 @@
           "url": "jobs/jobs-naichadian-zhaogong.html",
           "number": "13",
           "label": "纽约奶茶店华人超市招工信息去哪看？"
+        },
+        {
+          "url": "jobs/jobs-168-zhaopin-zhinan.html",
+          "number": "14",
+          "label": "美国168招聘：华人168找工作平台使用指南"
+        },
+        {
+          "url": "jobs/jobs-niuyue-falasheng-zhaopin.html",
+          "number": "15",
+          "label": "纽约招聘信息去哪看？法拉盛找工作与通勤指南"
+        },
+        {
+          "url": "jobs/jobs-meijia-anmo-zhaopin.html",
+          "number": "16",
+          "label": "纽约美甲招聘与按摩请人：行业找工和资格指南"
+        },
+        {
+          "url": "jobs/jobs-cangku-siji-zhaopin.html",
+          "number": "17",
+          "label": "美国仓库招工与司机招聘信息去哪找？"
+        },
+        {
+          "url": "jobs/jobs-luoshanji-zhaopin.html",
+          "number": "18",
+          "label": "洛杉矶招聘信息去哪看？美国华人找工作指南"
         }
       ]
     },
@@ -862,6 +947,11 @@
           "url": "housing/housing-duanzu-fenzu.html",
           "number": "13",
           "label": "纽约短租分租信息去哪找？留学生版"
+        },
+        {
+          "url": "housing/housing-luoshanji-zufang.html",
+          "number": "14",
+          "label": "洛杉矶租房怎么找？美国华人租房渠道与防骗指南"
         }
       ]
     },
@@ -1033,6 +1123,21 @@
           "url": "navigation/navigation-huaren-zhinan.html",
           "number": "10",
           "label": "在美华人网站导航全指南（2026版）"
+        },
+        {
+          "url": "navigation/navigation-huaren-luntan.html",
+          "number": "11",
+          "label": "美国华人论坛网站大全：北美华人网、一亩三分地等社区怎么选"
+        },
+        {
+          "url": "navigation/navigation-nyc-wechat-groups.html",
+          "number": "12",
+          "label": "纽约华人微信群怎么找？求职、租房与二手群指南"
+        },
+        {
+          "url": "navigation/navigation-dealmoon.html",
+          "number": "13",
+          "label": "北美省钱快报（Dealmoon）怎么用？美国华人购物比价指南"
         }
       ]
     },
@@ -1251,6 +1356,11 @@
           "url": "openaa/openaa-brand-and-services.html",
           "number": "5",
           "label": "OpenAA 品牌介绍：官方网站、新闻、招聘与会员服务"
+        },
+        {
+          "url": "openaa/meihuaren-life-guide.html",
+          "number": "6",
+          "label": "美华人生活指南：美国华人找工作、租房、办事与常用网站"
         }
       ]
     }

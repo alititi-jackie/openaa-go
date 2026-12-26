@@ -1,0 +1,212 @@
+{
+  "title": "美国华人论坛网站大全：北美华人网、一亩三分地等社区怎么选｜OpenAA指南",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width,initial-scale=1,viewport-fit=cover"
+    },
+    {
+      "name": "description",
+      "content": "美国华人论坛有哪些？比较北美华人e网、北美微论坛（moonbbs）、一亩三分地、文学城、倍可亲（backchina）及未名空间（mitbbs）的用途与入口。"
+    },
+    {
+      "name": "robots",
+      "content": "index,follow,max-image-preview:large"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:site_name",
+      "content": "OpenAA"
+    },
+    {
+      "property": "og:title",
+      "content": "美国华人论坛网站大全：北美华人网、一亩三分地等社区怎么选"
+    },
+    {
+      "property": "og:description",
+      "content": "美国华人论坛有哪些？比较北美华人e网、北美微论坛（moonbbs）、一亩三分地、文学城、倍可亲（backchina）及未名空间（mitbbs）的用途与入口。"
+    },
+    {
+      "property": "og:url",
+      "content": "https://go.openaa.com/guides/navigation/navigation-huaren-luntan.html"
+    },
+    {
+      "property": "og:locale",
+      "content": "zh_CN"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    }
+  ],
+  "canonical": "https://go.openaa.com/guides/navigation/navigation-huaren-luntan.html",
+  "category": {
+    "id": "navigation",
+    "label": "生活导航指南",
+    "section": "美国华人常用网站导航"
+  },
+  "tag": "🧭 导航",
+  "accent": "#0891b2",
+  "heading": "美国华人论坛网站大全：北美华人网、一亩三分地等社区怎么选",
+  "description": "美国华人论坛有哪些？比较北美华人e网、北美微论坛（moonbbs）、一亩三分地、文学城、倍可亲（backchina）及未名空间（mitbbs）的用途与入口。",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "crumbs": [
+    {
+      "label": "OpenAA Go",
+      "href": "https://go.openaa.com/"
+    },
+    {
+      "label": "生活指南",
+      "href": "https://go.openaa.com/guides/"
+    },
+    {
+      "label": "生活导航指南",
+      "current": true
+    }
+  ],
+  "callout": {
+    "href": "https://nav.openaa.com/",
+    "ariaLabel": "打开 OpenAA Nav 导航",
+    "emoji": "🧭",
+    "title": "打开 OpenAA Nav 导航",
+    "sub": "查找常用网站、生活服务和工具"
+  },
+  "lead": "在美国生活，有人想交流家庭生活，有人关心留学求职，有人只是想看中文新闻。美国华人论坛各有侧重，应该按自己的问题选择社区，而不是把所有论坛当作招聘网站。",
+  "blocks": [
+    {
+      "t": "toc"
+    },
+    {
+      "t": "h2",
+      "id": "s1",
+      "text": "北美华人网与北美微论坛：生活经验和本地信息"
+    },
+    {
+      "t": "p",
+      "html": "搜索“北美华人e网”或“北美华人网”，常见入口是 <a href=\"https://huaren.us/\">huaren.us</a>。可用它浏览北美华人的生活、家庭、消费与社区讨论；具体版面及登录规则以网站页面为准，发帖前先阅读版规。"
+    },
+    {
+      "t": "p",
+      "html": "北美微论坛（<a href=\"https://www.moonbbs.com/\">moonbbs</a>）设有二手市场、租房信息、移民签证与生活讨论等版面，适合寻找社区经验或比对本地信息。交易时核对实物、价格、地点及发布者，不因论坛账号年限而放松警惕。"
+    },
+    {
+      "t": "h2",
+      "id": "s2",
+      "text": "一亩三分地：留学与专业求职"
+    },
+    {
+      "t": "p",
+      "html": "一亩三分地（<a href=\"https://www.1point3acres.com/\">1point3acres.com</a>）涵盖留学、面试经验、求职、签证移民与海外生活。对准备技术岗位面试、比较 offer 或交流申请经历的读者较有针对性。经验帖仅用于参考，移民规则应核实官方信息。"
+    },
+    {
+      "t": "h2",
+      "id": "s3",
+      "text": "文学城和倍可亲：新闻、博客与讨论"
+    },
+    {
+      "t": "p",
+      "html": "文学城（<a href=\"https://www.wenxuecity.com/\">wenxuecity.com</a>）是中文新闻和社区讨论入口，可用于了解本地与全球新闻及网友观点。区别新闻报道、评论和个人博客，重大信息最好查看原始来源。"
+    },
+    {
+      "t": "p",
+      "html": "倍可亲（BackChina，常用词 backchina）是面向海外华人的资讯和社区品牌，可从其 <a href=\"https://apps.apple.com/us/app/%E5%80%8D%E5%8F%AF%E4%BA%B2/id349885343\">App Store 官方应用介绍</a> 确认身份及访问入口。本次未独立核实其网页首页的即时状态，勿将旧收藏或同名网站视为已经验证的入口。"
+    },
+    {
+      "t": "h2",
+      "id": "s4",
+      "text": "未名空间（mitbbs）与新社区不要混为一谈"
+    },
+    {
+      "t": "p",
+      "html": "未名空间（MITBBS）是历史悠久的华人论坛名称，原站在2022年被报道关闭。现在搜索“mitbbs”可能找到多个使用相似名字的网站。不要把旧账户密码尝试在不明站点登录；历史站点和后来的社区并不是自动等同的账号系统。"
+    },
+    {
+      "t": "p",
+      "html": "<a href=\"https://newmitbbs.com/\">新未名空间 newmitbbs.com</a> 是目前可辨认的另一中文论坛入口。本次看到其首页，但未验证各版面与发帖功能，不将其描述为旧站官方继承者。"
+    },
+    {
+      "t": "h2",
+      "id": "s5",
+      "text": "按需求决定收藏哪些入口"
+    },
+    {
+      "t": "p",
+      "html": "留学面试优先看一亩三分地，生活讨论可看北美华人网，二手与租房讨论可看北美微论坛，新闻可参考文学城及倍可亲。面向在美华人，OpenAA 提供招聘、房屋、二手和本地服务的独立入口；<a href=\"https://nav.openaa.com/\">OpenAA Nav</a> 适合按类别快速查找常用网站。论坛不是权威法律或医疗意见，先核实再使用。"
+    },
+    {
+      "t": "faq",
+      "items": [
+        {
+          "q": "北美华人e网和huaren.us怎样辨认？",
+          "a": "先核对域名与页面名称；huaren.us 是本指南列出的北美华人网入口。"
+        },
+        {
+          "q": "未名空间现在是否还能用旧账号？",
+          "a": "原站已被报道关闭，不应假定新社区继承了旧账号或资料。"
+        },
+        {
+          "q": "论坛里的招聘和租房帖子可信吗？",
+          "a": "不能仅凭平台名称判断，要核实发布人、地址和实际条件，不提前付款。"
+        }
+      ]
+    },
+    {
+      "t": "sources",
+      "links": [
+        {
+          "href": "https://huaren.us/",
+          "label": "北美华人网"
+        },
+        {
+          "href": "https://www.moonbbs.com/",
+          "label": "北美微论坛"
+        },
+        {
+          "href": "https://www.1point3acres.com/",
+          "label": "一亩三分地"
+        },
+        {
+          "href": "https://www.wenxuecity.com/",
+          "label": "文学城"
+        },
+        {
+          "href": "https://apps.apple.com/us/app/%E5%80%8D%E5%8F%AF%E4%BA%B2/id349885343",
+          "label": "倍可亲应用介绍"
+        },
+        {
+          "href": "https://m.chineseinla.com/page_forum/task_vtopic/t_2350829.html",
+          "label": "未名空间关闭的历史报道"
+        },
+        {
+          "href": "https://newmitbbs.com/",
+          "label": "新未名空间"
+        }
+      ],
+      "disclaimer": "信息整理于2026年12月25日，平台功能、政策与实际信息请以各官方页面及发布者最新说明为准。"
+    }
+  ],
+  "related": {
+    "heading": "相关阅读",
+    "links": [
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-huaren-zhinan.html",
+        "label": "在美华人网站导航"
+      },
+      {
+        "href": "https://go.openaa.com/guides/news/news-huaren-xinwen-nalikan.html",
+        "label": "美国华人新闻渠道"
+      },
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-nyc-wechat-groups.html",
+        "label": "纽约华人微信群指南"
+      }
+    ]
+  }
+}

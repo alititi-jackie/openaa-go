@@ -18,7 +18,7 @@ try {
       const addresses = page.locator('#results .nav-place-address');
       assert.ok(await addresses.count() > 0);
       if (place === '品牌店') {
-        await page.waitForFunction(() => document.querySelector('#results .nav-group-title')?.textContent === '品牌店');
+        await page.locator('#results .nav-group-title').filter({hasText:/^品牌店$/}).waitFor();
         assert.deepEqual(await page.locator('#results .nav-group-title').allTextContents(), ['品牌店']);
       }
       assert.equal(context.pages().length, 1);

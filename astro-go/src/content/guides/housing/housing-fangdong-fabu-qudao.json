@@ -48,7 +48,7 @@
   "heading": "美国房东去哪里发布租房信息？招租渠道对比",
   "description": "在美国有房出租，信息发去哪最快租出去？对比Zillow、Craigslist、微信群和华人网站：费用、租客质量、中文沟通。",
   "publishedAt": "2026-10-05",
-  "updatedAt": "2026-10-05",
+  "updatedAt": "2026-12-25",
   "crumbs": [
     {
       "label": "OpenAA Go",
@@ -64,11 +64,11 @@
     }
   ],
   "callout": {
-    "href": "https://openaa.com/housing/publish?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=post-guides&utm_content=housing-fangdong-fabu-qudao",
-    "ariaLabel": "免费发布租房信息",
-    "emoji": "📢",
-    "title": "免费发布租房信息",
-    "sub": "注册即发，房源展示给在美华人看"
+    "href": "https://openaa.com/housing?utm_source=go.openaa.com&utm_medium=guides&utm_campaign=guides-hub&utm_content=housing-fangdong-fabu-qudao",
+    "ariaLabel": "查看 OpenAA 房屋信息",
+    "emoji": "🏠",
+    "title": "查看 OpenAA 房屋信息",
+    "sub": "浏览出租、求租及房屋信息，留意地区筛选"
   },
   "lead": "<p>在美国有套房想出租，第一个问题就是：信息发去哪？Zillow全英文搞不定，Craigslist上骗子不少，微信群发完三天就石沉大海。发错地方，轻则空置一个月，<strong>重则招来不靠谱的租客</strong>。这篇把主流招租渠道掰开揉碎对比一遍，帮你选对地方发。</p>",
   "blocks": [
@@ -154,6 +154,15 @@
       "html": "标题公式记住一个就行：<strong>区域＋房型＋租金＋亮点</strong>，比如\"法拉盛单房$950，近地铁、可炊\"。照片白天拍、开灯、收拾整洁，至少拍客厅、卧室、厨房、卫生间四张。标题照片过关，咨询量至少翻倍。现在就可以<a href=\"https://openaa.com/housing/publish?utm_source=go.openaa.com&amp;utm_medium=guides&amp;utm_campaign=post-guides&amp;utm_content=housing-fangdong-fabu-qudao\" target=\"_blank\" rel=\"noopener\">免费发布你的租房信息</a>，注册账号后几分钟就能发好。"
     },
     {
+      "t": "h2",
+      "id": "topic-extra-1",
+      "text": "在华人分类广告网站发布房源怎样更清楚"
+    },
+    {
+      "t": "p",
+      "html": "华人分类广告一般按出租、求租、地区与房型组织。面向在美华人，OpenAA 房屋频道提供公开房屋信息入口：写明准确地区、房型、租金、包含费用及联系时间，使用真实照片，不公开租客隐私。房屋已出租时及时更新或下架；不要用旧广告误导后来查询的人。"
+    },
+    {
       "t": "faq",
       "items": [
         {
@@ -226,6 +235,14 @@
       {
         "href": "../services/services-dianhua-huizong.html",
         "label": "纽约华人服务电话汇总：装修月嫂保洁驾校"
+      },
+      {
+        "href": "https://go.openaa.com/guides/housing/housing-luoshanji-zufang.html",
+        "label": "洛杉矶租房指南"
+      },
+      {
+        "href": "https://go.openaa.com/guides/navigation/navigation-nyc-wechat-groups.html",
+        "label": "纽约华人微信群与公开渠道"
       }
     ]
   }
