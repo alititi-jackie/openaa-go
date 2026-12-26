@@ -18,7 +18,12 @@ try {
       const addresses = page.locator('#results .nav-place-address');
       assert.ok(await addresses.count() > 0);
       if (place === '品牌店') {
-        await page.locator('#results .nav-group-title').filter({hasText:/^品牌店$/}).waitFor();
+        // Static HTML includes all address groups before the client restores ?place=品牌店.
+        // Wait for the actual filtered result, not merely for a group that already exists in the static markup.
+        await page.waitForFunction(() => {
+          const groups = [...document.querySelectorAll('#results .nav-group-title')];
+          return groups.length === 1 && groups[0].textContent.trim() === '品牌店';
+        }, {timeout: 15000});
         assert.deepEqual(await page.locator('#results .nav-group-title').allTextContents(), ['品牌店']);
       }
       assert.equal(context.pages().length, 1);

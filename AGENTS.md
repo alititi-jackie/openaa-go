@@ -17,7 +17,7 @@
 
 ## 3. 链接与页面
 
-- 家族链接名单以 ui 的 sites.json 为准（7 条：OpenAA / Go导航 / EN英语 / DMV题库 / Tools工具 / Box百宝箱 / Number手机靓号），菜单与页脚不得自行增减。
+- 家族链接名单以 ui 的 sites.json 为准（8 条：OpenAA / Go搜索 / EN英语 / Nav导航 / DMV题库 / Tools工具 / Box百宝箱 / Number手机靓号），菜单与页脚不得自行增减。
 - 404 用 ui templates/404.html 的无壳独立版，样式内联进页面。
 - 保留原 URL、SEO 元数据与 canonical；新增栏目在 tools/sections.json 登记；指南分享使用 /guides/share.js。
 - 根 sitemap.xml 是生成器输入，只放非指南条目，不得把生成后的全量 sitemap 推回仓库。禁止重新提交地名及旅游的生成 HTML、生成索引与同步的公共资源。
