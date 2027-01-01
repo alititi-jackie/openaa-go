@@ -14,7 +14,25 @@ try{
  assert(response.ok(),path);
  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)) console.log(await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).map(e=>e.tagName+'.'+e.className+' '+e.getBoundingClientRect().right).slice(0,30)));
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path+' overflow '+width);
- if(path==='/'){assert.equal(await page.locator('#sitesButton,#shareButton').count(),2);assert.equal(await page.locator('#navButton,#installButton').count(),0);}
+ if(path==='/'){
+ assert.equal(await page.locator('#sitesButton,#shareButton').count(),2);
+ assert.equal(await page.locator('#navButton,#installButton').count(),0);
+ const wqta=page.locator('#shortcuts a[href="https://wqta.com/"]');
+ const more=page.locator('#shortcuts .shortcut-more');
+ assert.equal(await wqta.count(),1);
+ assert.equal(await wqta.getAttribute('target'),'_blank');
+ assert.equal(await wqta.isVisible(),false);
+ await more.click();
+ assert(await wqta.isVisible(), 'WQTA visible after expanding at '+width);
+ assert.equal(await wqta.locator('.shortcut-label').innerText(),'WQTA');
+ const icon=wqta.locator('.shortcut-icon');
+ const firstIcon=page.locator('#shortcuts a .shortcut-icon').first();
+ const visual=loc=>loc.evaluate(el=>{const r=el.getBoundingClientRect();return [r.width,r.height,getComputedStyle(el).backgroundColor,getComputedStyle(el).color]});
+ assert.deepEqual(await visual(icon),await visual(firstIcon),'WQTA shortcut style '+width);
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'expanded shortcuts overflow '+width);
+ await more.click();
+ assert.equal(await wqta.isVisible(),false);
+ }
  else {
  assert.equal(await page.locator('.oa-header + .oa-sitenav a').count(),4);
  await page.locator('[data-sites-btn]').click({timeout:3000});
