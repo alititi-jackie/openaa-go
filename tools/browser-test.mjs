@@ -68,6 +68,32 @@ try{
  }
  await page.close();
  }
+ // Places search: real index for names; a test-only ZIP fixture for the optional ZIP field.
+ for(const width of [390,1440]){
+  const page=await browser.newPage({viewport:{width,height:860},serviceWorkers:'block'});
+  try{
+   await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:8095/')?r.continue():r.abort());
+   const path='/places/us/ny/flushing/';
+   const result=page.locator('#pres a[href="'+path+'"]');
+   for(const q of ['法拉盛','Flushing','falasheng']){
+    const response=await page.goto('http://127.0.0.1:8095/places/search/?q='+encodeURIComponent(q));
+    assert(response.ok(),q);
+    await result.waitFor({state:'visible'});
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),q+' overflow '+width);
+   }
+   await result.click();
+   await page.waitForURL('**'+path);
+   assert.match(await page.locator('main h1').innerText(),/法拉盛/);
+   const index=JSON.parse(fs.readFileSync('dist/places/search-index.json','utf8'));
+   // Do not add invented ZIP data to the published index.
+   const fixture=index.map(entry=>entry.url===path?{...entry,zip:['11354']}:entry);
+   await page.route('**/places/search-index.json',r=>r.fulfill({json:fixture}));
+   await page.goto('http://127.0.0.1:8095/places/search/?q=11354');
+   await result.waitFor({state:'visible'});
+   await page.goto('http://127.0.0.1:8095/places/search/?q=nonexistent-test-place');
+   await page.locator('#pres').getByText(/没有找到/).waitFor({state:'visible'});
+  }finally{await page.close()}
+ }
  // Editorial guides use the same existing shell, links, and metadata as the rest of Go.
  const editorial=JSON.parse(fs.readFileSync('tools/pilot-intentional-diffs.json','utf8')).editorialGuides||[];
  for(const width of [390,1440]){

@@ -21,11 +21,11 @@
 - 404 用 ui templates/404.html 的无壳独立版，样式内联进页面。
 - 保留原 URL、SEO 元数据与 canonical；新增栏目在 tools/sections.json 登记；指南分享使用 /guides/share.js。
 - 根 sitemap.xml 是生成器输入，只放非指南条目，不得把生成后的全量 sitemap 推回仓库。禁止重新提交地名及旅游的生成 HTML、生成索引与同步的公共资源。
-- CI 顺序坑：链接校验在同步共享资源之前跑，凡引用 /assets/openaa-ui/* 的页面，那批生成文件必须提交进仓库，否则校验报缺失、部署卡死。
+- 构建先按固定版本同步共享资源，再生成页面、Sitemap 与搜索索引，校验通过才发布。公共资源由构建同步，不提交生成文件。
 
 ## 4. 发布与验收
 
 - 仅发布 go.openaa.com，无备用域名；只发布 dist，不提交 dist、screens、node_modules 或 .go-cache。
-- 发布前执行 node tools/build.mjs 两次生成校验，浏览器回归使用 tools/browser-test.mjs。
+- CI 固定 Node 22.23.5 / npm 10.9.9，提交 package-lock.json，使用 npm ci --ignore-scripts。发布前执行 node tools/build.mjs（内部双次构建一致性校验，并校验地名源数据、产物及索引），执行 node --test places/tools/validate.test.mjs，浏览器回归使用 tools/browser-test.mjs。
 - 改动后必须渲染实测（量实际尺寸与颜色），不得只比 CSS 文本；提交成功不等于部署成功，未验证的项目必须明确说明。
 - 推送后把 GitHub Actions 部署链接发给站长。任何例外必须事先获得项目负责人批准。
