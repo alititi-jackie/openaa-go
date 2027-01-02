@@ -202,7 +202,7 @@ jobs:
                   items = json.loads(read('/places/search-index.json'))
                   assert len(items) == len(expected) and {x['url'] for x in items} == expected
                   root_index = [x['url'] for x in json.loads(read('/search-index.json')) if x['url'].startswith(origin+'/places/')]
-                  sitemap = [x.text for x in ET.fromstring(read('/sitemap.xml')).iter('{*}loc') if x.text.startswith(origin+'/places/')]
+                  sitemap = [x.text for x in ET.fromstring(read('/sitemap.xml')).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc') if x.text.startswith(origin+'/places/')]
                   assert len(root_index) == len(set(root_index)) and len(sitemap) == len(set(sitemap))
                   assert set(root_index) == set(sitemap)
                   assert {origin+p for p in expected} <= set(sitemap)
