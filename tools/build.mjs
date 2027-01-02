@@ -84,6 +84,7 @@ async function build(sync){
  }
  node('tools/sitemap.mjs');node('guides/tools/check-links.mjs');
  write('search-index.json',JSON.stringify(index));
+ node('places/tools/validate.mjs');
  for(const x of index)assert(read('sitemap.xml').includes('<loc>'+x.url+'</loc>'),x.url);
  for(const dir of ['tools',...sections.map(s=>s.id+'/tools')])fs.rmSync(dir,{recursive:true,force:true});
  for(const [p,t] of targets)assert(fs.existsSync(t||'index.html'),p+' missing '+t);

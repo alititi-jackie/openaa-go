@@ -3,10 +3,11 @@
  * 用法: node places/tools/build.mjs
  * 输出: places/ 下全部静态 HTML + search-index.json
  */
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
+import { readPlaces, stateSlug, stateUrl, placeUrl } from './data.mjs';
 
 const require = createRequire(import.meta.url);
 const { pinyin } = require('pinyin-pro');
@@ -15,10 +16,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const out = (p) => join(root, p);
 const D = (p) => mkdirSync(join(root, p), { recursive: true });
 
-const states = JSON.parse(readFileSync(out('data/geo-states.json'), 'utf-8'));
-const curated = JSON.parse(readFileSync(out('data/places-curated.json'), 'utf-8'));
+const {states, curated} = readPlaces(root);
 const stateByUsps = Object.fromEntries(states.map((s) => [s.usps, s]));
-const slugOf = (en) => en.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /* ---------------- 共享模板 ---------------- */
 const CSS = `
@@ -153,7 +152,7 @@ D('.');
 <a class="card" href="/places/faq/"><span class="zh">常见地名问题</span><br><span class="en">纽约州和纽约市有什么区别？</span></a>
 </div>
 <h2 class="sec">热门州</h2>
-<div class="cards">${hotStates.map((c) => { const s = stateByUsps[c]; return `<a class="card" href="/places/states/${slugOf(s.englishName)}/"><span class="zh">${s.chineseName}</span><br><span class="en">${s.englishName} · ${s.usps}</span></a>`; }).join('')}</div>
+<div class="cards">${hotStates.map((c) => { const s = stateByUsps[c]; return `<a class="card" href="/places/states/${stateSlug(s)}/"><span class="zh">${s.chineseName}</span><br><span class="en">${s.englishName} · ${s.usps}</span></a>`; }).join('')}</div>
 <h2 class="sec">热门城市与社区</h2>
 <div class="cards">${hotPlaces.map(placeCard).join('')}</div>
 <h2 class="sec">常见中文问题</h2>
@@ -178,7 +177,7 @@ D('states');
   const body = crumb([['地名首页', '/places/'], ['美国州名大全', '']]) + `
 <h1>美国州名大全</h1>
 <p>美国 50 个州 + 华盛顿特区的中英文名称、缩写对照。</p>
-<div class="cards">${states.map((s) => `<a class="card" href="/places/states/${slugOf(s.englishName)}/"><span class="zh">${s.chineseName}</span><br><span class="en">${s.englishName} · ${s.usps}</span></a>`).join('')}</div>`;
+<div class="cards">${states.map((s) => `<a class="card" href="/places/states/${stateSlug(s)}/"><span class="zh">${s.chineseName}</span><br><span class="en">${s.englishName} · ${s.usps}</span></a>`).join('')}</div>`;
   writeFileSync(out('states/index.html'), layout({
     title: '美国州名大全｜50州中英文名称、缩写对照 - OpenAA',
     desc: '美国50个州和华盛顿特区的中英文名称、USPS两位缩写、州首府对照表。',
@@ -189,7 +188,7 @@ D('states');
 
 /* ---------------- 州详情 ---------------- */
 for (const s of states) {
-  const slug = s.usps === 'DC' ? 'district-of-columbia' : slugOf(s.englishName);
+  const slug = stateSlug(s);
   D(`states/${slug}`);
   const inState = curated.filter((p) => p.stateCode === s.usps);
   const cities = inState.filter((p) => ['city', 'town', 'township'].includes(p.geoType));
@@ -231,7 +230,7 @@ for (const p of curated) {
     containedInPlace: { '@type': 'State', name: st.englishName },
   });
   const siblings = curated.filter((x) => x.stateCode === p.stateCode && x.id !== p.id).slice(0, 8);
-  const body = crumb([['地名首页', '/places/'], [st.chineseName, `/places/states/${st.usps === 'DC' ? 'district-of-columbia' : slugOf(st.englishName)}/`], [p.chineseName, '']]) + `
+  const body = crumb([['地名首页', '/places/'], [st.chineseName, `/places/states/${stateSlug(st)}/`], [p.chineseName, '']]) + `
 <h1>${escHtml(p.chineseName)} ${escHtml(p.englishName)}</h1>
 <dl class="info">
 <dt>中文名称</dt><dd>${escHtml(p.chineseName)}${p.chineseNameStatus === 'common' ? '（常用译法）' : ''}</dd>
@@ -388,7 +387,7 @@ D('faq');
       zh: p.chineseName, en: p.englishName, py: pyOf(p.chineseName),
       alias: p.aliases || [], st: p.stateCode, stZh: st.chineseName,
       type: typeZh[p.geoType] || p.geoType, zip: p.zipCodes || [],
-      url: `/places/us/${p.stateCode.toLowerCase()}/${p.slug}/`,
+      url: placeUrl(p),
       pop: 10,
     });
   }
@@ -398,7 +397,7 @@ D('faq');
       zh: s.chineseName, en: s.englishName, py: pyOf(s.chineseName),
       alias: s.aliases || [], st: s.usps, stZh: s.chineseName,
       type: '州', zip: [],
-      url: `/places/states/${s.usps === 'DC' ? 'district-of-columbia' : slugOf(s.englishName)}/`,
+      url: stateUrl(s),
       pop: 9,
     });
   }
